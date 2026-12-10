@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T15:55:45.282Z",
+  "updatedAt": "2026-12-10T15:57:19.262Z",
   "problems": [
     {
       "frontendId": "453",
@@ -24,6 +24,26 @@
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp",
           "sha": "8c20d68019f079fec7f84f1c8acb40029f6e9d54",
           "lastSyncedAt": "2026-12-10T15:55:11.984Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1812",
+      "title": "Determine Color of a Chessboard Square",
+      "slug": "determine-color-of-a-chessboard-square",
+      "problemName": "1812-determine-color-of-a-chessboard-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-color-of-a-chessboard-square/",
+      "folderPath": "1812-determine-color-of-a-chessboard-square/",
+      "readmePath": "1812-determine-color-of-a-chessboard-square/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1812-determine-color-of-a-chessboard-square.cpp",
+          "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
+          "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
+          "lastSyncedAt": "2026-12-10T15:57:19.262Z"
         }
       ]
     },
