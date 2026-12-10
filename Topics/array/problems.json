@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:08:08.327Z",
+  "updatedAt": "2026-12-10T16:08:29.055Z",
   "problems": [
     {
       "frontendId": "453",
@@ -283,7 +283,7 @@
           "filename": "2678-number-of-senior-citizens.cpp",
           "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.cpp",
           "sha": "5ed386e1b73df4fc3f0e055ce752fd8599c0fce2",
-          "lastSyncedAt": "2026-12-10T15:57:41.283Z"
+          "lastSyncedAt": "2026-12-10T16:08:29.055Z"
         }
       ]
     },
