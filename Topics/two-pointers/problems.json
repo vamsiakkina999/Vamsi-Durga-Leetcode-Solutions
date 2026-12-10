@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T15:55:37.055Z",
+  "updatedAt": "2026-12-10T15:57:53.731Z",
   "problems": [
     {
       "frontendId": "345",
@@ -24,6 +24,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2c24a6b864962fcd33a27684d6539b7be45858d9",
           "lastSyncedAt": "2026-12-10T15:55:37.055Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "1768-merge-strings-alternately/",
+      "readmePath": "1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1768-merge-strings-alternately.cpp",
+          "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.cpp",
+          "sha": "bb8d3cf09f592c4d3053eb351ee61add3da15b1e",
+          "lastSyncedAt": "2026-12-10T15:57:53.731Z"
         }
       ]
     }
