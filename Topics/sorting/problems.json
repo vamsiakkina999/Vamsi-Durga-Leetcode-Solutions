@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-10T15:58:30.752Z",
+  "problems": [
+    {
+      "frontendId": "747",
+      "title": "Largest Number At Least Twice of Others",
+      "slug": "largest-number-at-least-twice-of-others",
+      "problemName": "0747-largest-number-at-least-twice-of-others",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
+      "folderPath": "0747-largest-number-at-least-twice-of-others/",
+      "readmePath": "0747-largest-number-at-least-twice-of-others/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0747-largest-number-at-least-twice-of-others.cpp",
+          "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
+          "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
+          "lastSyncedAt": "2026-12-10T15:58:30.752Z"
+        }
+      ]
+    }
+  ]
+}
