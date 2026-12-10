@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:14:09.629Z",
+  "updatedAt": "2026-12-10T16:14:20.322Z",
   "problems": [
     {
       "frontendId": "168",
@@ -124,6 +124,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
           "lastSyncedAt": "2026-12-10T16:08:17.915Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2413",
+      "title": "Smallest Even Multiple",
+      "slug": "smallest-even-multiple",
+      "problemName": "2413-smallest-even-multiple",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-even-multiple/",
+      "folderPath": "2413-smallest-even-multiple/",
+      "readmePath": "2413-smallest-even-multiple/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2413-smallest-even-multiple.cpp",
+          "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
+          "sha": "2100ff8a8e6bb829afe1262cccf795b31b913ec9",
+          "lastSyncedAt": "2026-12-10T16:14:20.322Z"
         }
       ]
     },
