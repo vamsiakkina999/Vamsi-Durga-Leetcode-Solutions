@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T16:11:13.322Z",
+  "updatedAt": "2026-12-10T16:12:48.521Z",
   "problems": [
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "0389-find-the-difference/",
+      "readmePath": "0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0389-find-the-difference.cpp",
+          "path": "0389-find-the-difference/0389-find-the-difference.cpp",
+          "sha": "f7ab886f6d0b1a1916665c291e1090980c76cd48",
+          "lastSyncedAt": "2026-12-10T16:12:48.521Z"
+        }
+      ]
+    },
     {
       "frontendId": "747",
       "title": "Largest Number At Least Twice of Others",
