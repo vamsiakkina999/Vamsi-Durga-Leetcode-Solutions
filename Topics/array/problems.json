@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:56:04.792Z",
+  "updatedAt": "2026-12-10T15:57:06.652Z",
   "problems": [
     {
       "frontendId": "453",
@@ -44,6 +44,26 @@
           "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
           "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
           "lastSyncedAt": "2026-12-10T15:56:04.792Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1436-destination-city.cpp",
+          "path": "1436-destination-city/1436-destination-city.cpp",
+          "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
+          "lastSyncedAt": "2026-12-10T15:57:06.652Z"
         }
       ]
     }
