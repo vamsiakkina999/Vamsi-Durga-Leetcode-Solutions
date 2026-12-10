@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T16:15:26.223Z",
+  "updatedAt": "2026-12-10T16:15:38.958Z",
   "problems": [
     {
       "frontendId": "205",
@@ -184,6 +184,26 @@
           "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.cpp",
           "sha": "6a6cb69d99fb8e9f68db4117b1804ca339008b77",
           "lastSyncedAt": "2026-12-10T16:13:07.568Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1748-sum-of-unique-elements.cpp",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.cpp",
+          "sha": "90a3611c6cbb53b88ecaf19a0737917acf2f68d8",
+          "lastSyncedAt": "2026-12-10T16:15:38.958Z"
         }
       ]
     },
