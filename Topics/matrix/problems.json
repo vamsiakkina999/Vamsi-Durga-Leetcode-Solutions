@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-10T16:16:39.214Z",
+  "updatedAt": "2026-12-10T16:16:51.064Z",
   "problems": [
     {
       "frontendId": "73",
@@ -24,6 +24,26 @@
           "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
           "sha": "317315cfce20d4e25ad7d43036d5f63c8ddf2ddc",
           "lastSyncedAt": "2026-12-10T16:16:39.214Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "0766-toeplitz-matrix/",
+      "readmePath": "0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0766-toeplitz-matrix.cpp",
+          "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.cpp",
+          "sha": "1225587c26cc5f8fddcdf179562f03dc038a836d",
+          "lastSyncedAt": "2026-12-10T16:16:51.064Z"
         }
       ]
     },
