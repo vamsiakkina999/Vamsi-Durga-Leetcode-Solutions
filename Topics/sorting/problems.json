@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T16:17:56.048Z",
+  "updatedAt": "2026-12-10T16:18:19.059Z",
   "problems": [
     {
       "frontendId": "242",
@@ -44,6 +44,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "f7ab886f6d0b1a1916665c291e1090980c76cd48",
           "lastSyncedAt": "2026-12-10T16:12:48.521Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0414-third-maximum-number.cpp",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.cpp",
+          "sha": "0547ae9735b76c292ddbd9a976fab65d691bccac",
+          "lastSyncedAt": "2026-12-10T16:18:19.059Z"
         }
       ]
     },
