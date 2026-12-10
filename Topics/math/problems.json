@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:14:20.322Z",
+  "updatedAt": "2026-12-10T16:14:34.725Z",
   "problems": [
     {
       "frontendId": "168",
@@ -144,6 +144,26 @@
           "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
           "sha": "2100ff8a8e6bb829afe1262cccf795b31b913ec9",
           "lastSyncedAt": "2026-12-10T16:14:20.322Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2544",
+      "title": "Alternating Digit Sum",
+      "slug": "alternating-digit-sum",
+      "problemName": "2544-alternating-digit-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-digit-sum/",
+      "folderPath": "2544-alternating-digit-sum/",
+      "readmePath": "2544-alternating-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2544-alternating-digit-sum.cpp",
+          "path": "2544-alternating-digit-sum/2544-alternating-digit-sum.cpp",
+          "sha": "aac0a907cc01876173c225e3f7bca090fd8aaa0d",
+          "lastSyncedAt": "2026-12-10T16:14:34.725Z"
         }
       ]
     },
