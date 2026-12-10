@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T16:16:12.412Z",
+  "updatedAt": "2026-12-10T16:17:14.682Z",
   "problems": [
     {
       "frontendId": "242",
@@ -124,6 +124,26 @@
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
           "lastSyncedAt": "2026-12-10T16:09:02.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "769",
+      "title": "Max Chunks To Make Sorted",
+      "slug": "max-chunks-to-make-sorted",
+      "problemName": "0769-max-chunks-to-make-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+      "folderPath": "0769-max-chunks-to-make-sorted/",
+      "readmePath": "0769-max-chunks-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0769-max-chunks-to-make-sorted.cpp",
+          "path": "0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.cpp",
+          "sha": "5eba2aba24e2f5251334386ca734267cd89c865c",
+          "lastSyncedAt": "2026-12-10T16:17:14.682Z"
         }
       ]
     },
