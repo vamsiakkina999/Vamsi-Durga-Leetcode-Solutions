@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:18:09.356Z",
+  "updatedAt": "2026-12-10T16:18:19.059Z",
   "problems": [
     {
       "frontendId": "73",
@@ -24,6 +24,26 @@
           "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
           "sha": "317315cfce20d4e25ad7d43036d5f63c8ddf2ddc",
           "lastSyncedAt": "2026-12-10T16:16:39.214Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0414-third-maximum-number.cpp",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.cpp",
+          "sha": "0547ae9735b76c292ddbd9a976fab65d691bccac",
+          "lastSyncedAt": "2026-12-10T16:18:19.059Z"
         }
       ]
     },
