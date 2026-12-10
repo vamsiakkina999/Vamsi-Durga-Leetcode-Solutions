@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-10T16:10:12.994Z",
+  "updatedAt": "2026-12-10T16:17:14.682Z",
   "problems": [
+    {
+      "frontendId": "769",
+      "title": "Max Chunks To Make Sorted",
+      "slug": "max-chunks-to-make-sorted",
+      "problemName": "0769-max-chunks-to-make-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+      "folderPath": "0769-max-chunks-to-make-sorted/",
+      "readmePath": "0769-max-chunks-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0769-max-chunks-to-make-sorted.cpp",
+          "path": "0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.cpp",
+          "sha": "5eba2aba24e2f5251334386ca734267cd89c865c",
+          "lastSyncedAt": "2026-12-10T16:17:14.682Z"
+        }
+      ]
+    },
     {
       "frontendId": "1974",
       "title": "Minimum Time to Type Word Using Special Typewriter",
