@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:02:40.374Z",
+  "updatedAt": "2026-12-10T16:02:58.221Z",
   "problems": [
     {
       "frontendId": "205",
@@ -84,6 +84,26 @@
           "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.cpp",
           "sha": "ab4b5b96e3d97e5eab049f8cb8b4cb73f5fac00c",
           "lastSyncedAt": "2026-12-10T15:56:18.717Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "709",
+      "title": "To Lower Case",
+      "slug": "to-lower-case",
+      "problemName": "0709-to-lower-case",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/to-lower-case/",
+      "folderPath": "0709-to-lower-case/",
+      "readmePath": "0709-to-lower-case/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0709-to-lower-case.cpp",
+          "path": "0709-to-lower-case/0709-to-lower-case.cpp",
+          "sha": "20e5cc8c177a9b04856d217087a2e5f718f8d6b0",
+          "lastSyncedAt": "2026-12-10T16:02:58.221Z"
         }
       ]
     },
