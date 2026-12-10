@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:57:06.652Z",
+  "updatedAt": "2026-12-10T15:57:41.283Z",
   "problems": [
     {
       "frontendId": "453",
@@ -64,6 +64,26 @@
           "path": "1436-destination-city/1436-destination-city.cpp",
           "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
           "lastSyncedAt": "2026-12-10T15:57:06.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2678",
+      "title": "Number of Senior Citizens",
+      "slug": "number-of-senior-citizens",
+      "problemName": "2678-number-of-senior-citizens",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-senior-citizens/",
+      "folderPath": "2678-number-of-senior-citizens/",
+      "readmePath": "2678-number-of-senior-citizens/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2678-number-of-senior-citizens.cpp",
+          "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.cpp",
+          "sha": "5ed386e1b73df4fc3f0e055ce752fd8599c0fce2",
+          "lastSyncedAt": "2026-12-10T15:57:41.283Z"
         }
       ]
     }
