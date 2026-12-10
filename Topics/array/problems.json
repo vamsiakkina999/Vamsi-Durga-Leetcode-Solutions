@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:16:39.214Z",
+  "updatedAt": "2026-12-10T16:16:51.064Z",
   "problems": [
     {
       "frontendId": "73",
@@ -104,6 +104,26 @@
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
           "lastSyncedAt": "2026-12-10T16:09:02.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "0766-toeplitz-matrix/",
+      "readmePath": "0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0766-toeplitz-matrix.cpp",
+          "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.cpp",
+          "sha": "1225587c26cc5f8fddcdf179562f03dc038a836d",
+          "lastSyncedAt": "2026-12-10T16:16:51.064Z"
         }
       ]
     },
