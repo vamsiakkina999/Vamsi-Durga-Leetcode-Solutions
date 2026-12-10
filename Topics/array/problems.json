@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:15:26.223Z",
+  "updatedAt": "2026-12-10T16:15:38.958Z",
   "problems": [
     {
       "frontendId": "442",
@@ -244,6 +244,26 @@
           "path": "1720-decode-xored-array/1720-decode-xored-array.cpp",
           "sha": "f4d8c5d69abc5fab0713635c2362d7dde0539ce4",
           "lastSyncedAt": "2026-12-10T16:09:28.349Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1748-sum-of-unique-elements.cpp",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.cpp",
+          "sha": "90a3611c6cbb53b88ecaf19a0737917acf2f68d8",
+          "lastSyncedAt": "2026-12-10T16:15:38.958Z"
         }
       ]
     },
