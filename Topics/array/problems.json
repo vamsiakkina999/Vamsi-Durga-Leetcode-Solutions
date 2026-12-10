@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:58:58.226Z",
+  "updatedAt": "2026-12-10T15:59:11.667Z",
   "problems": [
     {
       "frontendId": "453",
@@ -104,6 +104,26 @@
           "path": "1436-destination-city/1436-destination-city.cpp",
           "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
           "lastSyncedAt": "2026-12-10T15:57:06.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1720",
+      "title": "Decode XORed Array",
+      "slug": "decode-xored-array",
+      "problemName": "1720-decode-xored-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-xored-array/",
+      "folderPath": "1720-decode-xored-array/",
+      "readmePath": "1720-decode-xored-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1720-decode-xored-array.cpp",
+          "path": "1720-decode-xored-array/1720-decode-xored-array.cpp",
+          "sha": "f4d8c5d69abc5fab0713635c2362d7dde0539ce4",
+          "lastSyncedAt": "2026-12-10T15:59:11.667Z"
         }
       ]
     },
