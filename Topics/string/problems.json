@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:16:12.412Z",
+  "updatedAt": "2026-12-10T16:40:40.002Z",
   "problems": [
     {
       "frontendId": "28",
@@ -44,6 +44,26 @@
           "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.cpp",
           "sha": "86bb339a0c5fab33eddae0248e55bb623f301337",
           "lastSyncedAt": "2026-12-10T16:14:09.629Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0171-excel-sheet-column-number.cpp",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.cpp",
+          "sha": "fcda1b60a15b13c56c6984eeefbf45540a16d288",
+          "lastSyncedAt": "2026-12-10T16:40:40.002Z"
         }
       ]
     },
