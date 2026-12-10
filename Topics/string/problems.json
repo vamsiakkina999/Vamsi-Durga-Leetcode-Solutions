@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:01:44.358Z",
+  "updatedAt": "2026-12-10T16:01:56.264Z",
   "problems": [
     {
       "frontendId": "205",
@@ -284,6 +284,26 @@
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "sha": "5ca7aac7c01efa075ab9d7701fe902cc93876f39",
           "lastSyncedAt": "2026-12-10T15:56:47.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2108",
+      "title": "Find First Palindromic String in the Array",
+      "slug": "find-first-palindromic-string-in-the-array",
+      "problemName": "2108-find-first-palindromic-string-in-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-palindromic-string-in-the-array/",
+      "folderPath": "2108-find-first-palindromic-string-in-the-array/",
+      "readmePath": "2108-find-first-palindromic-string-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2108-find-first-palindromic-string-in-the-array.cpp",
+          "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.cpp",
+          "sha": "e8dc5e4262cdde84e643ba6df51b1a6a32c2fe08",
+          "lastSyncedAt": "2026-12-10T16:01:56.264Z"
         }
       ]
     },
