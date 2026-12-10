@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:02:22.044Z",
+  "updatedAt": "2026-12-10T16:02:40.374Z",
   "problems": [
     {
       "frontendId": "205",
@@ -364,6 +364,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.cpp",
           "sha": "ed48a4d2060d9af01ef068c8082a388840863dae",
           "lastSyncedAt": "2026-12-10T15:56:27.808Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2185",
+      "title": "Counting Words With a Given Prefix",
+      "slug": "counting-words-with-a-given-prefix",
+      "problemName": "2185-counting-words-with-a-given-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-words-with-a-given-prefix/",
+      "folderPath": "2185-counting-words-with-a-given-prefix/",
+      "readmePath": "2185-counting-words-with-a-given-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2185-counting-words-with-a-given-prefix.cpp",
+          "path": "2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.cpp",
+          "sha": "287b0bf76d142318ac86d8b4983d45dd0cc85573",
+          "lastSyncedAt": "2026-12-10T16:02:40.374Z"
         }
       ]
     },
