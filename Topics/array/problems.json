@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:09:34.107Z",
+  "updatedAt": "2026-12-10T16:09:38.582Z",
   "problems": [
     {
       "frontendId": "453",
@@ -323,7 +323,7 @@
           "filename": "2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "85e8b403fef11964b99b18408eb64316ea17150d",
-          "lastSyncedAt": "2026-12-10T15:59:30.564Z"
+          "lastSyncedAt": "2026-12-10T16:09:38.582Z"
         }
       ]
     },
