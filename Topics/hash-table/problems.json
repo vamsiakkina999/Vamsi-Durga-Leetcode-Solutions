@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T15:59:30.564Z",
+  "updatedAt": "2026-12-10T16:00:51.215Z",
   "problems": [
     {
       "frontendId": "205",
@@ -64,6 +64,26 @@
           "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
           "sha": "f38b2b2cfc98fd23bfd44c7fd372add7a44e3c3e",
           "lastSyncedAt": "2026-12-10T15:55:27.683Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1935",
+      "title": "Maximum Number of Words You Can Type",
+      "slug": "maximum-number-of-words-you-can-type",
+      "problemName": "1935-maximum-number-of-words-you-can-type",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-words-you-can-type/",
+      "folderPath": "1935-maximum-number-of-words-you-can-type/",
+      "readmePath": "1935-maximum-number-of-words-you-can-type/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1935-maximum-number-of-words-you-can-type.cpp",
+          "path": "1935-maximum-number-of-words-you-can-type/1935-maximum-number-of-words-you-can-type.cpp",
+          "sha": "17901a0f89f867d1b5672e50ab76f14685631de1",
+          "lastSyncedAt": "2026-12-10T16:00:51.215Z"
         }
       ]
     },
