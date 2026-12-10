@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T16:15:38.958Z",
+  "updatedAt": "2026-12-10T16:15:51.909Z",
   "problems": [
     {
       "frontendId": "205",
@@ -24,6 +24,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.cpp",
           "sha": "656a03a903d98bc5d03028b4188aaf0a2505a69b",
           "lastSyncedAt": "2026-12-10T16:06:46.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "0387-first-unique-character-in-a-string/",
+      "readmePath": "0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0387-first-unique-character-in-a-string.cpp",
+          "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.cpp",
+          "sha": "2e3ec46ccfd7f493b89a6d94dff115f6bc7b91dd",
+          "lastSyncedAt": "2026-12-10T16:15:51.909Z"
         }
       ]
     },
