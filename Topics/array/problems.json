@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:00:18.562Z",
+  "updatedAt": "2026-12-10T16:01:27.067Z",
   "problems": [
     {
       "frontendId": "453",
@@ -44,6 +44,26 @@
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
           "lastSyncedAt": "2026-12-10T15:58:30.752Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "804",
+      "title": "Unique Morse Code Words",
+      "slug": "unique-morse-code-words",
+      "problemName": "0804-unique-morse-code-words",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-morse-code-words/",
+      "folderPath": "0804-unique-morse-code-words/",
+      "readmePath": "0804-unique-morse-code-words/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0804-unique-morse-code-words.cpp",
+          "path": "0804-unique-morse-code-words/0804-unique-morse-code-words.cpp",
+          "sha": "050bca99d9a32c1e09f4a90c2a1e00bcb3913886",
+          "lastSyncedAt": "2026-12-10T16:01:27.067Z"
         }
       ]
     },
