@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:19:16.846Z",
+  "updatedAt": "2026-12-10T16:19:27.089Z",
   "problems": [
     {
       "frontendId": "53",
@@ -604,6 +604,26 @@
           "path": "2446-determine-if-two-events-have-conflict/2446-determine-if-two-events-have-conflict.cpp",
           "sha": "62cc7dee34ca284b65035a4439e926a5feb2192e",
           "lastSyncedAt": "2026-12-10T16:09:10.318Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2529",
+      "title": "Maximum Count of Positive Integer and Negative Integer",
+      "slug": "maximum-count-of-positive-integer-and-negative-integer",
+      "problemName": "2529-maximum-count-of-positive-integer-and-negative-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/",
+      "folderPath": "2529-maximum-count-of-positive-integer-and-negative-integer/",
+      "readmePath": "2529-maximum-count-of-positive-integer-and-negative-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
+          "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
+          "sha": "29581c5d78b799c185fb43c5cfb857ab6a51a5f0",
+          "lastSyncedAt": "2026-12-10T16:19:27.089Z"
         }
       ]
     },
