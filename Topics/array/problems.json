@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:03:08.183Z",
+  "updatedAt": "2026-12-10T16:04:17.972Z",
   "problems": [
     {
       "frontendId": "453",
@@ -64,6 +64,26 @@
           "path": "0804-unique-morse-code-words/0804-unique-morse-code-words.cpp",
           "sha": "050bca99d9a32c1e09f4a90c2a1e00bcb3913886",
           "lastSyncedAt": "2026-12-10T16:01:27.067Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "819",
+      "title": "Most Common Word",
+      "slug": "most-common-word",
+      "problemName": "0819-most-common-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-common-word/",
+      "folderPath": "0819-most-common-word/",
+      "readmePath": "0819-most-common-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0819-most-common-word.cpp",
+          "path": "0819-most-common-word/0819-most-common-word.cpp",
+          "sha": "f4cd4862a0540cddb830a7f883534ed0549788aa",
+          "lastSyncedAt": "2026-12-10T16:04:17.972Z"
         }
       ]
     },
