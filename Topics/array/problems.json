@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:57:41.283Z",
+  "updatedAt": "2026-12-10T15:58:13.521Z",
   "problems": [
     {
       "frontendId": "453",
@@ -44,6 +44,26 @@
           "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
           "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
           "lastSyncedAt": "2026-12-10T15:56:04.792Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1018",
+      "title": "Binary Prefix Divisible By 5",
+      "slug": "binary-prefix-divisible-by-5",
+      "problemName": "1018-binary-prefix-divisible-by-5",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-prefix-divisible-by-5/",
+      "folderPath": "1018-binary-prefix-divisible-by-5/",
+      "readmePath": "1018-binary-prefix-divisible-by-5/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1018-binary-prefix-divisible-by-5.cpp",
+          "path": "1018-binary-prefix-divisible-by-5/1018-binary-prefix-divisible-by-5.cpp",
+          "sha": "bb59f2db2b7afcad51eb181b62075e41891eb076",
+          "lastSyncedAt": "2026-12-10T15:58:13.521Z"
         }
       ]
     },
