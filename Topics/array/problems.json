@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:59:11.667Z",
+  "updatedAt": "2026-12-10T15:59:21.303Z",
   "problems": [
     {
       "frontendId": "453",
@@ -184,6 +184,26 @@
           "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.cpp",
           "sha": "5ed386e1b73df4fc3f0e055ce752fd8599c0fce2",
           "lastSyncedAt": "2026-12-10T15:57:41.283Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2798",
+      "title": "Number of Employees Who Met the Target",
+      "slug": "number-of-employees-who-met-the-target",
+      "problemName": "2798-number-of-employees-who-met-the-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-employees-who-met-the-target/",
+      "folderPath": "2798-number-of-employees-who-met-the-target/",
+      "readmePath": "2798-number-of-employees-who-met-the-target/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2798-number-of-employees-who-met-the-target.cpp",
+          "path": "2798-number-of-employees-who-met-the-target/2798-number-of-employees-who-met-the-target.cpp",
+          "sha": "66ad567a73a7432667cb67b433f424e0885bfcac",
+          "lastSyncedAt": "2026-12-10T15:59:21.303Z"
         }
       ]
     }
