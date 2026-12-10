@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:06:38.139Z",
+  "updatedAt": "2026-12-10T16:07:16.362Z",
   "problems": [
     {
       "frontendId": "453",
@@ -83,7 +83,7 @@
           "filename": "3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "28610ea28880ea8b566d8c6a96b0fb1d398cc3e1",
-          "lastSyncedAt": "2026-12-10T15:55:45.282Z"
+          "lastSyncedAt": "2026-12-10T16:07:16.362Z"
         }
       ]
     },
