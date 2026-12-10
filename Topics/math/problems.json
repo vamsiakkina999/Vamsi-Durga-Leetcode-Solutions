@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:14:34.725Z",
+  "updatedAt": "2026-12-10T16:17:56.048Z",
   "problems": [
     {
       "frontendId": "168",
@@ -104,6 +104,26 @@
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp",
           "sha": "8c20d68019f079fec7f84f1c8acb40029f6e9d54",
           "lastSyncedAt": "2026-12-10T16:06:38.139Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "628",
+      "title": "Maximum Product of Three Numbers",
+      "slug": "maximum-product-of-three-numbers",
+      "problemName": "0628-maximum-product-of-three-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-numbers/",
+      "folderPath": "0628-maximum-product-of-three-numbers/",
+      "readmePath": "0628-maximum-product-of-three-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0628-maximum-product-of-three-numbers.cpp",
+          "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
+          "sha": "eaed81538c3c36c5e6ade2ec1d0a8e386d3a6949",
+          "lastSyncedAt": "2026-12-10T16:17:56.048Z"
         }
       ]
     },
