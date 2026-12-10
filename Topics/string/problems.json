@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:04:17.972Z",
+  "updatedAt": "2026-12-10T16:04:39.064Z",
   "problems": [
     {
       "frontendId": "28",
@@ -64,6 +64,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2c24a6b864962fcd33a27684d6539b7be45858d9",
           "lastSyncedAt": "2026-12-10T15:55:37.055Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "459",
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
+      "problemName": "0459-repeated-substring-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-substring-pattern/",
+      "folderPath": "0459-repeated-substring-pattern/",
+      "readmePath": "0459-repeated-substring-pattern/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0459-repeated-substring-pattern.cpp",
+          "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.cpp",
+          "sha": "14c3706e3f09858f4b5d8f1aa24814cb45a504c4",
+          "lastSyncedAt": "2026-12-10T16:04:39.064Z"
         }
       ]
     },
