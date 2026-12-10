@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T11:00:29.437Z",
+  "updatedAt": "2026-12-10T11:00:41.016Z",
   "problems": [
     {
       "frontendId": "205",
@@ -44,6 +44,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2c24a6b864962fcd33a27684d6539b7be45858d9",
           "lastSyncedAt": "2026-12-10T11:00:05.577Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "944",
+      "title": "Delete Columns to Make Sorted",
+      "slug": "delete-columns-to-make-sorted",
+      "problemName": "0944-delete-columns-to-make-sorted",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-columns-to-make-sorted/",
+      "folderPath": "0944-delete-columns-to-make-sorted/",
+      "readmePath": "0944-delete-columns-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0944-delete-columns-to-make-sorted.cpp",
+          "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
+          "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
+          "lastSyncedAt": "2026-12-10T11:00:41.016Z"
         }
       ]
     },
