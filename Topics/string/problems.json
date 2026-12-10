@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:57:53.731Z",
+  "updatedAt": "2026-12-10T15:58:04.717Z",
   "problems": [
     {
       "frontendId": "205",
@@ -344,6 +344,26 @@
           "path": "3019-number-of-changing-keys/3019-number-of-changing-keys.cpp",
           "sha": "92c8954eb2e3a2d01ca31c073d9856f682255882",
           "lastSyncedAt": "2026-12-10T15:57:32.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3340",
+      "title": "Check Balanced String",
+      "slug": "check-balanced-string",
+      "problemName": "3340-check-balanced-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-balanced-string/",
+      "folderPath": "3340-check-balanced-string/",
+      "readmePath": "3340-check-balanced-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3340-check-balanced-string.cpp",
+          "path": "3340-check-balanced-string/3340-check-balanced-string.cpp",
+          "sha": "4012c3259b4f679d1c4bad660eff5c09334da392",
+          "lastSyncedAt": "2026-12-10T15:58:04.717Z"
         }
       ]
     }
