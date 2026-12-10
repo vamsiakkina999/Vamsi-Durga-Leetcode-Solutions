@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:56:57.219Z",
+  "updatedAt": "2026-12-10T15:57:06.652Z",
   "problems": [
     {
       "frontendId": "205",
@@ -104,6 +104,26 @@
           "path": "1374-generate-a-string-with-characters-that-have-odd-counts/1374-generate-a-string-with-characters-that-have-odd-counts.cpp",
           "sha": "d354dafd533512c1d9486096e66c4da54d862be7",
           "lastSyncedAt": "2026-12-10T15:56:36.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1436-destination-city.cpp",
+          "path": "1436-destination-city/1436-destination-city.cpp",
+          "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
+          "lastSyncedAt": "2026-12-10T15:57:06.652Z"
         }
       ]
     },
