@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:59:38.535Z",
+  "updatedAt": "2026-12-10T10:59:50.928Z",
   "problems": [
     {
       "frontendId": "205",
@@ -24,6 +24,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.cpp",
           "sha": "656a03a903d98bc5d03028b4188aaf0a2505a69b",
           "lastSyncedAt": "2026-12-10T10:59:38.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1832",
+      "title": "Check if the Sentence Is Pangram",
+      "slug": "check-if-the-sentence-is-pangram",
+      "problemName": "1832-check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/",
+      "folderPath": "1832-check-if-the-sentence-is-pangram/",
+      "readmePath": "1832-check-if-the-sentence-is-pangram/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1832-check-if-the-sentence-is-pangram.cpp",
+          "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
+          "sha": "f38b2b2cfc98fd23bfd44c7fd372add7a44e3c3e",
+          "lastSyncedAt": "2026-12-10T10:59:50.928Z"
         }
       ]
     }
