@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:11:41.513Z",
+  "updatedAt": "2026-12-10T16:11:52.592Z",
   "problems": [
     {
       "frontendId": "28",
@@ -203,7 +203,7 @@
           "filename": "0917-reverse-only-letters.cpp",
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.cpp",
           "sha": "ccefe615d710f60edb975a12a46e6f99dfccb073",
-          "lastSyncedAt": "2026-12-10T16:03:36.286Z"
+          "lastSyncedAt": "2026-12-10T16:11:52.592Z"
         }
       ]
     },
