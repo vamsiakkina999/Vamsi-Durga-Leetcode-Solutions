@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T16:00:18.562Z",
+  "updatedAt": "2026-12-10T16:02:22.044Z",
   "problems": [
     {
       "frontendId": "747",
@@ -24,6 +24,26 @@
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
           "lastSyncedAt": "2026-12-10T15:58:30.752Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1859",
+      "title": "Sorting the Sentence",
+      "slug": "sorting-the-sentence",
+      "problemName": "1859-sorting-the-sentence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sorting-the-sentence/",
+      "folderPath": "1859-sorting-the-sentence/",
+      "readmePath": "1859-sorting-the-sentence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1859-sorting-the-sentence.cpp",
+          "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.cpp",
+          "sha": "33733d4b2dbaac9b52eed86c4753a55e7b0cdbb5",
+          "lastSyncedAt": "2026-12-10T16:02:22.044Z"
         }
       ]
     },
