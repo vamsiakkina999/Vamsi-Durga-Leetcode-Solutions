@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-10T16:58:40.819Z",
+  "updatedAt": "2026-12-10T16:58:53.339Z",
   "problems": [
     {
       "frontendId": "561",
@@ -43,7 +43,7 @@
           "filename": "0738-monotone-increasing-digits.cpp",
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.cpp",
           "sha": "ba6e0570d2e5ea04ed1065189b47ee05885a15ac",
-          "lastSyncedAt": "2026-12-10T16:58:40.819Z"
+          "lastSyncedAt": "2026-12-10T16:58:53.339Z"
         }
       ]
     },
