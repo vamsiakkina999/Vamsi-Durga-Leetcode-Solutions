@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T16:12:48.521Z",
+  "updatedAt": "2026-12-10T16:13:07.568Z",
   "problems": [
     {
       "frontendId": "389",
@@ -44,6 +44,26 @@
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
           "lastSyncedAt": "2026-12-10T16:09:02.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "1636-sort-array-by-increasing-frequency/",
+      "readmePath": "1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1636-sort-array-by-increasing-frequency.cpp",
+          "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.cpp",
+          "sha": "6a6cb69d99fb8e9f68db4117b1804ca339008b77",
+          "lastSyncedAt": "2026-12-10T16:13:07.568Z"
         }
       ]
     },
