@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:01:02.210Z",
+  "updatedAt": "2026-12-10T16:01:18.380Z",
   "problems": [
     {
       "frontendId": "205",
@@ -304,6 +304,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "4e21fbf327dce9b3b722af10b982b1679ae3cb73",
           "lastSyncedAt": "2026-12-10T15:55:55.168Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2315",
+      "title": "Count Asterisks",
+      "slug": "count-asterisks",
+      "problemName": "2315-count-asterisks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-asterisks/",
+      "folderPath": "2315-count-asterisks/",
+      "readmePath": "2315-count-asterisks/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2315-count-asterisks.cpp",
+          "path": "2315-count-asterisks/2315-count-asterisks.cpp",
+          "sha": "ae36b0c7436556df430e3385f2d119f6fcf3e40a",
+          "lastSyncedAt": "2026-12-10T16:01:18.380Z"
         }
       ]
     },
