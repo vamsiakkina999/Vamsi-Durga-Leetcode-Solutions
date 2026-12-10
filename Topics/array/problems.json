@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:09:02.754Z",
+  "updatedAt": "2026-12-10T16:09:10.318Z",
   "problems": [
     {
       "frontendId": "453",
@@ -263,7 +263,7 @@
           "filename": "2446-determine-if-two-events-have-conflict.cpp",
           "path": "2446-determine-if-two-events-have-conflict/2446-determine-if-two-events-have-conflict.cpp",
           "sha": "62cc7dee34ca284b65035a4439e926a5feb2192e",
-          "lastSyncedAt": "2026-12-10T15:58:47.197Z"
+          "lastSyncedAt": "2026-12-10T16:09:10.318Z"
         }
       ]
     },
