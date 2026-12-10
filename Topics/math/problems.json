@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:10:28.929Z",
+  "updatedAt": "2026-12-10T16:13:20.978Z",
   "problems": [
     {
       "frontendId": "453",
@@ -44,6 +44,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
           "lastSyncedAt": "2026-12-10T16:08:17.915Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2652",
+      "title": "Sum Multiples",
+      "slug": "sum-multiples",
+      "problemName": "2652-sum-multiples",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-multiples/",
+      "folderPath": "2652-sum-multiples/",
+      "readmePath": "2652-sum-multiples/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2652-sum-multiples.cpp",
+          "path": "2652-sum-multiples/2652-sum-multiples.cpp",
+          "sha": "d593ab3e2342b6a0191c2a81a0b84c5adc099d30",
+          "lastSyncedAt": "2026-12-10T16:13:20.978Z"
         }
       ]
     },
