@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:00:36.063Z",
+  "updatedAt": "2026-12-10T16:01:02.210Z",
   "problems": [
     {
       "frontendId": "453",
@@ -124,6 +124,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "sha": "fc0fdedfade0e88c7cd0ddd6f1c358ad8014daed",
           "lastSyncedAt": "2026-12-10T15:59:53.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "2134fea1c41d1f393aed4e9d7f8773ad7037f86a",
+          "lastSyncedAt": "2026-12-10T16:01:02.210Z"
         }
       ]
     }
