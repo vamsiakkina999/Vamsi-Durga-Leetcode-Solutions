@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:07:24.237Z",
+  "updatedAt": "2026-12-10T16:07:31.283Z",
   "problems": [
     {
       "frontendId": "28",
@@ -223,7 +223,7 @@
           "filename": "0944-delete-columns-to-make-sorted.cpp",
           "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
           "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
-          "lastSyncedAt": "2026-12-10T15:56:04.792Z"
+          "lastSyncedAt": "2026-12-10T16:07:31.283Z"
         }
       ]
     },
