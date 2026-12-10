@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-10T16:13:56.020Z",
+  "updatedAt": "2026-12-10T16:15:08.086Z",
   "problems": [
     {
       "frontendId": "231",
@@ -64,6 +64,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "f7ab886f6d0b1a1916665c291e1090980c76cd48",
           "lastSyncedAt": "2026-12-10T16:12:48.521Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0645-set-mismatch.cpp",
+          "path": "0645-set-mismatch/0645-set-mismatch.cpp",
+          "sha": "cebba1e6b7e9151e191dae4f6cea3ffd8f2c3854",
+          "lastSyncedAt": "2026-12-10T16:15:08.086Z"
         }
       ]
     },
