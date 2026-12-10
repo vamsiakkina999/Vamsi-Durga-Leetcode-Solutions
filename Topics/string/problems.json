@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:57:32.667Z",
+  "updatedAt": "2026-12-10T15:57:41.283Z",
   "problems": [
     {
       "frontendId": "205",
@@ -244,6 +244,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "4e21fbf327dce9b3b722af10b982b1679ae3cb73",
           "lastSyncedAt": "2026-12-10T15:55:55.168Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2678",
+      "title": "Number of Senior Citizens",
+      "slug": "number-of-senior-citizens",
+      "problemName": "2678-number-of-senior-citizens",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-senior-citizens/",
+      "folderPath": "2678-number-of-senior-citizens/",
+      "readmePath": "2678-number-of-senior-citizens/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2678-number-of-senior-citizens.cpp",
+          "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.cpp",
+          "sha": "5ed386e1b73df4fc3f0e055ce752fd8599c0fce2",
+          "lastSyncedAt": "2026-12-10T15:57:41.283Z"
         }
       ]
     },
