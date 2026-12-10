@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T15:56:18.717Z",
+  "updatedAt": "2026-12-10T16:01:02.210Z",
   "problems": [
     {
       "frontendId": "657",
@@ -44,6 +44,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "4e21fbf327dce9b3b722af10b982b1679ae3cb73",
           "lastSyncedAt": "2026-12-10T15:55:55.168Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "2134fea1c41d1f393aed4e9d7f8773ad7037f86a",
+          "lastSyncedAt": "2026-12-10T16:01:02.210Z"
         }
       ]
     }
