@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T16:11:22.817Z",
+  "updatedAt": "2026-12-10T16:11:31.829Z",
   "problems": [
     {
       "frontendId": "28",
@@ -143,7 +143,7 @@
           "filename": "0709-to-lower-case.cpp",
           "path": "0709-to-lower-case/0709-to-lower-case.cpp",
           "sha": "20e5cc8c177a9b04856d217087a2e5f718f8d6b0",
-          "lastSyncedAt": "2026-12-10T16:02:58.221Z"
+          "lastSyncedAt": "2026-12-10T16:11:31.829Z"
         }
       ]
     },
