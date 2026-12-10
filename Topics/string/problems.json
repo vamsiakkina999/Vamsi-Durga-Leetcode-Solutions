@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:58:58.226Z",
+  "updatedAt": "2026-12-10T16:00:36.063Z",
   "problems": [
     {
       "frontendId": "205",
@@ -344,6 +344,26 @@
           "path": "2710-remove-trailing-zeros-from-a-string/2710-remove-trailing-zeros-from-a-string.cpp",
           "sha": "9342835e2921e2cedaf3ed4e37e56d8af3233eb7",
           "lastSyncedAt": "2026-12-10T15:56:57.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2864",
+      "title": "Maximum Odd Binary Number",
+      "slug": "maximum-odd-binary-number",
+      "problemName": "2864-maximum-odd-binary-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-odd-binary-number/",
+      "folderPath": "2864-maximum-odd-binary-number/",
+      "readmePath": "2864-maximum-odd-binary-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2864-maximum-odd-binary-number.cpp",
+          "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
+          "sha": "22c99dc32d958cab3ad55a6b07b2883dfbdd0b44",
+          "lastSyncedAt": "2026-12-10T16:00:36.063Z"
         }
       ]
     },
