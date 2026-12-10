@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T16:16:39.214Z",
+  "updatedAt": "2026-12-10T16:20:08.863Z",
   "problems": [
     {
       "frontendId": "73",
@@ -224,6 +224,26 @@
           "path": "1436-destination-city/1436-destination-city.cpp",
           "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
           "lastSyncedAt": "2026-12-10T16:08:08.327Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1512-number-of-good-pairs.cpp",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
+          "sha": "23089f65b918149a0634bfa906427c053e4ca1bf",
+          "lastSyncedAt": "2026-12-10T16:20:08.863Z"
         }
       ]
     },
