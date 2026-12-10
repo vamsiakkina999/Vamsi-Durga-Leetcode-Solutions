@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T16:07:31.283Z",
+  "updatedAt": "2026-12-10T16:08:08.327Z",
   "problems": [
     {
       "frontendId": "453",
@@ -143,7 +143,7 @@
           "filename": "1436-destination-city.cpp",
           "path": "1436-destination-city/1436-destination-city.cpp",
           "sha": "af3d5b8ca682f87e086e045fbd660c71da40d159",
-          "lastSyncedAt": "2026-12-10T15:57:06.652Z"
+          "lastSyncedAt": "2026-12-10T16:08:08.327Z"
         }
       ]
     },
