@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:57:19.262Z",
+  "updatedAt": "2026-12-10T15:57:32.667Z",
   "problems": [
     {
       "frontendId": "205",
@@ -284,6 +284,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "28610ea28880ea8b566d8c6a96b0fb1d398cc3e1",
           "lastSyncedAt": "2026-12-10T15:55:45.282Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3019",
+      "title": "Number of Changing Keys",
+      "slug": "number-of-changing-keys",
+      "problemName": "3019-number-of-changing-keys",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-changing-keys/",
+      "folderPath": "3019-number-of-changing-keys/",
+      "readmePath": "3019-number-of-changing-keys/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3019-number-of-changing-keys.cpp",
+          "path": "3019-number-of-changing-keys/3019-number-of-changing-keys.cpp",
+          "sha": "92c8954eb2e3a2d01ca31c073d9856f682255882",
+          "lastSyncedAt": "2026-12-10T15:57:32.667Z"
         }
       ]
     }
