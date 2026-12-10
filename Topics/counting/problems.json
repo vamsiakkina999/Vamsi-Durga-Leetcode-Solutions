@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "counting",
+    "name": "Counting",
+    "tagId": "61062"
+  },
+  "updatedAt": "2026-12-10T16:00:18.562Z",
+  "problems": [
+    {
+      "frontendId": "3467",
+      "title": "Transform Array by Parity",
+      "slug": "transform-array-by-parity",
+      "problemName": "3467-transform-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transform-array-by-parity/",
+      "folderPath": "3467-transform-array-by-parity/",
+      "readmePath": "3467-transform-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3467-transform-array-by-parity.cpp",
+          "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.cpp",
+          "sha": "025ef6e1dd814bb0a51e3dd190556e49bd341792",
+          "lastSyncedAt": "2026-12-10T16:00:18.562Z"
+        }
+      ]
+    }
+  ]
+}
