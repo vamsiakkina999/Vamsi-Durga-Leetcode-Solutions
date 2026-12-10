@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:40:40.002Z",
+  "updatedAt": "2026-12-10T16:58:40.819Z",
   "problems": [
     {
       "frontendId": "168",
@@ -144,6 +144,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
           "sha": "eaed81538c3c36c5e6ade2ec1d0a8e386d3a6949",
           "lastSyncedAt": "2026-12-10T16:17:56.048Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "738",
+      "title": "Monotone Increasing Digits",
+      "slug": "monotone-increasing-digits",
+      "problemName": "0738-monotone-increasing-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "folderPath": "0738-monotone-increasing-digits/",
+      "readmePath": "0738-monotone-increasing-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0738-monotone-increasing-digits.cpp",
+          "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.cpp",
+          "sha": "ba6e0570d2e5ea04ed1065189b47ee05885a15ac",
+          "lastSyncedAt": "2026-12-10T16:58:40.819Z"
         }
       ]
     },
