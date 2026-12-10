@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:56:27.808Z",
+  "updatedAt": "2026-12-10T15:56:36.875Z",
   "problems": [
     {
       "frontendId": "205",
@@ -84,6 +84,26 @@
           "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
           "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
           "lastSyncedAt": "2026-12-10T15:56:04.792Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1374",
+      "title": "Generate a String With Characters That Have Odd Counts",
+      "slug": "generate-a-string-with-characters-that-have-odd-counts",
+      "problemName": "1374-generate-a-string-with-characters-that-have-odd-counts",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/",
+      "folderPath": "1374-generate-a-string-with-characters-that-have-odd-counts/",
+      "readmePath": "1374-generate-a-string-with-characters-that-have-odd-counts/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1374-generate-a-string-with-characters-that-have-odd-counts.cpp",
+          "path": "1374-generate-a-string-with-characters-that-have-odd-counts/1374-generate-a-string-with-characters-that-have-odd-counts.cpp",
+          "sha": "d354dafd533512c1d9486096e66c4da54d862be7",
+          "lastSyncedAt": "2026-12-10T15:56:36.875Z"
         }
       ]
     },
