@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:36:10.076Z",
+  "updatedAt": "2026-12-12T07:36:28.248Z",
   "problems": [
     {
       "frontendId": "53",
@@ -764,6 +764,26 @@
           "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.cpp",
           "sha": "f317659e5c4adbce886b7f5c82613f4fc385f147",
           "lastSyncedAt": "2026-12-12T07:35:39.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "1929-concatenation-of-array/",
+      "readmePath": "1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1929-concatenation-of-array.cpp",
+          "path": "1929-concatenation-of-array/1929-concatenation-of-array.cpp",
+          "sha": "799c219aa45062fcefed603a611bf91fd5878ec4",
+          "lastSyncedAt": "2026-12-12T07:36:28.248Z"
         }
       ]
     },
