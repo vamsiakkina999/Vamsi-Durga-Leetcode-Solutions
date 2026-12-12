@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:46:40.474Z",
+  "updatedAt": "2026-12-12T07:47:08.436Z",
   "problems": [
     {
       "frontendId": "13",
@@ -564,6 +564,26 @@
           "path": "2032-two-out-of-three/2032-two-out-of-three.cpp",
           "sha": "631a9a7e67b2f6f01dadb32706f9450db9b2ac01",
           "lastSyncedAt": "2026-12-12T07:42:59.514Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2103",
+      "title": "Rings and Rods",
+      "slug": "rings-and-rods",
+      "problemName": "2103-rings-and-rods",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rings-and-rods/",
+      "folderPath": "2103-rings-and-rods/",
+      "readmePath": "2103-rings-and-rods/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2103-rings-and-rods.cpp",
+          "path": "2103-rings-and-rods/2103-rings-and-rods.cpp",
+          "sha": "6526f4329944d205b1e21813d50a8e644bf8ed84",
+          "lastSyncedAt": "2026-12-12T07:47:08.436Z"
         }
       ]
     },
