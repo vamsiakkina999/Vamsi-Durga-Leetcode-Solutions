@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:26:43.167Z",
+  "updatedAt": "2026-12-12T07:27:31.891Z",
   "problems": [
     {
       "frontendId": "73",
@@ -143,7 +143,7 @@
           "filename": "0451-sort-characters-by-frequency.cpp",
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "663573fd5b0d6eaba7c590cad3f2db3925f508c4",
-          "lastSyncedAt": "2026-12-10T16:14:43.727Z"
+          "lastSyncedAt": "2026-12-12T07:27:31.891Z"
         }
       ]
     },
