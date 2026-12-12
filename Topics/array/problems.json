@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:35:39.831Z",
+  "updatedAt": "2026-12-12T07:36:10.076Z",
   "problems": [
     {
       "frontendId": "53",
@@ -504,6 +504,26 @@
           "path": "1018-binary-prefix-divisible-by-5/1018-binary-prefix-divisible-by-5.cpp",
           "sha": "bb59f2db2b7afcad51eb181b62075e41891eb076",
           "lastSyncedAt": "2026-12-12T07:22:17.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "1389-create-target-array-in-the-given-order/",
+      "readmePath": "1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1389-create-target-array-in-the-given-order.cpp",
+          "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.cpp",
+          "sha": "ea3d09e8f3c3412224382091b6d42c796f8aad5e",
+          "lastSyncedAt": "2026-12-12T07:36:10.076Z"
         }
       ]
     },
