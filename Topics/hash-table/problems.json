@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:39:33.114Z",
+  "updatedAt": "2026-12-12T07:39:50.108Z",
   "problems": [
     {
       "frontendId": "73",
@@ -504,6 +504,26 @@
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "85e8b403fef11964b99b18408eb64316ea17150d",
           "lastSyncedAt": "2026-12-12T07:22:52.231Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4048",
+      "title": "Count Values With Equally Spaced Occurrences I",
+      "slug": "count-values-with-equally-spaced-occurrences-i",
+      "problemName": "4048-count-values-with-equally-spaced-occurrences-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-i/",
+      "folderPath": "4048-count-values-with-equally-spaced-occurrences-i/",
+      "readmePath": "4048-count-values-with-equally-spaced-occurrences-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "4048-count-values-with-equally-spaced-occurrences-i.cpp",
+          "path": "4048-count-values-with-equally-spaced-occurrences-i/4048-count-values-with-equally-spaced-occurrences-i.cpp",
+          "sha": "d79ba211eeb6ebcf145d09baab87cd50d23372a7",
+          "lastSyncedAt": "2026-12-12T07:39:50.108Z"
         }
       ]
     },
