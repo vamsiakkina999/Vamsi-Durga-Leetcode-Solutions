@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:34:29.805Z",
+  "updatedAt": "2026-12-12T07:35:06.780Z",
   "problems": [
     {
       "frontendId": "53",
@@ -524,6 +524,26 @@
           "path": "1390-four-divisors/1390-four-divisors.cpp",
           "sha": "35a71672aadd81480c82ce07aad2df9402390867",
           "lastSyncedAt": "2026-12-12T07:34:29.805Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "problemName": "1431-kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+      "folderPath": "1431-kids-with-the-greatest-number-of-candies/",
+      "readmePath": "1431-kids-with-the-greatest-number-of-candies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1431-kids-with-the-greatest-number-of-candies.cpp",
+          "path": "1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.cpp",
+          "sha": "b95a1a99287e0f202d0cf01221d0dea0661eca04",
+          "lastSyncedAt": "2026-12-12T07:35:06.780Z"
         }
       ]
     },
