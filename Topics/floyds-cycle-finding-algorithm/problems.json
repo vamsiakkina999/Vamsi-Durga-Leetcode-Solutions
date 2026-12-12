@@ -5,7 +5,7 @@
     "name": "Floyd's Cycle Finding Algorithm",
     "tagId": "122033"
   },
-  "updatedAt": "2026-12-10T16:19:41.935Z",
+  "updatedAt": "2026-12-12T07:31:30.582Z",
   "problems": [
     {
       "frontendId": "287",
@@ -23,7 +23,7 @@
           "filename": "0287-find-the-duplicate-number.cpp",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
           "sha": "2c7b649fda804c9a2f46c532322fe03676f4daf0",
-          "lastSyncedAt": "2026-12-10T16:19:41.935Z"
+          "lastSyncedAt": "2026-12-12T07:31:30.582Z"
         }
       ]
     }
