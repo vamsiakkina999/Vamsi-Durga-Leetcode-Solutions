@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:42:59.514Z",
+  "updatedAt": "2026-12-12T07:43:15.800Z",
   "problems": [
     {
       "frontendId": "35",
@@ -1184,6 +1184,26 @@
           "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.cpp",
           "sha": "5ed386e1b73df4fc3f0e055ce752fd8599c0fce2",
           "lastSyncedAt": "2026-12-12T07:21:59.377Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2744",
+      "title": "Find Maximum Number of String Pairs",
+      "slug": "find-maximum-number-of-string-pairs",
+      "problemName": "2744-find-maximum-number-of-string-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-maximum-number-of-string-pairs/",
+      "folderPath": "2744-find-maximum-number-of-string-pairs/",
+      "readmePath": "2744-find-maximum-number-of-string-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2744-find-maximum-number-of-string-pairs.cpp",
+          "path": "2744-find-maximum-number-of-string-pairs/2744-find-maximum-number-of-string-pairs.cpp",
+          "sha": "f07c1b22ad9077196d9ee5a58fc0f189377a276b",
+          "lastSyncedAt": "2026-12-12T07:43:15.800Z"
         }
       ]
     },
