@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T07:36:45.591Z",
+  "updatedAt": "2026-12-12T07:41:14.762Z",
   "problems": [
     {
       "frontendId": "169",
@@ -304,6 +304,26 @@
           "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.cpp",
           "sha": "33733d4b2dbaac9b52eed86c4753a55e7b0cdbb5",
           "lastSyncedAt": "2026-12-12T07:24:23.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2148",
+      "title": "Count Elements With Strictly Smaller and Greater Elements ",
+      "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+      "problemName": "2148-count-elements-with-strictly-smaller-and-greater-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/",
+      "folderPath": "2148-count-elements-with-strictly-smaller-and-greater-elements/",
+      "readmePath": "2148-count-elements-with-strictly-smaller-and-greater-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2148-count-elements-with-strictly-smaller-and-greater-elements.cpp",
+          "path": "2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.cpp",
+          "sha": "8e0ae4398f8f5f452f7e7a152ff1a59f8d4fd475",
+          "lastSyncedAt": "2026-12-12T07:41:14.762Z"
         }
       ]
     },
