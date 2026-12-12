@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-12T07:40:47.710Z",
+  "updatedAt": "2026-12-12T07:41:14.762Z",
   "problems": [
     {
       "frontendId": "169",
@@ -144,6 +144,26 @@
           "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.cpp",
           "sha": "90a3611c6cbb53b88ecaf19a0737917acf2f68d8",
           "lastSyncedAt": "2026-12-12T07:28:27.265Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2148",
+      "title": "Count Elements With Strictly Smaller and Greater Elements ",
+      "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+      "problemName": "2148-count-elements-with-strictly-smaller-and-greater-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/",
+      "folderPath": "2148-count-elements-with-strictly-smaller-and-greater-elements/",
+      "readmePath": "2148-count-elements-with-strictly-smaller-and-greater-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2148-count-elements-with-strictly-smaller-and-greater-elements.cpp",
+          "path": "2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.cpp",
+          "sha": "8e0ae4398f8f5f452f7e7a152ff1a59f8d4fd475",
+          "lastSyncedAt": "2026-12-12T07:41:14.762Z"
         }
       ]
     },
