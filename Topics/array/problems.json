@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:40:02.002Z",
+  "updatedAt": "2026-12-12T07:40:16.152Z",
   "problems": [
     {
       "frontendId": "35",
@@ -964,6 +964,26 @@
           "path": "2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.cpp",
           "sha": "287b0bf76d142318ac86d8b4983d45dd0cc85573",
           "lastSyncedAt": "2026-12-12T07:24:35.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2367",
+      "title": "Number of Arithmetic Triplets",
+      "slug": "number-of-arithmetic-triplets",
+      "problemName": "2367-number-of-arithmetic-triplets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-arithmetic-triplets/",
+      "folderPath": "2367-number-of-arithmetic-triplets/",
+      "readmePath": "2367-number-of-arithmetic-triplets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2367-number-of-arithmetic-triplets.cpp",
+          "path": "2367-number-of-arithmetic-triplets/2367-number-of-arithmetic-triplets.cpp",
+          "sha": "180fc381b824aa8b4cb09cdf5c320bf7ce2c4c42",
+          "lastSyncedAt": "2026-12-12T07:40:16.152Z"
         }
       ]
     },
