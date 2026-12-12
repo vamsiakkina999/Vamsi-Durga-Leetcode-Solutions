@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:46:07.112Z",
+  "updatedAt": "2026-12-12T07:46:16.076Z",
   "problems": [
     {
       "frontendId": "13",
@@ -924,6 +924,26 @@
           "path": "2744-find-maximum-number-of-string-pairs/2744-find-maximum-number-of-string-pairs.cpp",
           "sha": "f07c1b22ad9077196d9ee5a58fc0f189377a276b",
           "lastSyncedAt": "2026-12-12T07:43:15.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2828",
+      "title": "Check if a String Is an Acronym of Words",
+      "slug": "check-if-a-string-is-an-acronym-of-words",
+      "problemName": "2828-check-if-a-string-is-an-acronym-of-words",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/",
+      "folderPath": "2828-check-if-a-string-is-an-acronym-of-words/",
+      "readmePath": "2828-check-if-a-string-is-an-acronym-of-words/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2828-check-if-a-string-is-an-acronym-of-words.cpp",
+          "path": "2828-check-if-a-string-is-an-acronym-of-words/2828-check-if-a-string-is-an-acronym-of-words.cpp",
+          "sha": "c876efe76d0d2b4443788dc3e75ee25704c07bed",
+          "lastSyncedAt": "2026-12-12T07:46:16.076Z"
         }
       ]
     },
