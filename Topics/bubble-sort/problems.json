@@ -5,7 +5,7 @@
     "name": "Bubble Sort",
     "tagId": "79848"
   },
-  "updatedAt": "2026-12-10T16:11:13.322Z",
+  "updatedAt": "2026-12-12T07:24:23.924Z",
   "problems": [
     {
       "frontendId": "1859",
@@ -23,7 +23,7 @@
           "filename": "1859-sorting-the-sentence.cpp",
           "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.cpp",
           "sha": "33733d4b2dbaac9b52eed86c4753a55e7b0cdbb5",
-          "lastSyncedAt": "2026-12-10T16:11:13.322Z"
+          "lastSyncedAt": "2026-12-12T07:24:23.924Z"
         }
       ]
     }
