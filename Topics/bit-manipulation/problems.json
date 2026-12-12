@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T07:34:14.571Z",
+  "updatedAt": "2026-12-12T07:42:59.514Z",
   "problems": [
     {
       "frontendId": "231",
@@ -204,6 +204,26 @@
           "path": "1720-decode-xored-array/1720-decode-xored-array.cpp",
           "sha": "f4d8c5d69abc5fab0713635c2362d7dde0539ce4",
           "lastSyncedAt": "2026-12-12T07:22:43.623Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2032",
+      "title": "Two Out of Three",
+      "slug": "two-out-of-three",
+      "problemName": "2032-two-out-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-out-of-three/",
+      "folderPath": "2032-two-out-of-three/",
+      "readmePath": "2032-two-out-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2032-two-out-of-three.cpp",
+          "path": "2032-two-out-of-three/2032-two-out-of-three.cpp",
+          "sha": "631a9a7e67b2f6f01dadb32706f9450db9b2ac01",
+          "lastSyncedAt": "2026-12-12T07:42:59.514Z"
         }
       ]
     }
