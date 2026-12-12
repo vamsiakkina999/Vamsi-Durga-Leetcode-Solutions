@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-12T07:38:26.423Z",
+  "updatedAt": "2026-12-12T07:42:46.799Z",
   "problems": [
     {
       "frontendId": "258",
@@ -144,6 +144,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "4e21fbf327dce9b3b722af10b982b1679ae3cb73",
           "lastSyncedAt": "2026-12-12T07:20:57.471Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3701",
+      "title": "Compute Alternating Sum",
+      "slug": "compute-alternating-sum",
+      "problemName": "3701-compute-alternating-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/compute-alternating-sum/",
+      "folderPath": "3701-compute-alternating-sum/",
+      "readmePath": "3701-compute-alternating-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3701-compute-alternating-sum.cpp",
+          "path": "3701-compute-alternating-sum/3701-compute-alternating-sum.cpp",
+          "sha": "bd7debdef91cc018c2bdd983c7ca963a9c8df9d1",
+          "lastSyncedAt": "2026-12-12T07:42:46.799Z"
         }
       ]
     },
