@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-12T07:25:15.011Z",
+  "updatedAt": "2026-12-12T07:25:55.726Z",
   "problems": [
     {
       "frontendId": "28",
@@ -43,7 +43,7 @@
           "filename": "0459-repeated-substring-pattern.cpp",
           "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.cpp",
           "sha": "14c3706e3f09858f4b5d8f1aa24814cb45a504c4",
-          "lastSyncedAt": "2026-12-10T16:12:32.786Z"
+          "lastSyncedAt": "2026-12-12T07:25:55.726Z"
         }
       ]
     },
