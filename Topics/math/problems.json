@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:33:17.801Z",
+  "updatedAt": "2026-12-12T07:33:30.602Z",
   "problems": [
     {
       "frontendId": "9",
@@ -264,6 +264,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
           "lastSyncedAt": "2026-12-12T07:21:48.669Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2235-add-two-integers.cpp",
+          "path": "2235-add-two-integers/2235-add-two-integers.cpp",
+          "sha": "4c1ed37d8d713af5db4ff96472956f0ef38b7604",
+          "lastSyncedAt": "2026-12-12T07:33:30.602Z"
         }
       ]
     },
