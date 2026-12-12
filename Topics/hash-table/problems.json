@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:37:22.975Z",
+  "updatedAt": "2026-12-12T07:38:40.827Z",
   "problems": [
     {
       "frontendId": "73",
@@ -44,6 +44,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "8991af0abc118df60b6c84da599b958f5617d328",
           "lastSyncedAt": "2026-12-12T07:32:16.941Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0202-happy-number.cpp",
+          "path": "0202-happy-number/0202-happy-number.cpp",
+          "sha": "f142f180480f5f6a920e53fc3cf88f6e4d987790",
+          "lastSyncedAt": "2026-12-12T07:38:40.827Z"
         }
       ]
     },
