@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:46:16.076Z",
+  "updatedAt": "2026-12-12T07:46:26.805Z",
   "problems": [
     {
       "frontendId": "13",
@@ -864,6 +864,26 @@
           "path": "2496-maximum-value-of-a-string-in-an-array/2496-maximum-value-of-a-string-in-an-array.cpp",
           "sha": "7e08312960cea0e986f51b382ccbd3c6b7beb2f6",
           "lastSyncedAt": "2026-12-12T07:43:49.703Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2586",
+      "title": "Count the Number of Vowel Strings in Range",
+      "slug": "count-the-number-of-vowel-strings-in-range",
+      "problemName": "2586-count-the-number-of-vowel-strings-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range/",
+      "folderPath": "2586-count-the-number-of-vowel-strings-in-range/",
+      "readmePath": "2586-count-the-number-of-vowel-strings-in-range/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2586-count-the-number-of-vowel-strings-in-range.cpp",
+          "path": "2586-count-the-number-of-vowel-strings-in-range/2586-count-the-number-of-vowel-strings-in-range.cpp",
+          "sha": "ddc0eca3b0fda48cde981698194046978c54d178",
+          "lastSyncedAt": "2026-12-12T07:46:26.805Z"
         }
       ]
     },
