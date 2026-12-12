@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:20:36.652Z",
+  "updatedAt": "2026-12-12T07:20:41.211Z",
   "problems": [
     {
       "frontendId": "28",
@@ -123,7 +123,7 @@
           "filename": "0345-reverse-vowels-of-a-string.cpp",
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2c24a6b864962fcd33a27684d6539b7be45858d9",
-          "lastSyncedAt": "2026-12-10T16:07:07.237Z"
+          "lastSyncedAt": "2026-12-12T07:20:41.211Z"
         }
       ]
     },
