@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T07:38:40.827Z",
+  "updatedAt": "2026-12-12T07:40:16.152Z",
   "problems": [
     {
       "frontendId": "28",
@@ -184,6 +184,26 @@
           "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.cpp",
           "sha": "e8dc5e4262cdde84e643ba6df51b1a6a32c2fe08",
           "lastSyncedAt": "2026-12-12T07:24:09.095Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2367",
+      "title": "Number of Arithmetic Triplets",
+      "slug": "number-of-arithmetic-triplets",
+      "problemName": "2367-number-of-arithmetic-triplets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-arithmetic-triplets/",
+      "folderPath": "2367-number-of-arithmetic-triplets/",
+      "readmePath": "2367-number-of-arithmetic-triplets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2367-number-of-arithmetic-triplets.cpp",
+          "path": "2367-number-of-arithmetic-triplets/2367-number-of-arithmetic-triplets.cpp",
+          "sha": "180fc381b824aa8b4cb09cdf5c320bf7ce2c4c42",
+          "lastSyncedAt": "2026-12-12T07:40:16.152Z"
         }
       ]
     }
