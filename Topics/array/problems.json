@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:42:20.950Z",
+  "updatedAt": "2026-12-12T07:42:34.851Z",
   "problems": [
     {
       "frontendId": "35",
@@ -1124,6 +1124,26 @@
           "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
           "sha": "29581c5d78b799c185fb43c5cfb857ab6a51a5f0",
           "lastSyncedAt": "2026-12-12T07:31:21.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "2574-left-and-right-sum-differences/",
+      "readmePath": "2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2574-left-and-right-sum-differences.cpp",
+          "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.cpp",
+          "sha": "62eb999e416065cfbe178165b488f323a1e7a207",
+          "lastSyncedAt": "2026-12-12T07:42:34.851Z"
         }
       ]
     },
