@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prime-factorization",
+    "name": "Prime Factorization",
+    "tagId": "79701"
+  },
+  "updatedAt": "2026-12-12T07:34:29.805Z",
+  "problems": [
+    {
+      "frontendId": "1390",
+      "title": "Four Divisors",
+      "slug": "four-divisors",
+      "problemName": "1390-four-divisors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/four-divisors/",
+      "folderPath": "1390-four-divisors/",
+      "readmePath": "1390-four-divisors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1390-four-divisors.cpp",
+          "path": "1390-four-divisors/1390-four-divisors.cpp",
+          "sha": "35a71672aadd81480c82ce07aad2df9402390867",
+          "lastSyncedAt": "2026-12-12T07:34:29.805Z"
+        }
+      ]
+    }
+  ]
+}
