@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:43:49.703Z",
+  "updatedAt": "2026-12-12T07:44:08.959Z",
   "problems": [
     {
       "frontendId": "35",
@@ -1104,6 +1104,26 @@
           "path": "2395-find-subarrays-with-equal-sum/2395-find-subarrays-with-equal-sum.cpp",
           "sha": "d3ad827bf0d2570f81284b2aee3d0e270e1ed9fc",
           "lastSyncedAt": "2026-12-12T07:39:06.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2418-sort-the-people.cpp",
+          "path": "2418-sort-the-people/2418-sort-the-people.cpp",
+          "sha": "e2cfd8e08f7591ecd86fa9a96ab714ec60d2ceb6",
+          "lastSyncedAt": "2026-12-12T07:44:08.959Z"
         }
       ]
     },
