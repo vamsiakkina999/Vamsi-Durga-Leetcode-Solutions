@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:30:43.816Z",
+  "updatedAt": "2026-12-12T07:30:53.598Z",
   "problems": [
     {
       "frontendId": "53",
@@ -283,7 +283,7 @@
           "filename": "0724-find-pivot-index.cpp",
           "path": "0724-find-pivot-index/0724-find-pivot-index.cpp",
           "sha": "46dbf059a2b03e63ba297f7d5e5c96e844693d20",
-          "lastSyncedAt": "2026-12-10T16:18:46.688Z"
+          "lastSyncedAt": "2026-12-12T07:30:53.598Z"
         }
       ]
     },
