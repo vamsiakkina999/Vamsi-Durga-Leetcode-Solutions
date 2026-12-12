@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:27:31.891Z",
+  "updatedAt": "2026-12-12T07:28:01.576Z",
   "problems": [
     {
       "frontendId": "73",
@@ -163,7 +163,7 @@
           "filename": "0645-set-mismatch.cpp",
           "path": "0645-set-mismatch/0645-set-mismatch.cpp",
           "sha": "cebba1e6b7e9151e191dae4f6cea3ffd8f2c3854",
-          "lastSyncedAt": "2026-12-10T16:15:08.086Z"
+          "lastSyncedAt": "2026-12-12T07:28:01.576Z"
         }
       ]
     },
