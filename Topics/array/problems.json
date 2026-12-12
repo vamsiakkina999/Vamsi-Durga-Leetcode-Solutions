@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:38:11.730Z",
+  "updatedAt": "2026-12-12T07:39:06.749Z",
   "problems": [
     {
       "frontendId": "53",
@@ -924,6 +924,26 @@
           "path": "2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.cpp",
           "sha": "287b0bf76d142318ac86d8b4983d45dd0cc85573",
           "lastSyncedAt": "2026-12-12T07:24:35.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2395",
+      "title": "Find Subarrays With Equal Sum",
+      "slug": "find-subarrays-with-equal-sum",
+      "problemName": "2395-find-subarrays-with-equal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subarrays-with-equal-sum/",
+      "folderPath": "2395-find-subarrays-with-equal-sum/",
+      "readmePath": "2395-find-subarrays-with-equal-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2395-find-subarrays-with-equal-sum.cpp",
+          "path": "2395-find-subarrays-with-equal-sum/2395-find-subarrays-with-equal-sum.cpp",
+          "sha": "d3ad827bf0d2570f81284b2aee3d0e270e1ed9fc",
+          "lastSyncedAt": "2026-12-12T07:39:06.749Z"
         }
       ]
     },
