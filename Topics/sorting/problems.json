@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T07:41:34.760Z",
+  "updatedAt": "2026-12-12T07:44:08.959Z",
   "problems": [
     {
       "frontendId": "169",
@@ -344,6 +344,26 @@
           "path": "2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.cpp",
           "sha": "8e0ae4398f8f5f452f7e7a152ff1a59f8d4fd475",
           "lastSyncedAt": "2026-12-12T07:41:14.762Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2418-sort-the-people.cpp",
+          "path": "2418-sort-the-people/2418-sort-the-people.cpp",
+          "sha": "e2cfd8e08f7591ecd86fa9a96ab714ec60d2ceb6",
+          "lastSyncedAt": "2026-12-12T07:44:08.959Z"
         }
       ]
     },
