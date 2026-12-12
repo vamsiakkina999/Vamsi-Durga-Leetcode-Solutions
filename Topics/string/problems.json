@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:46:52.088Z",
+  "updatedAt": "2026-12-12T07:46:58.907Z",
   "problems": [
     {
       "frontendId": "13",
@@ -784,6 +784,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "4e21fbf327dce9b3b722af10b982b1679ae3cb73",
           "lastSyncedAt": "2026-12-12T07:20:57.471Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2255",
+      "title": "Count Prefixes of a Given String",
+      "slug": "count-prefixes-of-a-given-string",
+      "problemName": "2255-count-prefixes-of-a-given-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-prefixes-of-a-given-string/",
+      "folderPath": "2255-count-prefixes-of-a-given-string/",
+      "readmePath": "2255-count-prefixes-of-a-given-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2255-count-prefixes-of-a-given-string.cpp",
+          "path": "2255-count-prefixes-of-a-given-string/2255-count-prefixes-of-a-given-string.cpp",
+          "sha": "1b8b7f98f966345e639d48e73c8a00af56740543",
+          "lastSyncedAt": "2026-12-12T07:46:58.907Z"
         }
       ]
     },
