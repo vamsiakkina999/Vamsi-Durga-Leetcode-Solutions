@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:45:57.266Z",
+  "updatedAt": "2026-12-12T07:46:07.112Z",
   "problems": [
     {
       "frontendId": "13",
@@ -944,6 +944,26 @@
           "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
           "sha": "22c99dc32d958cab3ad55a6b07b2883dfbdd0b44",
           "lastSyncedAt": "2026-12-12T07:23:25.865Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2937",
+      "title": "Make Three Strings Equal",
+      "slug": "make-three-strings-equal",
+      "problemName": "2937-make-three-strings-equal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-three-strings-equal/",
+      "folderPath": "2937-make-three-strings-equal/",
+      "readmePath": "2937-make-three-strings-equal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2937-make-three-strings-equal.cpp",
+          "path": "2937-make-three-strings-equal/2937-make-three-strings-equal.cpp",
+          "sha": "e5b73842c65e1e55c5b50ff77c3d32652416bc4c",
+          "lastSyncedAt": "2026-12-12T07:46:07.112Z"
         }
       ]
     },
