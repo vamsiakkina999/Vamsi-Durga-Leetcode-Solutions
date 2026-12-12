@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:38:04.385Z",
+  "updatedAt": "2026-12-12T07:38:11.730Z",
   "problems": [
     {
       "frontendId": "9",
@@ -24,6 +24,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.py",
           "sha": "b3b16158c25f8ef120d6fbd3deb95745dac8b5cb",
           "lastSyncedAt": "2026-12-12T07:33:04.042Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0066-plus-one.cpp",
+          "path": "0066-plus-one/0066-plus-one.cpp",
+          "sha": "66805ea812a6f85f7eebd0bd9155fa2a3f140fe9",
+          "lastSyncedAt": "2026-12-12T07:38:11.730Z"
         }
       ]
     },
