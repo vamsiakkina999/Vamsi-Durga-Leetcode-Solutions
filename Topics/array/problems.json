@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:36:45.591Z",
+  "updatedAt": "2026-12-12T07:37:10.534Z",
   "problems": [
     {
       "frontendId": "53",
@@ -744,6 +744,26 @@
           "path": "1720-decode-xored-array/1720-decode-xored-array.cpp",
           "sha": "f4d8c5d69abc5fab0713635c2362d7dde0539ce4",
           "lastSyncedAt": "2026-12-12T07:22:43.623Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1732",
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "problemName": "1732-find-the-highest-altitude",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude/",
+      "folderPath": "1732-find-the-highest-altitude/",
+      "readmePath": "1732-find-the-highest-altitude/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1732-find-the-highest-altitude.cpp",
+          "path": "1732-find-the-highest-altitude/1732-find-the-highest-altitude.cpp",
+          "sha": "c1c93f6bdf690972fd694271a8933c7fa987dbdd",
+          "lastSyncedAt": "2026-12-12T07:37:10.534Z"
         }
       ]
     },
