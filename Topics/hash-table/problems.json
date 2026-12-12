@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:26:14.677Z",
+  "updatedAt": "2026-12-12T07:26:43.167Z",
   "problems": [
     {
       "frontendId": "73",
@@ -263,7 +263,7 @@
           "filename": "1636-sort-array-by-increasing-frequency.cpp",
           "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.cpp",
           "sha": "6a6cb69d99fb8e9f68db4117b1804ca339008b77",
-          "lastSyncedAt": "2026-12-10T16:13:07.568Z"
+          "lastSyncedAt": "2026-12-12T07:26:43.167Z"
         }
       ]
     },
