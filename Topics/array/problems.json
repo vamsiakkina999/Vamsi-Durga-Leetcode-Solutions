@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:32:53.704Z",
+  "updatedAt": "2026-12-12T07:34:29.805Z",
   "problems": [
     {
       "frontendId": "53",
@@ -504,6 +504,26 @@
           "path": "1018-binary-prefix-divisible-by-5/1018-binary-prefix-divisible-by-5.cpp",
           "sha": "bb59f2db2b7afcad51eb181b62075e41891eb076",
           "lastSyncedAt": "2026-12-12T07:22:17.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1390",
+      "title": "Four Divisors",
+      "slug": "four-divisors",
+      "problemName": "1390-four-divisors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/four-divisors/",
+      "folderPath": "1390-four-divisors/",
+      "readmePath": "1390-four-divisors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1390-four-divisors.cpp",
+          "path": "1390-four-divisors/1390-four-divisors.cpp",
+          "sha": "35a71672aadd81480c82ce07aad2df9402390867",
+          "lastSyncedAt": "2026-12-12T07:34:29.805Z"
         }
       ]
     },
