@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-12T07:36:28.248Z",
+  "updatedAt": "2026-12-12T07:38:26.423Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0258-add-digits.cpp",
+          "path": "0258-add-digits/0258-add-digits.cpp",
+          "sha": "bb97d85c5d99492a34c343f077ef18f23df4d6ad",
+          "lastSyncedAt": "2026-12-12T07:38:26.423Z"
+        }
+      ]
+    },
     {
       "frontendId": "412",
       "title": "Fizz Buzz",
