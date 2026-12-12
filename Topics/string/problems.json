@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:46:58.907Z",
+  "updatedAt": "2026-12-12T07:47:08.436Z",
   "problems": [
     {
       "frontendId": "13",
@@ -684,6 +684,26 @@
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "sha": "5ca7aac7c01efa075ab9d7701fe902cc93876f39",
           "lastSyncedAt": "2026-12-12T07:21:28.412Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2103",
+      "title": "Rings and Rods",
+      "slug": "rings-and-rods",
+      "problemName": "2103-rings-and-rods",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rings-and-rods/",
+      "folderPath": "2103-rings-and-rods/",
+      "readmePath": "2103-rings-and-rods/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2103-rings-and-rods.cpp",
+          "path": "2103-rings-and-rods/2103-rings-and-rods.cpp",
+          "sha": "6526f4329944d205b1e21813d50a8e644bf8ed84",
+          "lastSyncedAt": "2026-12-12T07:47:08.436Z"
         }
       ]
     },
