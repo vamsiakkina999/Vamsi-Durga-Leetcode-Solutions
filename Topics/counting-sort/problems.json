@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-12T07:30:05.608Z",
+  "updatedAt": "2026-12-12T07:36:45.591Z",
   "problems": [
     {
       "frontendId": "561",
@@ -24,6 +24,26 @@
           "path": "0561-array-partition/0561-array-partition.cpp",
           "sha": "81e30d608068095982345041ae26397cb144a912",
           "lastSyncedAt": "2026-12-12T07:30:05.608Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "problemName": "1365-how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "folderPath": "1365-how-many-numbers-are-smaller-than-the-current-number/",
+      "readmePath": "1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.cpp",
+          "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.cpp",
+          "sha": "e332dec5c02e50cec45951a04a1515fbba878c35",
+          "lastSyncedAt": "2026-12-12T07:36:45.591Z"
         }
       ]
     }
