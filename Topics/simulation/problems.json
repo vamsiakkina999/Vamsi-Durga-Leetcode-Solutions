@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-12T07:29:26.330Z",
+  "updatedAt": "2026-12-12T07:33:47.248Z",
   "problems": [
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0412-fizz-buzz.cpp",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.cpp",
+          "sha": "e7868ef893677c53a48525f41a4ce0dcbe7e1cd3",
+          "lastSyncedAt": "2026-12-12T07:33:47.248Z"
+        }
+      ]
+    },
     {
       "frontendId": "657",
       "title": "Robot Return to Origin",
