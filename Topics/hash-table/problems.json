@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:45:45.131Z",
+  "updatedAt": "2026-12-12T07:46:40.474Z",
   "problems": [
     {
       "frontendId": "13",
@@ -564,6 +564,26 @@
           "path": "2032-two-out-of-three/2032-two-out-of-three.cpp",
           "sha": "631a9a7e67b2f6f01dadb32706f9450db9b2ac01",
           "lastSyncedAt": "2026-12-12T07:42:59.514Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2351",
+      "title": "First Letter to Appear Twice",
+      "slug": "first-letter-to-appear-twice",
+      "problemName": "2351-first-letter-to-appear-twice",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+      "folderPath": "2351-first-letter-to-appear-twice/",
+      "readmePath": "2351-first-letter-to-appear-twice/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2351-first-letter-to-appear-twice.cpp",
+          "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.cpp",
+          "sha": "a45814f62130646e8f89107cfcaa80acf5e10faf",
+          "lastSyncedAt": "2026-12-12T07:46:40.474Z"
         }
       ]
     },
