@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:44:39.206Z",
+  "updatedAt": "2026-12-12T07:45:45.131Z",
   "problems": [
     {
       "frontendId": "13",
@@ -644,6 +644,26 @@
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "85e8b403fef11964b99b18408eb64316ea17150d",
           "lastSyncedAt": "2026-12-12T07:22:52.231Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3120",
+      "title": "Count the Number of Special Characters I",
+      "slug": "count-the-number-of-special-characters-i",
+      "problemName": "3120-count-the-number-of-special-characters-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-special-characters-i/",
+      "folderPath": "3120-count-the-number-of-special-characters-i/",
+      "readmePath": "3120-count-the-number-of-special-characters-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3120-count-the-number-of-special-characters-i.cpp",
+          "path": "3120-count-the-number-of-special-characters-i/3120-count-the-number-of-special-characters-i.cpp",
+          "sha": "a003a3e69e6d00baf149d17da6b0f5c82b282201",
+          "lastSyncedAt": "2026-12-12T07:45:45.131Z"
         }
       ]
     },
