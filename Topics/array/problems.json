@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:42:46.799Z",
+  "updatedAt": "2026-12-12T07:42:59.514Z",
   "problems": [
     {
       "frontendId": "35",
@@ -984,6 +984,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e27104d863004860f2b9af53c2bea26b2ecb4a90",
           "lastSyncedAt": "2026-12-12T07:22:35.478Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2032",
+      "title": "Two Out of Three",
+      "slug": "two-out-of-three",
+      "problemName": "2032-two-out-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-out-of-three/",
+      "folderPath": "2032-two-out-of-three/",
+      "readmePath": "2032-two-out-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2032-two-out-of-three.cpp",
+          "path": "2032-two-out-of-three/2032-two-out-of-three.cpp",
+          "sha": "631a9a7e67b2f6f01dadb32706f9450db9b2ac01",
+          "lastSyncedAt": "2026-12-12T07:42:59.514Z"
         }
       ]
     },
