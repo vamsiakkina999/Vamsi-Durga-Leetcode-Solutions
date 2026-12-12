@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:35:27.836Z",
+  "updatedAt": "2026-12-12T07:35:39.831Z",
   "problems": [
     {
       "frontendId": "53",
@@ -724,6 +724,26 @@
           "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.cpp",
           "sha": "90a3611c6cbb53b88ecaf19a0737917acf2f68d8",
           "lastSyncedAt": "2026-12-12T07:28:27.265Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1773-count-items-matching-a-rule.cpp",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.cpp",
+          "sha": "f317659e5c4adbce886b7f5c82613f4fc385f147",
+          "lastSyncedAt": "2026-12-12T07:35:39.831Z"
         }
       ]
     },
