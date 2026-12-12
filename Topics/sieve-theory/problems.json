@@ -5,7 +5,7 @@
     "name": "Sieve Theory",
     "tagId": "122048"
   },
-  "updatedAt": "2026-12-12T07:34:29.805Z",
+  "updatedAt": "2026-12-12T07:34:49.632Z",
   "problems": [
     {
       "frontendId": "1390",
@@ -24,6 +24,26 @@
           "path": "1390-four-divisors/1390-four-divisors.cpp",
           "sha": "35a71672aadd81480c82ce07aad2df9402390867",
           "lastSyncedAt": "2026-12-12T07:34:29.805Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "1952-three-divisors/",
+      "readmePath": "1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1952-three-divisors.cpp",
+          "path": "1952-three-divisors/1952-three-divisors.cpp",
+          "sha": "4d582606e4fd016a09da0493194acd56c5577c47",
+          "lastSyncedAt": "2026-12-12T07:34:49.632Z"
         }
       ]
     }
