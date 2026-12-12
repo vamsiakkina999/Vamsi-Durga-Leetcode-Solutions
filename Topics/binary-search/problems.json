@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-10T16:19:41.935Z",
+  "updatedAt": "2026-12-12T07:30:43.816Z",
   "problems": [
     {
       "frontendId": "74",
@@ -23,7 +23,7 @@
           "filename": "0074-search-a-2d-matrix.cpp",
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.cpp",
           "sha": "1e346f523975982826dc1eecdb88b2033da3c5bf",
-          "lastSyncedAt": "2026-12-10T16:18:30.752Z"
+          "lastSyncedAt": "2026-12-12T07:30:43.816Z"
         }
       ]
     },
