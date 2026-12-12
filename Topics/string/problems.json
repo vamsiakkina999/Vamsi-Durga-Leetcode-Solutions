@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:19:58.212Z",
+  "updatedAt": "2026-12-12T07:20:15.863Z",
   "problems": [
     {
       "frontendId": "28",
@@ -83,7 +83,7 @@
           "filename": "0205-isomorphic-strings.cpp",
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.cpp",
           "sha": "656a03a903d98bc5d03028b4188aaf0a2505a69b",
-          "lastSyncedAt": "2026-12-10T16:06:46.728Z"
+          "lastSyncedAt": "2026-12-12T07:20:15.863Z"
         }
       ]
     },
