@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T07:40:16.152Z",
+  "updatedAt": "2026-12-12T07:41:34.760Z",
   "problems": [
     {
       "frontendId": "28",
@@ -84,6 +84,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2c24a6b864962fcd33a27684d6539b7be45858d9",
           "lastSyncedAt": "2026-12-12T07:20:41.211Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0349-intersection-of-two-arrays.cpp",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
+          "sha": "a2a80c1692539f1d8bae95e656048897433f7a2b",
+          "lastSyncedAt": "2026-12-12T07:41:34.760Z"
         }
       ]
     },
