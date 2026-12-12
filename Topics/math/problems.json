@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:42:20.950Z",
+  "updatedAt": "2026-12-12T07:45:07.844Z",
   "problems": [
     {
       "frontendId": "7",
@@ -724,6 +724,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "28610ea28880ea8b566d8c6a96b0fb1d398cc3e1",
           "lastSyncedAt": "2026-12-12T07:20:48.352Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3274",
+      "title": "Check if Two Chessboard Squares Have the Same Color",
+      "slug": "check-if-two-chessboard-squares-have-the-same-color",
+      "problemName": "3274-check-if-two-chessboard-squares-have-the-same-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-chessboard-squares-have-the-same-color/",
+      "folderPath": "3274-check-if-two-chessboard-squares-have-the-same-color/",
+      "readmePath": "3274-check-if-two-chessboard-squares-have-the-same-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3274-check-if-two-chessboard-squares-have-the-same-color.cpp",
+          "path": "3274-check-if-two-chessboard-squares-have-the-same-color/3274-check-if-two-chessboard-squares-have-the-same-color.cpp",
+          "sha": "50d11b0739ae35fe40f9e583d45f0c97f600c9bf",
+          "lastSyncedAt": "2026-12-12T07:45:07.844Z"
         }
       ]
     },
