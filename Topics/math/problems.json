@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:33:04.042Z",
+  "updatedAt": "2026-12-12T07:33:11.426Z",
   "problems": [
     {
       "frontendId": "9",
@@ -164,6 +164,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
           "sha": "eaed81538c3c36c5e6ade2ec1d0a8e386d3a6949",
           "lastSyncedAt": "2026-12-12T07:30:19.556Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "728",
+      "title": "Self Dividing Numbers",
+      "slug": "self-dividing-numbers",
+      "problemName": "0728-self-dividing-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/self-dividing-numbers/",
+      "folderPath": "0728-self-dividing-numbers/",
+      "readmePath": "0728-self-dividing-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0728-self-dividing-numbers.cpp",
+          "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.cpp",
+          "sha": "1476bf791a6319ac9b40251dd966f32802affee5",
+          "lastSyncedAt": "2026-12-12T07:33:11.426Z"
         }
       ]
     },
