@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:42:34.851Z",
+  "updatedAt": "2026-12-12T07:42:46.799Z",
   "problems": [
     {
       "frontendId": "35",
@@ -1264,6 +1264,26 @@
           "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.cpp",
           "sha": "025ef6e1dd814bb0a51e3dd190556e49bd341792",
           "lastSyncedAt": "2026-12-12T07:23:14.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3701",
+      "title": "Compute Alternating Sum",
+      "slug": "compute-alternating-sum",
+      "problemName": "3701-compute-alternating-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/compute-alternating-sum/",
+      "folderPath": "3701-compute-alternating-sum/",
+      "readmePath": "3701-compute-alternating-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3701-compute-alternating-sum.cpp",
+          "path": "3701-compute-alternating-sum/3701-compute-alternating-sum.cpp",
+          "sha": "bd7debdef91cc018c2bdd983c7ca963a9c8df9d1",
+          "lastSyncedAt": "2026-12-12T07:42:46.799Z"
         }
       ]
     },
