@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:43:15.800Z",
+  "updatedAt": "2026-12-12T07:43:49.703Z",
   "problems": [
     {
       "frontendId": "13",
@@ -824,6 +824,26 @@
           "path": "2446-determine-if-two-events-have-conflict/2446-determine-if-two-events-have-conflict.cpp",
           "sha": "62cc7dee34ca284b65035a4439e926a5feb2192e",
           "lastSyncedAt": "2026-12-12T07:22:29.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2496",
+      "title": "Maximum Value of a String in an Array",
+      "slug": "maximum-value-of-a-string-in-an-array",
+      "problemName": "2496-maximum-value-of-a-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-value-of-a-string-in-an-array/",
+      "folderPath": "2496-maximum-value-of-a-string-in-an-array/",
+      "readmePath": "2496-maximum-value-of-a-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2496-maximum-value-of-a-string-in-an-array.cpp",
+          "path": "2496-maximum-value-of-a-string-in-an-array/2496-maximum-value-of-a-string-in-an-array.cpp",
+          "sha": "7e08312960cea0e986f51b382ccbd3c6b7beb2f6",
+          "lastSyncedAt": "2026-12-12T07:43:49.703Z"
         }
       ]
     },
