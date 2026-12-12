@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:23:04.151Z",
+  "updatedAt": "2026-12-12T07:23:10.130Z",
   "problems": [
     {
       "frontendId": "168",
@@ -323,7 +323,7 @@
           "filename": "3300-minimum-element-after-replacement-with-digit-sum.cpp",
           "path": "3300-minimum-element-after-replacement-with-digit-sum/3300-minimum-element-after-replacement-with-digit-sum.cpp",
           "sha": "9ba38c7d014b76238005be0c66832eed5141eef3",
-          "lastSyncedAt": "2026-12-10T16:09:58.967Z"
+          "lastSyncedAt": "2026-12-12T07:23:10.130Z"
         }
       ]
     },
