@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:42:00.348Z",
+  "updatedAt": "2026-12-12T07:42:20.950Z",
   "problems": [
     {
       "frontendId": "7",
@@ -724,6 +724,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "28610ea28880ea8b566d8c6a96b0fb1d398cc3e1",
           "lastSyncedAt": "2026-12-12T07:20:48.352Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3289",
+      "title": "The Two Sneaky Numbers of Digitville",
+      "slug": "the-two-sneaky-numbers-of-digitville",
+      "problemName": "3289-the-two-sneaky-numbers-of-digitville",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/",
+      "folderPath": "3289-the-two-sneaky-numbers-of-digitville/",
+      "readmePath": "3289-the-two-sneaky-numbers-of-digitville/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3289-the-two-sneaky-numbers-of-digitville.cpp",
+          "path": "3289-the-two-sneaky-numbers-of-digitville/3289-the-two-sneaky-numbers-of-digitville.cpp",
+          "sha": "e13f6e5055b2e96de2dc1af3fe2106d6e928ed8f",
+          "lastSyncedAt": "2026-12-12T07:42:20.950Z"
         }
       ]
     },
