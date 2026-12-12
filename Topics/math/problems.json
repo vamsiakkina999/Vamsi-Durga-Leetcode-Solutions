@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T07:38:26.423Z",
+  "updatedAt": "2026-12-12T07:38:40.827Z",
   "problems": [
     {
       "frontendId": "9",
@@ -84,6 +84,26 @@
           "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.cpp",
           "sha": "fcda1b60a15b13c56c6984eeefbf45540a16d288",
           "lastSyncedAt": "2026-12-12T07:19:58.212Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0202-happy-number.cpp",
+          "path": "0202-happy-number/0202-happy-number.cpp",
+          "sha": "f142f180480f5f6a920e53fc3cf88f6e4d987790",
+          "lastSyncedAt": "2026-12-12T07:38:40.827Z"
         }
       ]
     },
