@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:45:07.844Z",
+  "updatedAt": "2026-12-12T07:45:28.839Z",
   "problems": [
     {
       "frontendId": "13",
@@ -984,6 +984,26 @@
           "path": "3019-number-of-changing-keys/3019-number-of-changing-keys.cpp",
           "sha": "92c8954eb2e3a2d01ca31c073d9856f682255882",
           "lastSyncedAt": "2026-12-12T07:21:55.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3210",
+      "title": "Find the Encrypted String",
+      "slug": "find-the-encrypted-string",
+      "problemName": "3210-find-the-encrypted-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-encrypted-string/",
+      "folderPath": "3210-find-the-encrypted-string/",
+      "readmePath": "3210-find-the-encrypted-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3210-find-the-encrypted-string.cpp",
+          "path": "3210-find-the-encrypted-string/3210-find-the-encrypted-string.cpp",
+          "sha": "ca50fe25f66d22cc6e008d798573dbaf34232568",
+          "lastSyncedAt": "2026-12-12T07:45:28.839Z"
         }
       ]
     },
