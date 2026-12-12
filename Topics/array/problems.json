@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:37:10.534Z",
+  "updatedAt": "2026-12-12T07:37:22.975Z",
   "problems": [
     {
       "frontendId": "53",
@@ -484,6 +484,26 @@
           "path": "0944-delete-columns-to-make-sorted/0944-delete-columns-to-make-sorted.cpp",
           "sha": "ab63ca3319f590ac0d4ad0bee41b57ed66705e8f",
           "lastSyncedAt": "2026-12-12T07:21:04.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1002-find-common-characters.cpp",
+          "path": "1002-find-common-characters/1002-find-common-characters.cpp",
+          "sha": "c2164f33a5e952ff9e1e2c143f68e699371d07af",
+          "lastSyncedAt": "2026-12-12T07:37:22.975Z"
         }
       ]
     },
