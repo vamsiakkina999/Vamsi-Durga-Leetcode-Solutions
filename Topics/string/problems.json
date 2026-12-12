@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:45:45.131Z",
+  "updatedAt": "2026-12-12T07:45:57.266Z",
   "problems": [
     {
       "frontendId": "13",
@@ -984,6 +984,26 @@
           "path": "3019-number-of-changing-keys/3019-number-of-changing-keys.cpp",
           "sha": "92c8954eb2e3a2d01ca31c073d9856f682255882",
           "lastSyncedAt": "2026-12-12T07:21:55.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3114",
+      "title": "Latest Time You Can Obtain After Replacing Characters",
+      "slug": "latest-time-you-can-obtain-after-replacing-characters",
+      "problemName": "3114-latest-time-you-can-obtain-after-replacing-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters/",
+      "folderPath": "3114-latest-time-you-can-obtain-after-replacing-characters/",
+      "readmePath": "3114-latest-time-you-can-obtain-after-replacing-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3114-latest-time-you-can-obtain-after-replacing-characters.cpp",
+          "path": "3114-latest-time-you-can-obtain-after-replacing-characters/3114-latest-time-you-can-obtain-after-replacing-characters.cpp",
+          "sha": "58bb81ad7d370d7a56b8d4115883648a3804e7fa",
+          "lastSyncedAt": "2026-12-12T07:45:57.266Z"
         }
       ]
     },
