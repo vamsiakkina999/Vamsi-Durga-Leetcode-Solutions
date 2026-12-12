@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T07:31:30.582Z",
+  "updatedAt": "2026-12-12T07:33:17.801Z",
   "problems": [
     {
       "frontendId": "231",
@@ -84,6 +84,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "f7ab886f6d0b1a1916665c291e1090980c76cd48",
           "lastSyncedAt": "2026-12-12T07:26:14.677Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "405",
+      "title": "Convert a Number to Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "problemName": "0405-convert-a-number-to-hexadecimal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/",
+      "folderPath": "0405-convert-a-number-to-hexadecimal/",
+      "readmePath": "0405-convert-a-number-to-hexadecimal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0405-convert-a-number-to-hexadecimal.cpp",
+          "path": "0405-convert-a-number-to-hexadecimal/0405-convert-a-number-to-hexadecimal.cpp",
+          "sha": "86abc2e2a25c3b4f57f6b1e0a0923b9a34f6a5f2",
+          "lastSyncedAt": "2026-12-12T07:33:17.801Z"
         }
       ]
     },
