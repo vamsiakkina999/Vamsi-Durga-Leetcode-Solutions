@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T07:33:38.289Z",
+  "updatedAt": "2026-12-12T07:34:14.571Z",
   "problems": [
     {
       "frontendId": "231",
@@ -164,6 +164,26 @@
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "sha": "591e92c5d8c10a07ade41980cc32a580f337878d",
           "lastSyncedAt": "2026-12-12T07:33:38.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1486",
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "problemName": "1486-xor-operation-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "folderPath": "1486-xor-operation-in-an-array/",
+      "readmePath": "1486-xor-operation-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1486-xor-operation-in-an-array.cpp",
+          "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.cpp",
+          "sha": "1f5396dfb116185f74639ffd039be04f0d11b6cb",
+          "lastSyncedAt": "2026-12-12T07:34:14.571Z"
         }
       ]
     },
