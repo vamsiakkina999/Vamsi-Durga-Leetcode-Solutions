@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T07:33:47.248Z",
+  "updatedAt": "2026-12-12T07:35:39.831Z",
   "problems": [
     {
       "frontendId": "28",
@@ -504,6 +504,26 @@
           "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.cpp",
           "sha": "bb8d3cf09f592c4d3053eb351ee61add3da15b1e",
           "lastSyncedAt": "2026-12-12T07:22:07.309Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1773-count-items-matching-a-rule.cpp",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.cpp",
+          "sha": "f317659e5c4adbce886b7f5c82613f4fc385f147",
+          "lastSyncedAt": "2026-12-12T07:35:39.831Z"
         }
       ]
     },
