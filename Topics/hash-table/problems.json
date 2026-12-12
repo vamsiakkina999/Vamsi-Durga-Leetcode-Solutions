@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T07:42:20.950Z",
+  "updatedAt": "2026-12-12T07:42:59.514Z",
   "problems": [
     {
       "frontendId": "13",
@@ -544,6 +544,26 @@
           "path": "1935-maximum-number-of-words-you-can-type/1935-maximum-number-of-words-you-can-type.cpp",
           "sha": "17901a0f89f867d1b5672e50ab76f14685631de1",
           "lastSyncedAt": "2026-12-12T07:23:34.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2032",
+      "title": "Two Out of Three",
+      "slug": "two-out-of-three",
+      "problemName": "2032-two-out-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-out-of-three/",
+      "folderPath": "2032-two-out-of-three/",
+      "readmePath": "2032-two-out-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2032-two-out-of-three.cpp",
+          "path": "2032-two-out-of-three/2032-two-out-of-three.cpp",
+          "sha": "631a9a7e67b2f6f01dadb32706f9450db9b2ac01",
+          "lastSyncedAt": "2026-12-12T07:42:59.514Z"
         }
       ]
     },
