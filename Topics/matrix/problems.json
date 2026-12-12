@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-10T16:18:30.752Z",
+  "updatedAt": "2026-12-12T07:29:04.332Z",
   "problems": [
     {
       "frontendId": "73",
@@ -103,7 +103,7 @@
           "filename": "1572-matrix-diagonal-sum.cpp",
           "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.cpp",
           "sha": "6850de126417161d5bc4c618adb5da32416ec984",
-          "lastSyncedAt": "2026-12-10T16:16:25.623Z"
+          "lastSyncedAt": "2026-12-12T07:29:04.332Z"
         }
       ]
     }
