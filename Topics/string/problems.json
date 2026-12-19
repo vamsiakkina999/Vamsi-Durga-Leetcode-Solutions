@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:51:30.717Z",
+  "updatedAt": "2026-12-19T06:51:40.850Z",
   "problems": [
     {
       "frontendId": "13",
@@ -424,6 +424,26 @@
           "path": "1002-find-common-characters/1002-find-common-characters.cpp",
           "sha": "c2164f33a5e952ff9e1e2c143f68e699371d07af",
           "lastSyncedAt": "2026-12-19T06:45:10.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1309",
+      "title": "Decrypt String from Alphabet to Integer Mapping",
+      "slug": "decrypt-string-from-alphabet-to-integer-mapping",
+      "problemName": "1309-decrypt-string-from-alphabet-to-integer-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decrypt-string-from-alphabet-to-integer-mapping/",
+      "folderPath": "1309-decrypt-string-from-alphabet-to-integer-mapping/",
+      "readmePath": "1309-decrypt-string-from-alphabet-to-integer-mapping/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1309-decrypt-string-from-alphabet-to-integer-mapping.cpp",
+          "path": "1309-decrypt-string-from-alphabet-to-integer-mapping/1309-decrypt-string-from-alphabet-to-integer-mapping.cpp",
+          "sha": "2bf91dcb09073511759688ca69f0a77fcbc87fa8",
+          "lastSyncedAt": "2026-12-19T06:51:40.850Z"
         }
       ]
     },
