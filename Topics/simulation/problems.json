@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T07:01:40.786Z",
+  "updatedAt": "2026-12-19T07:02:19.870Z",
   "problems": [
     {
       "frontendId": "258",
@@ -344,6 +344,26 @@
           "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
           "sha": "2134fea1c41d1f393aed4e9d7f8773ad7037f86a",
           "lastSyncedAt": "2026-12-19T06:34:24.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3925",
+      "title": "Concatenate Array With Reverse",
+      "slug": "concatenate-array-with-reverse",
+      "problemName": "3925-concatenate-array-with-reverse",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenate-array-with-reverse/",
+      "folderPath": "3925-concatenate-array-with-reverse/",
+      "readmePath": "3925-concatenate-array-with-reverse/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3925-concatenate-array-with-reverse.cpp",
+          "path": "3925-concatenate-array-with-reverse/3925-concatenate-array-with-reverse.cpp",
+          "sha": "7fe15b231ee4ebc4cc3cb4a9275e0e6571e9464a",
+          "lastSyncedAt": "2026-12-19T07:02:19.870Z"
         }
       ]
     }
