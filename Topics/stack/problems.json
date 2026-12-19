@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-19T07:03:50.977Z",
+  "updatedAt": "2026-12-19T07:04:03.373Z",
   "problems": [
     {
       "frontendId": "94",
@@ -104,6 +104,26 @@
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.cpp",
           "sha": "c72f08ff82140553049e08b15ef22c3844f7d31d",
           "lastSyncedAt": "2026-12-19T06:56:59.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3174",
+      "title": "Clear Digits",
+      "slug": "clear-digits",
+      "problemName": "3174-clear-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+      "folderPath": "3174-clear-digits/",
+      "readmePath": "3174-clear-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3174-clear-digits.cpp",
+          "path": "3174-clear-digits/3174-clear-digits.cpp",
+          "sha": "c802209b7fe1ae486f0679f4e1013b72d12362cc",
+          "lastSyncedAt": "2026-12-19T07:04:03.373Z"
         }
       ]
     }
