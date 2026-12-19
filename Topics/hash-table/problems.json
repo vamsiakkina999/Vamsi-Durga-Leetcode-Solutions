@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:57:36.807Z",
+  "updatedAt": "2026-12-19T06:58:02.413Z",
   "problems": [
     {
       "frontendId": "13",
@@ -864,6 +864,26 @@
           "path": "3442-maximum-difference-between-even-and-odd-frequency-i/3442-maximum-difference-between-even-and-odd-frequency-i.cpp",
           "sha": "b3a18235b0f37bda096b38244de0864fd214734f",
           "lastSyncedAt": "2026-12-19T06:49:06.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3541",
+      "title": "Find Most Frequent Vowel and Consonant",
+      "slug": "find-most-frequent-vowel-and-consonant",
+      "problemName": "3541-find-most-frequent-vowel-and-consonant",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-most-frequent-vowel-and-consonant/",
+      "folderPath": "3541-find-most-frequent-vowel-and-consonant/",
+      "readmePath": "3541-find-most-frequent-vowel-and-consonant/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3541-find-most-frequent-vowel-and-consonant.cpp",
+          "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.cpp",
+          "sha": "6e3d7b774e90f8a30c328b5234f6fd46dd6bd7eb",
+          "lastSyncedAt": "2026-12-19T06:58:02.413Z"
         }
       ]
     },
