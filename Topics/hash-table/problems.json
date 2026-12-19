@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:52:10.842Z",
+  "updatedAt": "2026-12-19T06:54:41.817Z",
   "problems": [
     {
       "frontendId": "13",
@@ -764,6 +764,26 @@
           "path": "3120-count-the-number-of-special-characters-i/3120-count-the-number-of-special-characters-i.cpp",
           "sha": "a003a3e69e6d00baf149d17da6b0f5c82b282201",
           "lastSyncedAt": "2026-12-19T06:49:42.386Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3146",
+      "title": "Permutation Difference between Two Strings",
+      "slug": "permutation-difference-between-two-strings",
+      "problemName": "3146-permutation-difference-between-two-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-difference-between-two-strings/",
+      "folderPath": "3146-permutation-difference-between-two-strings/",
+      "readmePath": "3146-permutation-difference-between-two-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3146-permutation-difference-between-two-strings.cpp",
+          "path": "3146-permutation-difference-between-two-strings/3146-permutation-difference-between-two-strings.cpp",
+          "sha": "d99737010e3aefcd8bad3639f0ab4a7a725876ba",
+          "lastSyncedAt": "2026-12-19T06:54:41.817Z"
         }
       ]
     },
