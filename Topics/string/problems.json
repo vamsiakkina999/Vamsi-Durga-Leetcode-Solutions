@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:33:05.819Z",
+  "updatedAt": "2026-12-19T06:33:12.059Z",
   "problems": [
     {
       "frontendId": "13",
@@ -663,7 +663,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e27104d863004860f2b9af53c2bea26b2ecb4a90",
-          "lastSyncedAt": "2026-12-12T07:22:35.478Z"
+          "lastSyncedAt": "2026-12-19T06:33:12.059Z"
         }
       ]
     },
