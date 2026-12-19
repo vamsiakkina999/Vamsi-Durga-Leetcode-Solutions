@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:44:46.716Z",
+  "updatedAt": "2026-12-19T06:44:52.773Z",
   "problems": [
     {
       "frontendId": "35",
@@ -643,7 +643,7 @@
           "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.cpp",
           "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.cpp",
           "sha": "e332dec5c02e50cec45951a04a1515fbba878c35",
-          "lastSyncedAt": "2026-12-12T07:36:45.591Z"
+          "lastSyncedAt": "2026-12-19T06:44:52.773Z"
         }
       ]
     },
