@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:58:16.536Z",
+  "updatedAt": "2026-12-19T06:58:30.442Z",
   "problems": [
     {
       "frontendId": "13",
@@ -964,6 +964,26 @@
           "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.cpp",
           "sha": "e8dc5e4262cdde84e643ba6df51b1a6a32c2fe08",
           "lastSyncedAt": "2026-12-19T06:34:54.656Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2114",
+      "title": "Maximum Number of Words Found in Sentences",
+      "slug": "maximum-number-of-words-found-in-sentences",
+      "problemName": "2114-maximum-number-of-words-found-in-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/",
+      "folderPath": "2114-maximum-number-of-words-found-in-sentences/",
+      "readmePath": "2114-maximum-number-of-words-found-in-sentences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2114-maximum-number-of-words-found-in-sentences.cpp",
+          "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.cpp",
+          "sha": "2b49ceb4236d580c69e68cb1ad74bc9bc4ef45d4",
+          "lastSyncedAt": "2026-12-19T06:58:30.442Z"
         }
       ]
     },
