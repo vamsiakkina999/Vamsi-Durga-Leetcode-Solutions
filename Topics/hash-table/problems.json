@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:51:48.129Z",
+  "updatedAt": "2026-12-19T06:52:10.842Z",
   "problems": [
     {
       "frontendId": "13",
@@ -804,6 +804,26 @@
           "path": "3442-maximum-difference-between-even-and-odd-frequency-i/3442-maximum-difference-between-even-and-odd-frequency-i.cpp",
           "sha": "b3a18235b0f37bda096b38244de0864fd214734f",
           "lastSyncedAt": "2026-12-19T06:49:06.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "slug": "smallest-missing-multiple-of-k",
+      "problemName": "3718-smallest-missing-multiple-of-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-multiple-of-k/",
+      "folderPath": "3718-smallest-missing-multiple-of-k/",
+      "readmePath": "3718-smallest-missing-multiple-of-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3718-smallest-missing-multiple-of-k.cpp",
+          "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.cpp",
+          "sha": "9ccf5788d4ef64e38c03e7edb1866d6a5cc786dc",
+          "lastSyncedAt": "2026-12-19T06:52:10.842Z"
         }
       ]
     },
