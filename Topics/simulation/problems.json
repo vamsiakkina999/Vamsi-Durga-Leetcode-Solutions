@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T06:43:03.565Z",
+  "updatedAt": "2026-12-19T06:44:41.053Z",
   "problems": [
     {
       "frontendId": "258",
@@ -103,7 +103,7 @@
           "filename": "1389-create-target-array-in-the-given-order.cpp",
           "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.cpp",
           "sha": "ea3d09e8f3c3412224382091b6d42c796f8aad5e",
-          "lastSyncedAt": "2026-12-12T07:36:10.076Z"
+          "lastSyncedAt": "2026-12-19T06:44:41.053Z"
         }
       ]
     },
