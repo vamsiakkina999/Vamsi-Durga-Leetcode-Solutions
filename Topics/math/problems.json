@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:55:41.703Z",
+  "updatedAt": "2026-12-19T06:55:49.881Z",
   "problems": [
     {
       "frontendId": "7",
@@ -544,6 +544,26 @@
           "path": "1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.cpp",
           "sha": "f16e086e2722cebf3574a9e8e950cf4505b0d79a",
           "lastSyncedAt": "2026-12-19T06:43:18.091Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1716",
+      "title": "Calculate Money in Leetcode Bank",
+      "slug": "calculate-money-in-leetcode-bank",
+      "problemName": "1716-calculate-money-in-leetcode-bank",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-money-in-leetcode-bank/",
+      "folderPath": "1716-calculate-money-in-leetcode-bank/",
+      "readmePath": "1716-calculate-money-in-leetcode-bank/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1716-calculate-money-in-leetcode-bank.cpp",
+          "path": "1716-calculate-money-in-leetcode-bank/1716-calculate-money-in-leetcode-bank.cpp",
+          "sha": "f87fba8a565d4fb6712433069e6cbcec1d604c8f",
+          "lastSyncedAt": "2026-12-19T06:55:49.881Z"
         }
       ]
     },
