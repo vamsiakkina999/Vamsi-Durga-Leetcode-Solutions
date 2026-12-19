@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T06:48:54.942Z",
+  "updatedAt": "2026-12-19T06:54:54.662Z",
   "problems": [
     {
       "frontendId": "169",
@@ -364,6 +364,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.cpp",
           "sha": "e2cfd8e08f7591ecd86fa9a96ab714ec60d2ceb6",
           "lastSyncedAt": "2026-12-19T06:48:54.942Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.cpp",
+          "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.cpp",
+          "sha": "3c75c59245ae9bbdaac891a7241a313ccc4de928",
+          "lastSyncedAt": "2026-12-19T06:54:54.662Z"
         }
       ]
     },
