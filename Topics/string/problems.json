@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:58:02.413Z",
+  "updatedAt": "2026-12-19T06:58:16.536Z",
   "problems": [
     {
       "frontendId": "13",
@@ -1404,6 +1404,26 @@
           "path": "3019-number-of-changing-keys/3019-number-of-changing-keys.cpp",
           "sha": "92c8954eb2e3a2d01ca31c073d9856f682255882",
           "lastSyncedAt": "2026-12-19T06:32:28.037Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3110",
+      "title": "Score of a String",
+      "slug": "score-of-a-string",
+      "problemName": "3110-score-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-a-string/",
+      "folderPath": "3110-score-of-a-string/",
+      "readmePath": "3110-score-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3110-score-of-a-string.cpp",
+          "path": "3110-score-of-a-string/3110-score-of-a-string.cpp",
+          "sha": "7c64c3957f2c4064d5a74a6f104f564962a205d1",
+          "lastSyncedAt": "2026-12-19T06:58:16.536Z"
         }
       ]
     },
