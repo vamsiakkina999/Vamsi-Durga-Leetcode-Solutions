@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:59:57.292Z",
+  "updatedAt": "2026-12-19T07:00:48.890Z",
   "problems": [
     {
       "frontendId": "13",
@@ -944,6 +944,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
           "sha": "49bc4b09b205826972c7cd3c46023f953aabc6ce",
           "lastSyncedAt": "2026-12-19T06:58:51.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3945",
+      "title": "Digit Frequency Score",
+      "slug": "digit-frequency-score",
+      "problemName": "3945-digit-frequency-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/digit-frequency-score/",
+      "folderPath": "3945-digit-frequency-score/",
+      "readmePath": "3945-digit-frequency-score/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3945-digit-frequency-score.cpp",
+          "path": "3945-digit-frequency-score/3945-digit-frequency-score.cpp",
+          "sha": "c8b770bcd42c3a06ae88bde5a563fae6bfb35059",
+          "lastSyncedAt": "2026-12-19T07:00:48.890Z"
         }
       ]
     },
