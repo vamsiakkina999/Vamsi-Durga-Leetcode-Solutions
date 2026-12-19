@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T07:01:50.444Z",
+  "updatedAt": "2026-12-19T07:01:59.780Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1824,6 +1824,26 @@
           "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.cpp",
           "sha": "025ef6e1dd814bb0a51e3dd190556e49bd341792",
           "lastSyncedAt": "2026-12-19T06:34:00.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3668",
+      "title": "Restore Finishing Order",
+      "slug": "restore-finishing-order",
+      "problemName": "3668-restore-finishing-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-finishing-order/",
+      "folderPath": "3668-restore-finishing-order/",
+      "readmePath": "3668-restore-finishing-order/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3668-restore-finishing-order.cpp",
+          "path": "3668-restore-finishing-order/3668-restore-finishing-order.cpp",
+          "sha": "5dd1eafe11491e662ea4bf57f4881b431e1e2c63",
+          "lastSyncedAt": "2026-12-19T07:01:59.780Z"
         }
       ]
     },
