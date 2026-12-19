@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:55:57.868Z",
+  "updatedAt": "2026-12-19T06:56:12.923Z",
   "problems": [
     {
       "frontendId": "7",
@@ -864,6 +864,26 @@
           "path": "3274-check-if-two-chessboard-squares-have-the-same-color/3274-check-if-two-chessboard-squares-have-the-same-color.cpp",
           "sha": "50d11b0739ae35fe40f9e583d45f0c97f600c9bf",
           "lastSyncedAt": "2026-12-19T06:49:16.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3280",
+      "title": "Convert Date to Binary",
+      "slug": "convert-date-to-binary",
+      "problemName": "3280-convert-date-to-binary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-date-to-binary/",
+      "folderPath": "3280-convert-date-to-binary/",
+      "readmePath": "3280-convert-date-to-binary/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3280-convert-date-to-binary.cpp",
+          "path": "3280-convert-date-to-binary/3280-convert-date-to-binary.cpp",
+          "sha": "f5d9c320ee2ca3fb6eafdbb031de902b2296a08a",
+          "lastSyncedAt": "2026-12-19T06:56:12.923Z"
         }
       ]
     },
