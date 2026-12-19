@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:57:36.807Z",
+  "updatedAt": "2026-12-19T06:57:53.286Z",
   "problems": [
     {
       "frontendId": "13",
@@ -1584,6 +1584,26 @@
           "path": "3442-maximum-difference-between-even-and-odd-frequency-i/3442-maximum-difference-between-even-and-odd-frequency-i.cpp",
           "sha": "b3a18235b0f37bda096b38244de0864fd214734f",
           "lastSyncedAt": "2026-12-19T06:49:06.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "3498-reverse-degree-of-a-string/",
+      "readmePath": "3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3498-reverse-degree-of-a-string.cpp",
+          "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
+          "sha": "2f938720eb0561a785a058e7302f7907ec95ea1d",
+          "lastSyncedAt": "2026-12-19T06:57:53.286Z"
         }
       ]
     },
