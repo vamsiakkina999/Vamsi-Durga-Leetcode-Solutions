@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:51:06.337Z",
+  "updatedAt": "2026-12-19T06:51:48.129Z",
   "problems": [
     {
       "frontendId": "13",
@@ -604,6 +604,26 @@
           "path": "2103-rings-and-rods/2103-rings-and-rods.cpp",
           "sha": "6526f4329944d205b1e21813d50a8e644bf8ed84",
           "lastSyncedAt": "2026-12-19T06:50:56.986Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2325",
+      "title": "Decode the Message",
+      "slug": "decode-the-message",
+      "problemName": "2325-decode-the-message",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-the-message/",
+      "folderPath": "2325-decode-the-message/",
+      "readmePath": "2325-decode-the-message/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2325-decode-the-message.cpp",
+          "path": "2325-decode-the-message/2325-decode-the-message.cpp",
+          "sha": "4da0993f01cba470c9119a237e45fc7044541d0c",
+          "lastSyncedAt": "2026-12-19T06:51:48.129Z"
         }
       ]
     },
