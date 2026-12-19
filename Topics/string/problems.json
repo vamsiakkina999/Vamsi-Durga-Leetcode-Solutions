@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T07:03:40.374Z",
+  "updatedAt": "2026-12-19T07:03:50.977Z",
   "problems": [
     {
       "frontendId": "13",
@@ -524,6 +524,26 @@
           "path": "1002-find-common-characters/1002-find-common-characters.cpp",
           "sha": "c2164f33a5e952ff9e1e2c143f68e699371d07af",
           "lastSyncedAt": "2026-12-19T06:45:10.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "1021-remove-outermost-parentheses/",
+      "readmePath": "1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1021-remove-outermost-parentheses.cpp",
+          "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.cpp",
+          "sha": "8de213844f299dee80ec563e64a4e0e9cb6feab9",
+          "lastSyncedAt": "2026-12-19T07:03:50.977Z"
         }
       ]
     },
