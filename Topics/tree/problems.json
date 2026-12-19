@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-19T06:52:47.618Z",
+  "updatedAt": "2026-12-19T07:06:19.980Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp",
           "sha": "70fbf44080334b40132c428589c227377e79ebac",
           "lastSyncedAt": "2026-12-19T06:52:47.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1315",
+      "title": "Sum of Nodes with Even-Valued Grandparent",
+      "slug": "sum-of-nodes-with-even-valued-grandparent",
+      "problemName": "1315-sum-of-nodes-with-even-valued-grandparent",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-nodes-with-even-valued-grandparent/",
+      "folderPath": "1315-sum-of-nodes-with-even-valued-grandparent/",
+      "readmePath": "1315-sum-of-nodes-with-even-valued-grandparent/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1315-sum-of-nodes-with-even-valued-grandparent.cpp",
+          "path": "1315-sum-of-nodes-with-even-valued-grandparent/1315-sum-of-nodes-with-even-valued-grandparent.cpp",
+          "sha": "0df9f381f10a7824ed0e11f0b895ebaf1bcf7b7a",
+          "lastSyncedAt": "2026-12-19T07:06:19.980Z"
         }
       ]
     }
