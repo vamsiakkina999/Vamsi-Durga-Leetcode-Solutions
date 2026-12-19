@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-19T06:44:06.969Z",
+  "updatedAt": "2026-12-19T06:59:12.032Z",
   "problems": [
     {
       "frontendId": "73",
@@ -64,6 +64,26 @@
           "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.cpp",
           "sha": "1225587c26cc5f8fddcdf179562f03dc038a836d",
           "lastSyncedAt": "2026-12-19T06:39:03.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "832",
+      "title": "Flipping an Image",
+      "slug": "flipping-an-image",
+      "problemName": "0832-flipping-an-image",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/flipping-an-image/",
+      "folderPath": "0832-flipping-an-image/",
+      "readmePath": "0832-flipping-an-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0832-flipping-an-image.cpp",
+          "path": "0832-flipping-an-image/0832-flipping-an-image.cpp",
+          "sha": "0c95a124f04351d899d8520f095d0d920ab81ba3",
+          "lastSyncedAt": "2026-12-19T06:59:12.032Z"
         }
       ]
     },
