@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T06:59:12.032Z",
+  "updatedAt": "2026-12-19T06:59:45.624Z",
   "problems": [
     {
       "frontendId": "258",
@@ -44,6 +44,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.cpp",
           "sha": "e7868ef893677c53a48525f41a4ce0dcbe7e1cd3",
           "lastSyncedAt": "2026-12-19T06:43:03.565Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "problemName": "0415-add-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+      "folderPath": "0415-add-strings/",
+      "readmePath": "0415-add-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0415-add-strings.cpp",
+          "path": "0415-add-strings/0415-add-strings.cpp",
+          "sha": "757a87f494cd59f9ebd7098e7e7a7368f481fd3d",
+          "lastSyncedAt": "2026-12-19T06:59:45.624Z"
         }
       ]
     },
