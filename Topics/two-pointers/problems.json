@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T06:54:54.662Z",
+  "updatedAt": "2026-12-19T06:56:59.335Z",
   "problems": [
     {
       "frontendId": "28",
@@ -224,6 +224,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e27104d863004860f2b9af53c2bea26b2ecb4a90",
           "lastSyncedAt": "2026-12-19T06:33:12.059Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "2000-reverse-prefix-of-word/",
+      "readmePath": "2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2000-reverse-prefix-of-word.cpp",
+          "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.cpp",
+          "sha": "c72f08ff82140553049e08b15ef22c3844f7d31d",
+          "lastSyncedAt": "2026-12-19T06:56:59.335Z"
         }
       ]
     },
