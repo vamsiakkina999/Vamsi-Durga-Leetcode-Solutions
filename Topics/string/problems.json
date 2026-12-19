@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:51:21.924Z",
+  "updatedAt": "2026-12-19T06:51:30.717Z",
   "problems": [
     {
       "frontendId": "13",
@@ -524,6 +524,26 @@
           "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.cpp",
           "sha": "5b8d35de7536552425e91aff95ea8e8b49edc5b5",
           "lastSyncedAt": "2026-12-19T06:31:11.110Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1704",
+      "title": "Determine if String Halves Are Alike",
+      "slug": "determine-if-string-halves-are-alike",
+      "problemName": "1704-determine-if-string-halves-are-alike",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-if-string-halves-are-alike/",
+      "folderPath": "1704-determine-if-string-halves-are-alike/",
+      "readmePath": "1704-determine-if-string-halves-are-alike/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1704-determine-if-string-halves-are-alike.cpp",
+          "path": "1704-determine-if-string-halves-are-alike/1704-determine-if-string-halves-are-alike.cpp",
+          "sha": "2376e83dba5dc32baa90f4589589ddfecb6630fc",
+          "lastSyncedAt": "2026-12-19T06:51:30.717Z"
         }
       ]
     },
