@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:59:28.829Z",
+  "updatedAt": "2026-12-19T06:59:38.691Z",
   "problems": [
     {
       "frontendId": "7",
@@ -304,6 +304,26 @@
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp",
           "sha": "8c20d68019f079fec7f84f1c8acb40029f6e9d54",
           "lastSyncedAt": "2026-12-19T06:30:46.148Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "492",
+      "title": "Construct the Rectangle",
+      "slug": "construct-the-rectangle",
+      "problemName": "0492-construct-the-rectangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-the-rectangle/",
+      "folderPath": "0492-construct-the-rectangle/",
+      "readmePath": "0492-construct-the-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0492-construct-the-rectangle.cpp",
+          "path": "0492-construct-the-rectangle/0492-construct-the-rectangle.cpp",
+          "sha": "a7406c033764b7c9b7f834d3236a81bf4db1526f",
+          "lastSyncedAt": "2026-12-19T06:59:38.691Z"
         }
       ]
     },
