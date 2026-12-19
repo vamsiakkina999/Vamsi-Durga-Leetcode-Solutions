@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T06:55:57.868Z",
+  "updatedAt": "2026-12-19T06:57:53.286Z",
   "problems": [
     {
       "frontendId": "258",
@@ -204,6 +204,26 @@
           "path": "3264-final-array-state-after-k-multiplication-operations-i/3264-final-array-state-after-k-multiplication-operations-i.cpp",
           "sha": "d5fbe8951ca2bc17abd08d30b8937b5d9ccd39ec",
           "lastSyncedAt": "2026-12-19T06:54:04.073Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "3498-reverse-degree-of-a-string/",
+      "readmePath": "3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3498-reverse-degree-of-a-string.cpp",
+          "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
+          "sha": "2f938720eb0561a785a058e7302f7907ec95ea1d",
+          "lastSyncedAt": "2026-12-19T06:57:53.286Z"
         }
       ]
     },
