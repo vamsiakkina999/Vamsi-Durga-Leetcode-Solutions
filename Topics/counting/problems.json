@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-19T06:50:18.669Z",
+  "updatedAt": "2026-12-19T06:50:29.157Z",
   "problems": [
     {
       "frontendId": "169",
@@ -183,7 +183,7 @@
           "filename": "2351-first-letter-to-appear-twice.cpp",
           "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.cpp",
           "sha": "a45814f62130646e8f89107cfcaa80acf5e10faf",
-          "lastSyncedAt": "2026-12-12T07:46:40.474Z"
+          "lastSyncedAt": "2026-12-19T06:50:29.157Z"
         }
       ]
     },
