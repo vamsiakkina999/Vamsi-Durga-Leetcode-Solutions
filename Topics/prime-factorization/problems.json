@@ -5,7 +5,7 @@
     "name": "Prime Factorization",
     "tagId": "79701"
   },
-  "updatedAt": "2026-12-12T07:34:49.632Z",
+  "updatedAt": "2026-12-19T06:43:33.191Z",
   "problems": [
     {
       "frontendId": "1390",
@@ -23,7 +23,7 @@
           "filename": "1390-four-divisors.cpp",
           "path": "1390-four-divisors/1390-four-divisors.cpp",
           "sha": "35a71672aadd81480c82ce07aad2df9402390867",
-          "lastSyncedAt": "2026-12-12T07:34:29.805Z"
+          "lastSyncedAt": "2026-12-19T06:43:33.191Z"
         }
       ]
     },
