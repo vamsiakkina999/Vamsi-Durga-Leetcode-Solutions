@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-19T06:37:45.473Z",
+  "updatedAt": "2026-12-19T06:54:04.073Z",
   "problems": [
     {
       "frontendId": "451",
@@ -24,6 +24,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "663573fd5b0d6eaba7c590cad3f2db3925f508c4",
           "lastSyncedAt": "2026-12-19T06:37:45.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3264",
+      "title": "Final Array State After K Multiplication Operations I",
+      "slug": "final-array-state-after-k-multiplication-operations-i",
+      "problemName": "3264-final-array-state-after-k-multiplication-operations-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/",
+      "folderPath": "3264-final-array-state-after-k-multiplication-operations-i/",
+      "readmePath": "3264-final-array-state-after-k-multiplication-operations-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3264-final-array-state-after-k-multiplication-operations-i.cpp",
+          "path": "3264-final-array-state-after-k-multiplication-operations-i/3264-final-array-state-after-k-multiplication-operations-i.cpp",
+          "sha": "d5fbe8951ca2bc17abd08d30b8937b5d9ccd39ec",
+          "lastSyncedAt": "2026-12-19T06:54:04.073Z"
         }
       ]
     }
