@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T06:53:09.156Z",
+  "updatedAt": "2026-12-19T06:54:54.662Z",
   "problems": [
     {
       "frontendId": "28",
@@ -264,6 +264,26 @@
           "path": "2367-number-of-arithmetic-triplets/2367-number-of-arithmetic-triplets.cpp",
           "sha": "180fc381b824aa8b4cb09cdf5c320bf7ce2c4c42",
           "lastSyncedAt": "2026-12-19T06:47:08.256Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.cpp",
+          "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.cpp",
+          "sha": "3c75c59245ae9bbdaac891a7241a313ccc4de928",
+          "lastSyncedAt": "2026-12-19T06:54:54.662Z"
         }
       ]
     }
