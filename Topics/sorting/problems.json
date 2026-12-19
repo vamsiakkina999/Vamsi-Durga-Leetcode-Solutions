@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T06:32:56.920Z",
+  "updatedAt": "2026-12-19T06:34:00.431Z",
   "problems": [
     {
       "frontendId": "169",
@@ -383,7 +383,7 @@
           "filename": "3467-transform-array-by-parity.cpp",
           "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.cpp",
           "sha": "025ef6e1dd814bb0a51e3dd190556e49bd341792",
-          "lastSyncedAt": "2026-12-12T07:23:14.977Z"
+          "lastSyncedAt": "2026-12-19T06:34:00.431Z"
         }
       ]
     }
