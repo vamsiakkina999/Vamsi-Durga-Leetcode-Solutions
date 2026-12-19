@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:47:18.461Z",
+  "updatedAt": "2026-12-19T06:47:23.687Z",
   "problems": [
     {
       "frontendId": "13",
@@ -423,7 +423,7 @@
           "filename": "1394-find-lucky-integer-in-an-array.cpp",
           "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.cpp",
           "sha": "d660dea75471601af5594dc7edd13ea3b6e51edf",
-          "lastSyncedAt": "2026-12-12T07:40:47.710Z"
+          "lastSyncedAt": "2026-12-19T06:47:23.687Z"
         }
       ]
     },
