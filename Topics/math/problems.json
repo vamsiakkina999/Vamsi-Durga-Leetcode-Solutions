@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T07:00:39.271Z",
+  "updatedAt": "2026-12-19T07:00:48.890Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1124,6 +1124,26 @@
           "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
           "sha": "2134fea1c41d1f393aed4e9d7f8773ad7037f86a",
           "lastSyncedAt": "2026-12-19T06:34:24.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3945",
+      "title": "Digit Frequency Score",
+      "slug": "digit-frequency-score",
+      "problemName": "3945-digit-frequency-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/digit-frequency-score/",
+      "folderPath": "3945-digit-frequency-score/",
+      "readmePath": "3945-digit-frequency-score/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3945-digit-frequency-score.cpp",
+          "path": "3945-digit-frequency-score/3945-digit-frequency-score.cpp",
+          "sha": "c8b770bcd42c3a06ae88bde5a563fae6bfb35059",
+          "lastSyncedAt": "2026-12-19T07:00:48.890Z"
         }
       ]
     }
