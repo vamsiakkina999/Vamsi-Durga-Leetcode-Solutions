@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:47:53.606Z",
+  "updatedAt": "2026-12-19T06:48:03.905Z",
   "problems": [
     {
       "frontendId": "13",
@@ -723,7 +723,7 @@
           "filename": "3289-the-two-sneaky-numbers-of-digitville.cpp",
           "path": "3289-the-two-sneaky-numbers-of-digitville/3289-the-two-sneaky-numbers-of-digitville.cpp",
           "sha": "e13f6e5055b2e96de2dc1af3fe2106d6e928ed8f",
-          "lastSyncedAt": "2026-12-12T07:42:20.950Z"
+          "lastSyncedAt": "2026-12-19T06:48:03.905Z"
         }
       ]
     },
