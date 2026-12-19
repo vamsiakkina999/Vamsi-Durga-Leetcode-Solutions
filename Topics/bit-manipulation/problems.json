@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-19T06:55:10.194Z",
+  "updatedAt": "2026-12-19T06:57:36.807Z",
   "problems": [
     {
       "frontendId": "231",
@@ -184,6 +184,26 @@
           "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.cpp",
           "sha": "1f5396dfb116185f74639ffd039be04f0d11b6cb",
           "lastSyncedAt": "2026-12-19T06:43:24.304Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1684",
+      "title": "Count the Number of Consistent Strings",
+      "slug": "count-the-number-of-consistent-strings",
+      "problemName": "1684-count-the-number-of-consistent-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-consistent-strings/",
+      "folderPath": "1684-count-the-number-of-consistent-strings/",
+      "readmePath": "1684-count-the-number-of-consistent-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1684-count-the-number-of-consistent-strings.cpp",
+          "path": "1684-count-the-number-of-consistent-strings/1684-count-the-number-of-consistent-strings.cpp",
+          "sha": "d19fa4a00a14515118ab8183287e6871f7bf543b",
+          "lastSyncedAt": "2026-12-19T06:57:36.807Z"
         }
       ]
     },
