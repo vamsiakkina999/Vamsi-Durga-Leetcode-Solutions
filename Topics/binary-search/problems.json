@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T07:05:08.082Z",
+  "updatedAt": "2026-12-19T07:05:59.495Z",
   "problems": [
     {
       "frontendId": "34",
@@ -164,6 +164,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "a2a80c1692539f1d8bae95e656048897433f7a2b",
           "lastSyncedAt": "2026-12-19T06:47:42.950Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0704-binary-search.cpp",
+          "path": "0704-binary-search/0704-binary-search.cpp",
+          "sha": "f3d49c7e6e58322cbebe2af9aa7127d1c22a13ab",
+          "lastSyncedAt": "2026-12-19T07:05:59.495Z"
         }
       ]
     },
