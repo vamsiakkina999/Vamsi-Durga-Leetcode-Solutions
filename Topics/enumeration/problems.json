@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-19T06:55:10.194Z",
+  "updatedAt": "2026-12-19T06:58:42.239Z",
   "problems": [
     {
       "frontendId": "1863",
@@ -84,6 +84,26 @@
           "path": "3114-latest-time-you-can-obtain-after-replacing-characters/3114-latest-time-you-can-obtain-after-replacing-characters.cpp",
           "sha": "58bb81ad7d370d7a56b8d4115883648a3804e7fa",
           "lastSyncedAt": "2026-12-19T06:49:56.508Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "slug": "smallest-divisible-digit-product-i",
+      "problemName": "3345-smallest-divisible-digit-product-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-i/",
+      "folderPath": "3345-smallest-divisible-digit-product-i/",
+      "readmePath": "3345-smallest-divisible-digit-product-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3345-smallest-divisible-digit-product-i.cpp",
+          "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.cpp",
+          "sha": "c9ba99cd3debd7e3a2f252e6556282a79c52f641",
+          "lastSyncedAt": "2026-12-19T06:58:42.239Z"
         }
       ]
     }
