@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:54:31.033Z",
+  "updatedAt": "2026-12-19T06:55:10.194Z",
   "problems": [
     {
       "frontendId": "7",
@@ -564,6 +564,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
           "lastSyncedAt": "2026-12-19T06:32:21.601Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1863",
+      "title": "Sum of All Subset XOR Totals",
+      "slug": "sum-of-all-subset-xor-totals",
+      "problemName": "1863-sum-of-all-subset-xor-totals",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/",
+      "folderPath": "1863-sum-of-all-subset-xor-totals/",
+      "readmePath": "1863-sum-of-all-subset-xor-totals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1863-sum-of-all-subset-xor-totals.cpp",
+          "path": "1863-sum-of-all-subset-xor-totals/1863-sum-of-all-subset-xor-totals.cpp",
+          "sha": "07cdcd887891830df1e531fcec4fccb381cd75c3",
+          "lastSyncedAt": "2026-12-19T06:55:10.194Z"
         }
       ]
     },
