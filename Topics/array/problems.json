@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:38:48.584Z",
+  "updatedAt": "2026-12-19T06:38:55.065Z",
   "problems": [
     {
       "frontendId": "35",
@@ -83,7 +83,7 @@
           "filename": "0073-set-matrix-zeroes.cpp",
           "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
           "sha": "317315cfce20d4e25ad7d43036d5f63c8ddf2ddc",
-          "lastSyncedAt": "2026-12-12T07:29:11.875Z"
+          "lastSyncedAt": "2026-12-19T06:38:55.065Z"
         }
       ]
     },
