@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T06:54:41.817Z",
+  "updatedAt": "2026-12-19T06:56:28.799Z",
   "problems": [
     {
       "frontendId": "13",
@@ -24,6 +24,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.cpp",
           "sha": "b8329e9c4909e7195a0bb4ecb3735822e7e476e0",
           "lastSyncedAt": "2026-12-19T06:47:53.606Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "problemName": "0041-first-missing-positive",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+      "folderPath": "0041-first-missing-positive/",
+      "readmePath": "0041-first-missing-positive/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0041-first-missing-positive.cpp",
+          "path": "0041-first-missing-positive/0041-first-missing-positive.cpp",
+          "sha": "d82c7f2fcfda22965ffee5edad898716ff9da867",
+          "lastSyncedAt": "2026-12-19T06:56:28.799Z"
         }
       ]
     },
