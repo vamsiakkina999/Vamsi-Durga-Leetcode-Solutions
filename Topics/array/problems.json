@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T07:00:58.799Z",
+  "updatedAt": "2026-12-19T07:01:10.465Z",
   "problems": [
     {
       "frontendId": "34",
@@ -164,6 +164,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
           "sha": "d66dd4d961bb8674334a917fccb86fb39ed0af23",
           "lastSyncedAt": "2026-12-19T06:40:58.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "problemName": "0153-find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "folderPath": "0153-find-minimum-in-rotated-sorted-array/",
+      "readmePath": "0153-find-minimum-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0153-find-minimum-in-rotated-sorted-array.c",
+          "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.c",
+          "sha": "9093310f2c3893c326fff326799944adc5e7bac2",
+          "lastSyncedAt": "2026-12-19T07:01:10.465Z"
         }
       ]
     },
