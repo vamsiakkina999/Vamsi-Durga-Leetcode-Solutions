@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T07:04:44.212Z",
+  "updatedAt": "2026-12-19T07:05:18.450Z",
   "problems": [
     {
       "frontendId": "5",
@@ -464,6 +464,26 @@
           "path": "0709-to-lower-case/0709-to-lower-case.cpp",
           "sha": "20e5cc8c177a9b04856d217087a2e5f718f8d6b0",
           "lastSyncedAt": "2026-12-19T06:35:28.198Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "problemName": "0796-rotate-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+      "folderPath": "0796-rotate-string/",
+      "readmePath": "0796-rotate-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0796-rotate-string.cpp",
+          "path": "0796-rotate-string/0796-rotate-string.cpp",
+          "sha": "cfddf8ce77d900e0eb6e8f26a1ed1d92da8ec0fb",
+          "lastSyncedAt": "2026-12-19T07:05:18.450Z"
         }
       ]
     },
