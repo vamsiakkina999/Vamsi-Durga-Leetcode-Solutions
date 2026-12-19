@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-19T06:39:03.815Z",
+  "updatedAt": "2026-12-19T06:39:11.085Z",
   "problems": [
     {
       "frontendId": "73",
@@ -83,7 +83,7 @@
           "filename": "0867-transpose-matrix.cpp",
           "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "b412d6d312769ab653b2492a49a00ec4f555cd05",
-          "lastSyncedAt": "2026-12-12T07:29:26.330Z"
+          "lastSyncedAt": "2026-12-19T06:39:11.085Z"
         }
       ]
     },
