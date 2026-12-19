@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T07:00:58.799Z",
+  "updatedAt": "2026-12-19T07:02:38.207Z",
   "problems": [
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0075-sort-colors.c",
+          "path": "0075-sort-colors/0075-sort-colors.c",
+          "sha": "b05299abfcd433b28a88b3910781b117f02b5f08",
+          "lastSyncedAt": "2026-12-19T07:02:38.207Z"
+        }
+      ]
+    },
     {
       "frontendId": "169",
       "title": "Majority Element",
