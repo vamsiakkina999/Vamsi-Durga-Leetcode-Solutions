@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T07:03:50.977Z",
+  "updatedAt": "2026-12-19T07:04:03.373Z",
   "problems": [
     {
       "frontendId": "13",
@@ -1664,6 +1664,26 @@
           "path": "3146-permutation-difference-between-two-strings/3146-permutation-difference-between-two-strings.cpp",
           "sha": "d99737010e3aefcd8bad3639f0ab4a7a725876ba",
           "lastSyncedAt": "2026-12-19T06:54:41.817Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3174",
+      "title": "Clear Digits",
+      "slug": "clear-digits",
+      "problemName": "3174-clear-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+      "folderPath": "3174-clear-digits/",
+      "readmePath": "3174-clear-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3174-clear-digits.cpp",
+          "path": "3174-clear-digits/3174-clear-digits.cpp",
+          "sha": "c802209b7fe1ae486f0679f4e1013b72d12362cc",
+          "lastSyncedAt": "2026-12-19T07:04:03.373Z"
         }
       ]
     },
