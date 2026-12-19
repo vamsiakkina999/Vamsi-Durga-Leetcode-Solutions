@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:36:27.556Z",
+  "updatedAt": "2026-12-19T06:36:38.739Z",
   "problems": [
     {
       "frontendId": "13",
@@ -183,7 +183,7 @@
           "filename": "0389-find-the-difference.cpp",
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "f7ab886f6d0b1a1916665c291e1090980c76cd48",
-          "lastSyncedAt": "2026-12-10T16:12:48.521Z"
+          "lastSyncedAt": "2026-12-19T06:36:38.739Z"
         }
       ]
     },
