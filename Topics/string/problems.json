@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:49:33.849Z",
+  "updatedAt": "2026-12-19T06:49:42.386Z",
   "problems": [
     {
       "frontendId": "13",
@@ -1163,7 +1163,7 @@
           "filename": "3120-count-the-number-of-special-characters-i.cpp",
           "path": "3120-count-the-number-of-special-characters-i/3120-count-the-number-of-special-characters-i.cpp",
           "sha": "a003a3e69e6d00baf149d17da6b0f5c82b282201",
-          "lastSyncedAt": "2026-12-12T07:45:45.131Z"
+          "lastSyncedAt": "2026-12-19T06:49:42.386Z"
         }
       ]
     },
