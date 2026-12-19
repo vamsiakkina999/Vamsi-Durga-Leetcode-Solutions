@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:53:09.156Z",
+  "updatedAt": "2026-12-19T06:54:41.817Z",
   "problems": [
     {
       "frontendId": "13",
@@ -1344,6 +1344,26 @@
           "path": "3136-valid-word/3136-valid-word.cpp",
           "sha": "1ea7c8e0e269008f8ba0cc84442cdab24c220009",
           "lastSyncedAt": "2026-12-19T06:49:33.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3146",
+      "title": "Permutation Difference between Two Strings",
+      "slug": "permutation-difference-between-two-strings",
+      "problemName": "3146-permutation-difference-between-two-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-difference-between-two-strings/",
+      "folderPath": "3146-permutation-difference-between-two-strings/",
+      "readmePath": "3146-permutation-difference-between-two-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3146-permutation-difference-between-two-strings.cpp",
+          "path": "3146-permutation-difference-between-two-strings/3146-permutation-difference-between-two-strings.cpp",
+          "sha": "d99737010e3aefcd8bad3639f0ab4a7a725876ba",
+          "lastSyncedAt": "2026-12-19T06:54:41.817Z"
         }
       ]
     },
