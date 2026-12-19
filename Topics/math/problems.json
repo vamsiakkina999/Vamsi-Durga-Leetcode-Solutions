@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:43:21.010Z",
+  "updatedAt": "2026-12-19T06:43:24.304Z",
   "problems": [
     {
       "frontendId": "7",
@@ -503,7 +503,7 @@
           "filename": "1486-xor-operation-in-an-array.cpp",
           "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.cpp",
           "sha": "1f5396dfb116185f74639ffd039be04f0d11b6cb",
-          "lastSyncedAt": "2026-12-12T07:34:14.571Z"
+          "lastSyncedAt": "2026-12-19T06:43:24.304Z"
         }
       ]
     },
