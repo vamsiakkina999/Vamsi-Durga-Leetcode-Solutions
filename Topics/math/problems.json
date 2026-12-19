@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T06:55:10.194Z",
+  "updatedAt": "2026-12-19T06:55:33.618Z",
   "problems": [
     {
       "frontendId": "7",
@@ -724,6 +724,26 @@
           "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
           "sha": "22c99dc32d958cab3ad55a6b07b2883dfbdd0b44",
           "lastSyncedAt": "2026-12-19T06:34:10.188Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2894",
+      "title": "Divisible and Non-divisible Sums Difference",
+      "slug": "divisible-and-non-divisible-sums-difference",
+      "problemName": "2894-divisible-and-non-divisible-sums-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/",
+      "folderPath": "2894-divisible-and-non-divisible-sums-difference/",
+      "readmePath": "2894-divisible-and-non-divisible-sums-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2894-divisible-and-non-divisible-sums-difference.cpp",
+          "path": "2894-divisible-and-non-divisible-sums-difference/2894-divisible-and-non-divisible-sums-difference.cpp",
+          "sha": "50d3d395ccceb252447fd5a1086d1f36515cda04",
+          "lastSyncedAt": "2026-12-19T06:55:33.618Z"
         }
       ]
     },
