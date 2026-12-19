@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T07:01:28.652Z",
+  "updatedAt": "2026-12-19T07:01:40.786Z",
   "problems": [
     {
       "frontendId": "258",
@@ -304,6 +304,26 @@
           "path": "3701-compute-alternating-sum/3701-compute-alternating-sum.cpp",
           "sha": "bd7debdef91cc018c2bdd983c7ca963a9c8df9d1",
           "lastSyncedAt": "2026-12-19T06:48:18.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "problemName": "3838-weighted-word-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-word-mapping/",
+      "folderPath": "3838-weighted-word-mapping/",
+      "readmePath": "3838-weighted-word-mapping/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3838-weighted-word-mapping.cpp",
+          "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.cpp",
+          "sha": "c5c118a271c7a6f78aa1d99bc966c73464efd18c",
+          "lastSyncedAt": "2026-12-19T07:01:40.786Z"
         }
       ]
     },
