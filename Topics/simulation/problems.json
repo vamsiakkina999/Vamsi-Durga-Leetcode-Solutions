@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T07:02:19.870Z",
+  "updatedAt": "2026-12-19T07:04:03.373Z",
   "problems": [
     {
       "frontendId": "258",
@@ -244,6 +244,26 @@
           "path": "2744-find-maximum-number-of-string-pairs/2744-find-maximum-number-of-string-pairs.cpp",
           "sha": "f07c1b22ad9077196d9ee5a58fc0f189377a276b",
           "lastSyncedAt": "2026-12-19T06:48:34.291Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3174",
+      "title": "Clear Digits",
+      "slug": "clear-digits",
+      "problemName": "3174-clear-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+      "folderPath": "3174-clear-digits/",
+      "readmePath": "3174-clear-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3174-clear-digits.cpp",
+          "path": "3174-clear-digits/3174-clear-digits.cpp",
+          "sha": "c802209b7fe1ae486f0679f4e1013b72d12362cc",
+          "lastSyncedAt": "2026-12-19T07:04:03.373Z"
         }
       ]
     },
