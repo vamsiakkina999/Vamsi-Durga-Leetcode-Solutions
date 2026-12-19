@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:36:10.854Z",
+  "updatedAt": "2026-12-19T06:36:27.556Z",
   "problems": [
     {
       "frontendId": "13",
@@ -263,7 +263,7 @@
           "filename": "0459-repeated-substring-pattern.cpp",
           "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.cpp",
           "sha": "14c3706e3f09858f4b5d8f1aa24814cb45a504c4",
-          "lastSyncedAt": "2026-12-12T07:25:55.726Z"
+          "lastSyncedAt": "2026-12-19T06:36:27.556Z"
         }
       ]
     },
