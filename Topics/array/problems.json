@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:56:41.297Z",
+  "updatedAt": "2026-12-19T06:56:50.714Z",
   "problems": [
     {
       "frontendId": "34",
@@ -904,6 +904,26 @@
           "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.cpp",
           "sha": "6a6cb69d99fb8e9f68db4117b1804ca339008b77",
           "lastSyncedAt": "2026-12-19T06:36:51.078Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "sha": "9f38bedb7ce82d8d511104f7af4f62f2b7105d70",
+          "lastSyncedAt": "2026-12-19T06:56:50.714Z"
         }
       ]
     },
