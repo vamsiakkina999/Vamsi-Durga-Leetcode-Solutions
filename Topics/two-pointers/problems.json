@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T06:52:36.757Z",
+  "updatedAt": "2026-12-19T06:53:09.156Z",
   "problems": [
     {
       "frontendId": "28",
@@ -124,6 +124,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "a2a80c1692539f1d8bae95e656048897433f7a2b",
           "lastSyncedAt": "2026-12-19T06:47:42.950Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "541",
+      "title": "Reverse String II",
+      "slug": "reverse-string-ii",
+      "problemName": "0541-reverse-string-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-ii/",
+      "folderPath": "0541-reverse-string-ii/",
+      "readmePath": "0541-reverse-string-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0541-reverse-string-ii.cpp",
+          "path": "0541-reverse-string-ii/0541-reverse-string-ii.cpp",
+          "sha": "a8bad6b5e3bd1599262ea7cf32d7af804e943e4b",
+          "lastSyncedAt": "2026-12-19T06:53:09.156Z"
         }
       ]
     },
