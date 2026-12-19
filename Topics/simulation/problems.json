@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T06:48:34.291Z",
+  "updatedAt": "2026-12-19T06:54:04.073Z",
   "problems": [
     {
       "frontendId": "258",
@@ -164,6 +164,26 @@
           "path": "2744-find-maximum-number-of-string-pairs/2744-find-maximum-number-of-string-pairs.cpp",
           "sha": "f07c1b22ad9077196d9ee5a58fc0f189377a276b",
           "lastSyncedAt": "2026-12-19T06:48:34.291Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3264",
+      "title": "Final Array State After K Multiplication Operations I",
+      "slug": "final-array-state-after-k-multiplication-operations-i",
+      "problemName": "3264-final-array-state-after-k-multiplication-operations-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/",
+      "folderPath": "3264-final-array-state-after-k-multiplication-operations-i/",
+      "readmePath": "3264-final-array-state-after-k-multiplication-operations-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3264-final-array-state-after-k-multiplication-operations-i.cpp",
+          "path": "3264-final-array-state-after-k-multiplication-operations-i/3264-final-array-state-after-k-multiplication-operations-i.cpp",
+          "sha": "d5fbe8951ca2bc17abd08d30b8937b5d9ccd39ec",
+          "lastSyncedAt": "2026-12-19T06:54:04.073Z"
         }
       ]
     },
