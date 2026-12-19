@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T07:01:50.444Z",
+  "updatedAt": "2026-12-19T07:02:10.791Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1084,6 +1084,26 @@
           "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.cpp",
           "sha": "c9ba99cd3debd7e3a2f252e6556282a79c52f641",
           "lastSyncedAt": "2026-12-19T06:58:42.239Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3512",
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "problemName": "3512-minimum-operations-to-make-array-sum-divisible-by-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/",
+      "folderPath": "3512-minimum-operations-to-make-array-sum-divisible-by-k/",
+      "readmePath": "3512-minimum-operations-to-make-array-sum-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3512-minimum-operations-to-make-array-sum-divisible-by-k.cpp",
+          "path": "3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.cpp",
+          "sha": "7b81d11a5784a0613773511be31db219fe512bea",
+          "lastSyncedAt": "2026-12-19T07:02:10.791Z"
         }
       ]
     },
