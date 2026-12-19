@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:54:04.073Z",
+  "updatedAt": "2026-12-19T06:54:31.033Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1364,6 +1364,26 @@
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "85e8b403fef11964b99b18408eb64316ea17150d",
           "lastSyncedAt": "2026-12-19T06:33:31.311Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3232",
+      "title": "Find if Digit Game Can Be Won",
+      "slug": "find-if-digit-game-can-be-won",
+      "problemName": "3232-find-if-digit-game-can-be-won",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-if-digit-game-can-be-won/",
+      "folderPath": "3232-find-if-digit-game-can-be-won/",
+      "readmePath": "3232-find-if-digit-game-can-be-won/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3232-find-if-digit-game-can-be-won.cpp",
+          "path": "3232-find-if-digit-game-can-be-won/3232-find-if-digit-game-can-be-won.cpp",
+          "sha": "428399b6b6c2adb629c491b4ae96109458d7cc4d",
+          "lastSyncedAt": "2026-12-19T06:54:31.033Z"
         }
       ]
     },
