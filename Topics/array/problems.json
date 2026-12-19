@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T07:01:40.786Z",
+  "updatedAt": "2026-12-19T07:01:50.444Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1704,6 +1704,26 @@
           "path": "2942-find-words-containing-character/2942-find-words-containing-character.cpp",
           "sha": "14e85ba287cbd033e4bb6736e5101ccc020fe6a4",
           "lastSyncedAt": "2026-12-19T07:01:18.863Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3190",
+      "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+      "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "problemName": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/",
+      "folderPath": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/",
+      "readmePath": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three.cpp",
+          "path": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/3190-find-minimum-operations-to-make-all-elements-divisible-by-three.cpp",
+          "sha": "86c09868a6a9384c9dd975dafda4d3a0d02d1352",
+          "lastSyncedAt": "2026-12-19T07:01:50.444Z"
         }
       ]
     },
