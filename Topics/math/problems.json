@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T07:00:10.293Z",
+  "updatedAt": "2026-12-19T07:00:39.271Z",
   "problems": [
     {
       "frontendId": "7",
@@ -844,6 +844,26 @@
           "path": "2652-sum-multiples/2652-sum-multiples.cpp",
           "sha": "d593ab3e2342b6a0191c2a81a0b84c5adc099d30",
           "lastSyncedAt": "2026-12-19T06:36:59.650Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2769",
+      "title": "Find the Maximum Achievable Number",
+      "slug": "find-the-maximum-achievable-number",
+      "problemName": "2769-find-the-maximum-achievable-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-maximum-achievable-number/",
+      "folderPath": "2769-find-the-maximum-achievable-number/",
+      "readmePath": "2769-find-the-maximum-achievable-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2769-find-the-maximum-achievable-number.cpp",
+          "path": "2769-find-the-maximum-achievable-number/2769-find-the-maximum-achievable-number.cpp",
+          "sha": "652a8e05ce10e36950bb966da3e1ddb821f42fe6",
+          "lastSyncedAt": "2026-12-19T07:00:39.271Z"
         }
       ]
     },
