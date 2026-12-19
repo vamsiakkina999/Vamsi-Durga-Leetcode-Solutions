@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:56:50.714Z",
+  "updatedAt": "2026-12-19T06:56:59.335Z",
   "problems": [
     {
       "frontendId": "13",
@@ -844,6 +844,26 @@
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "sha": "5ca7aac7c01efa075ab9d7701fe902cc93876f39",
           "lastSyncedAt": "2026-12-19T06:32:01.455Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "2000-reverse-prefix-of-word/",
+      "readmePath": "2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2000-reverse-prefix-of-word.cpp",
+          "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.cpp",
+          "sha": "c72f08ff82140553049e08b15ef22c3844f7d31d",
+          "lastSyncedAt": "2026-12-19T06:56:59.335Z"
         }
       ]
     },
