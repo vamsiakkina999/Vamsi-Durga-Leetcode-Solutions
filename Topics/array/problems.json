@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T07:05:43.630Z",
+  "updatedAt": "2026-12-19T07:05:59.495Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.cpp",
           "sha": "cebba1e6b7e9151e191dae4f6cea3ffd8f2c3854",
           "lastSyncedAt": "2026-12-19T06:38:02.912Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0704-binary-search.cpp",
+          "path": "0704-binary-search/0704-binary-search.cpp",
+          "sha": "f3d49c7e6e58322cbebe2af9aa7127d1c22a13ab",
+          "lastSyncedAt": "2026-12-19T07:05:59.495Z"
         }
       ]
     },
