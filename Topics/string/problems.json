@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:56:59.335Z",
+  "updatedAt": "2026-12-19T06:57:11.536Z",
   "problems": [
     {
       "frontendId": "13",
@@ -684,6 +684,26 @@
           "path": "1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.cpp",
           "sha": "6b776265c35fe7fdd6f0dfdea4e86e47d8db4b77",
           "lastSyncedAt": "2026-12-19T06:32:21.601Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1816",
+      "title": "Truncate Sentence",
+      "slug": "truncate-sentence",
+      "problemName": "1816-truncate-sentence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/truncate-sentence/",
+      "folderPath": "1816-truncate-sentence/",
+      "readmePath": "1816-truncate-sentence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1816-truncate-sentence.cpp",
+          "path": "1816-truncate-sentence/1816-truncate-sentence.cpp",
+          "sha": "56ac8f78deb70bb9924be8aedd8ab425cd8be294",
+          "lastSyncedAt": "2026-12-19T06:57:11.536Z"
         }
       ]
     },
