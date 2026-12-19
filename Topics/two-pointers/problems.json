@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T06:46:06.141Z",
+  "updatedAt": "2026-12-19T06:47:08.256Z",
   "problems": [
     {
       "frontendId": "28",
@@ -223,7 +223,7 @@
           "filename": "2367-number-of-arithmetic-triplets.cpp",
           "path": "2367-number-of-arithmetic-triplets/2367-number-of-arithmetic-triplets.cpp",
           "sha": "180fc381b824aa8b4cb09cdf5c320bf7ce2c4c42",
-          "lastSyncedAt": "2026-12-12T07:40:16.152Z"
+          "lastSyncedAt": "2026-12-19T06:47:08.256Z"
         }
       ]
     }
