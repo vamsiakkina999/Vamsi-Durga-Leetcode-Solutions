@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:50:29.157Z",
+  "updatedAt": "2026-12-19T06:50:44.015Z",
   "problems": [
     {
       "frontendId": "13",
@@ -843,7 +843,7 @@
           "filename": "2278-percentage-of-letter-in-string.cpp",
           "path": "2278-percentage-of-letter-in-string/2278-percentage-of-letter-in-string.cpp",
           "sha": "854f7b3bfa3e41e7aff082059795472f287e0d4d",
-          "lastSyncedAt": "2026-12-12T07:46:52.088Z"
+          "lastSyncedAt": "2026-12-19T06:50:44.015Z"
         }
       ]
     },
