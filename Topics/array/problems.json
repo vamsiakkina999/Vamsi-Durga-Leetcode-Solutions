@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:33:12.059Z",
+  "updatedAt": "2026-12-19T06:33:21.687Z",
   "problems": [
     {
       "frontendId": "35",
@@ -883,7 +883,7 @@
           "filename": "1720-decode-xored-array.cpp",
           "path": "1720-decode-xored-array/1720-decode-xored-array.cpp",
           "sha": "f4d8c5d69abc5fab0713635c2362d7dde0539ce4",
-          "lastSyncedAt": "2026-12-12T07:22:43.623Z"
+          "lastSyncedAt": "2026-12-19T06:33:21.687Z"
         }
       ]
     },
