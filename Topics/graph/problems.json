@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "graph",
+    "name": "Graph Theory",
+    "tagId": "24"
+  },
+  "updatedAt": "2026-12-19T07:05:43.630Z",
+  "problems": [
+    {
+      "frontendId": "3898",
+      "title": "Find the Degree of Each Vertex",
+      "slug": "find-the-degree-of-each-vertex",
+      "problemName": "3898-find-the-degree-of-each-vertex",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-degree-of-each-vertex/",
+      "folderPath": "3898-find-the-degree-of-each-vertex/",
+      "readmePath": "3898-find-the-degree-of-each-vertex/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3898-find-the-degree-of-each-vertex.cpp",
+          "path": "3898-find-the-degree-of-each-vertex/3898-find-the-degree-of-each-vertex.cpp",
+          "sha": "dcde13bad8042efc337c595ed5bf65607c805cab",
+          "lastSyncedAt": "2026-12-19T07:05:43.630Z"
+        }
+      ]
+    }
+  ]
+}
