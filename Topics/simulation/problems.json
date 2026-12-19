@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T06:54:04.073Z",
+  "updatedAt": "2026-12-19T06:55:57.868Z",
   "problems": [
     {
       "frontendId": "258",
@@ -104,6 +104,26 @@
           "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.cpp",
           "sha": "ea3d09e8f3c3412224382091b6d42c796f8aad5e",
           "lastSyncedAt": "2026-12-19T06:44:41.053Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1688",
+      "title": "Count of Matches in Tournament",
+      "slug": "count-of-matches-in-tournament",
+      "problemName": "1688-count-of-matches-in-tournament",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-of-matches-in-tournament/",
+      "folderPath": "1688-count-of-matches-in-tournament/",
+      "readmePath": "1688-count-of-matches-in-tournament/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1688-count-of-matches-in-tournament.cpp",
+          "path": "1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.cpp",
+          "sha": "c3ec2fbd8e014e888cad087b1e2f67d08c989196",
+          "lastSyncedAt": "2026-12-19T06:55:57.868Z"
         }
       ]
     },
