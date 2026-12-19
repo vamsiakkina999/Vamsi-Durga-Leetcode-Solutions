@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:56:12.923Z",
+  "updatedAt": "2026-12-19T06:56:41.297Z",
   "problems": [
     {
       "frontendId": "13",
@@ -784,6 +784,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e27104d863004860f2b9af53c2bea26b2ecb4a90",
           "lastSyncedAt": "2026-12-19T06:33:12.059Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1967",
+      "title": "Number of Strings That Appear as Substrings in Word",
+      "slug": "number-of-strings-that-appear-as-substrings-in-word",
+      "problemName": "1967-number-of-strings-that-appear-as-substrings-in-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/",
+      "folderPath": "1967-number-of-strings-that-appear-as-substrings-in-word/",
+      "readmePath": "1967-number-of-strings-that-appear-as-substrings-in-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1967-number-of-strings-that-appear-as-substrings-in-word.cpp",
+          "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.cpp",
+          "sha": "ade89e1ca110a19000e505cc2f07cfe784e1017e",
+          "lastSyncedAt": "2026-12-19T06:56:41.297Z"
         }
       ]
     },
