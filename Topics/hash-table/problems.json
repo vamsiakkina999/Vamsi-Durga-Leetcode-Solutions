@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:09:12.812Z",
+  "updatedAt": "2026-12-21T05:09:27.027Z",
   "problems": [
     {
       "frontendId": "1",
@@ -323,7 +323,7 @@
           "filename": "0442-find-all-duplicates-in-an-array.cpp",
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.cpp",
           "sha": "3b2047559a22ce2ccf5ac58401ebfe97c3889f43",
-          "lastSyncedAt": "2026-12-19T06:38:14.697Z"
+          "lastSyncedAt": "2026-12-21T05:09:27.027Z"
         }
       ]
     },
