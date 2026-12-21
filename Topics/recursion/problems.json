@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-21T05:15:49.545Z",
+  "updatedAt": "2026-12-21T05:33:03.145Z",
   "problems": [
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "0143-reorder-list/",
+      "readmePath": "0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0143-reorder-list.cpp",
+          "path": "0143-reorder-list/0143-reorder-list.cpp",
+          "sha": "f15d95e554d3f30f4f24d09c86eb4bf5c997d907",
+          "lastSyncedAt": "2026-12-21T05:33:03.145Z"
+        }
+      ]
+    },
     {
       "frontendId": "231",
       "title": "Power of Two",
