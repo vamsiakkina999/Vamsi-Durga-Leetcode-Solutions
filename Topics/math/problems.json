@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:22:46.705Z",
+  "updatedAt": "2026-12-21T05:22:50.159Z",
   "problems": [
     {
       "frontendId": "7",
@@ -723,7 +723,7 @@
           "filename": "1716-calculate-money-in-leetcode-bank.cpp",
           "path": "1716-calculate-money-in-leetcode-bank/1716-calculate-money-in-leetcode-bank.cpp",
           "sha": "f87fba8a565d4fb6712433069e6cbcec1d604c8f",
-          "lastSyncedAt": "2026-12-19T06:55:49.881Z"
+          "lastSyncedAt": "2026-12-21T05:22:50.159Z"
         }
       ]
     },
