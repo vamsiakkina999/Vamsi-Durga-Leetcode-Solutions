@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:09:34.628Z",
+  "updatedAt": "2026-12-21T05:10:08.347Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1143,7 +1143,7 @@
           "filename": "1572-matrix-diagonal-sum.cpp",
           "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.cpp",
           "sha": "6850de126417161d5bc4c618adb5da32416ec984",
-          "lastSyncedAt": "2026-12-19T06:38:48.584Z"
+          "lastSyncedAt": "2026-12-21T05:10:08.347Z"
         }
       ]
     },
