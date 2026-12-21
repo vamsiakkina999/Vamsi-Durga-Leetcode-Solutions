@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:37:43.504Z",
+  "updatedAt": "2026-12-21T05:38:17.793Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2244,6 +2244,26 @@
           "path": "3701-compute-alternating-sum/3701-compute-alternating-sum.cpp",
           "sha": "bd7debdef91cc018c2bdd983c7ca963a9c8df9d1",
           "lastSyncedAt": "2026-12-21T05:18:20.955Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3708",
+      "title": "Longest Fibonacci Subarray",
+      "slug": "longest-fibonacci-subarray",
+      "problemName": "3708-longest-fibonacci-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-fibonacci-subarray/",
+      "folderPath": "3708-longest-fibonacci-subarray/",
+      "readmePath": "3708-longest-fibonacci-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3708-longest-fibonacci-subarray.c",
+          "path": "3708-longest-fibonacci-subarray/3708-longest-fibonacci-subarray.c",
+          "sha": "7c181f6b047eec12d61ad2b440c3138e8805f67a",
+          "lastSyncedAt": "2026-12-21T05:38:17.793Z"
         }
       ]
     },
