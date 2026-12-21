@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:34:50.593Z",
+  "updatedAt": "2026-12-21T05:35:59.409Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
           "sha": "49bc4b09b205826972c7cd3c46023f953aabc6ce",
           "lastSyncedAt": "2026-12-21T05:24:50.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3790",
+      "title": "Smallest All-Ones Multiple",
+      "slug": "smallest-all-ones-multiple",
+      "problemName": "3790-smallest-all-ones-multiple",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-all-ones-multiple/",
+      "folderPath": "3790-smallest-all-ones-multiple/",
+      "readmePath": "3790-smallest-all-ones-multiple/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3790-smallest-all-ones-multiple.c",
+          "path": "3790-smallest-all-ones-multiple/3790-smallest-all-ones-multiple.c",
+          "sha": "bb6c7dbde6e4d5f6d450553721342c372179a0af",
+          "lastSyncedAt": "2026-12-21T05:35:59.409Z"
         }
       ]
     },
