@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-21T05:19:04.988Z",
+  "updatedAt": "2026-12-21T05:19:50.678Z",
   "problems": [
     {
       "frontendId": "169",
@@ -303,7 +303,7 @@
           "filename": "2586-count-the-number-of-vowel-strings-in-range.cpp",
           "path": "2586-count-the-number-of-vowel-strings-in-range/2586-count-the-number-of-vowel-strings-in-range.cpp",
           "sha": "ddc0eca3b0fda48cde981698194046978c54d178",
-          "lastSyncedAt": "2026-12-19T06:50:18.669Z"
+          "lastSyncedAt": "2026-12-21T05:19:50.678Z"
         }
       ]
     },
