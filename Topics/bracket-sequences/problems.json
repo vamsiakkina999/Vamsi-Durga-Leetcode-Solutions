@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-19T07:03:50.977Z",
+  "updatedAt": "2026-12-21T05:07:04.456Z",
   "problems": [
     {
       "frontendId": "1021",
@@ -43,7 +43,7 @@
           "filename": "1614-maximum-nesting-depth-of-the-parentheses.cpp",
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.cpp",
           "sha": "752e549c8b48eb0a1a053698b03899d4456926e1",
-          "lastSyncedAt": "2026-12-19T06:35:38.228Z"
+          "lastSyncedAt": "2026-12-21T05:07:04.456Z"
         }
       ]
     }
