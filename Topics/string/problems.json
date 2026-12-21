@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:55:57.691Z",
+  "updatedAt": "2026-12-21T05:56:04.746Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1603,7 +1603,7 @@
           "filename": "2710-remove-trailing-zeros-from-a-string.cpp",
           "path": "2710-remove-trailing-zeros-from-a-string/2710-remove-trailing-zeros-from-a-string.cpp",
           "sha": "9342835e2921e2cedaf3ed4e37e56d8af3233eb7",
-          "lastSyncedAt": "2026-12-21T05:53:05.207Z"
+          "lastSyncedAt": "2026-12-21T05:56:04.746Z"
         }
       ]
     },
