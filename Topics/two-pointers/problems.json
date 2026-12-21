@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:56:38.392Z",
+  "updatedAt": "2026-12-21T05:57:12.564Z",
   "problems": [
     {
       "frontendId": "5",
@@ -523,7 +523,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e27104d863004860f2b9af53c2bea26b2ecb4a90",
-          "lastSyncedAt": "2026-12-21T05:04:48.637Z"
+          "lastSyncedAt": "2026-12-21T05:57:12.564Z"
         }
       ]
     },
