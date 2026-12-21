@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:04:48.637Z",
+  "updatedAt": "2026-12-21T05:06:25.127Z",
   "problems": [
     {
       "frontendId": "5",
@@ -463,7 +463,7 @@
           "filename": "2108-find-first-palindromic-string-in-the-array.cpp",
           "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.cpp",
           "sha": "e8dc5e4262cdde84e643ba6df51b1a6a32c2fe08",
-          "lastSyncedAt": "2026-12-19T06:34:54.656Z"
+          "lastSyncedAt": "2026-12-21T05:06:25.127Z"
         }
       ]
     },
