@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:16:09.999Z",
+  "updatedAt": "2026-12-21T05:16:40.582Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1603,7 +1603,7 @@
           "filename": "2395-find-subarrays-with-equal-sum.cpp",
           "path": "2395-find-subarrays-with-equal-sum/2395-find-subarrays-with-equal-sum.cpp",
           "sha": "d3ad827bf0d2570f81284b2aee3d0e270e1ed9fc",
-          "lastSyncedAt": "2026-12-19T06:46:34.041Z"
+          "lastSyncedAt": "2026-12-21T05:16:40.582Z"
         }
       ]
     },
