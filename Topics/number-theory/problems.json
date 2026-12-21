@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-21T05:14:37.312Z",
+  "updatedAt": "2026-12-21T05:16:15.170Z",
   "problems": [
     {
       "frontendId": "258",
@@ -23,7 +23,7 @@
           "filename": "0258-add-digits.cpp",
           "path": "0258-add-digits/0258-add-digits.cpp",
           "sha": "bb97d85c5d99492a34c343f077ef18f23df4d6ad",
-          "lastSyncedAt": "2026-12-19T06:45:56.051Z"
+          "lastSyncedAt": "2026-12-21T05:16:15.170Z"
         }
       ]
     },
