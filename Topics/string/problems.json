@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:21:42.254Z",
+  "updatedAt": "2026-12-21T05:22:08.667Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1743,7 +1743,7 @@
           "filename": "3146-permutation-difference-between-two-strings.cpp",
           "path": "3146-permutation-difference-between-two-strings/3146-permutation-difference-between-two-strings.cpp",
           "sha": "d99737010e3aefcd8bad3639f0ab4a7a725876ba",
-          "lastSyncedAt": "2026-12-19T06:54:41.817Z"
+          "lastSyncedAt": "2026-12-21T05:22:08.667Z"
         }
       ]
     },
