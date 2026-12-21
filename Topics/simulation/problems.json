@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T05:24:12.740Z",
+  "updatedAt": "2026-12-21T05:25:02.190Z",
   "problems": [
     {
       "frontendId": "258",
@@ -103,7 +103,7 @@
           "filename": "0832-flipping-an-image.cpp",
           "path": "0832-flipping-an-image/0832-flipping-an-image.cpp",
           "sha": "0c95a124f04351d899d8520f095d0d920ab81ba3",
-          "lastSyncedAt": "2026-12-19T06:59:12.032Z"
+          "lastSyncedAt": "2026-12-21T05:25:02.190Z"
         }
       ]
     },
