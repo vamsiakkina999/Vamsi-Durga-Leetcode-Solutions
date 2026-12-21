@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:14:54.167Z",
+  "updatedAt": "2026-12-21T05:15:01.060Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1083,7 +1083,7 @@
           "filename": "1480-running-sum-of-1d-array.cpp",
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.cpp",
           "sha": "d631ed0243c6491ad3b20519c3fc54bf4cf55c0f",
-          "lastSyncedAt": "2026-12-19T06:44:19.280Z"
+          "lastSyncedAt": "2026-12-21T05:15:01.060Z"
         }
       ]
     },
