@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:05:17.559Z",
+  "updatedAt": "2026-12-21T05:05:24.584Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1963,7 +1963,7 @@
           "filename": "3300-minimum-element-after-replacement-with-digit-sum.cpp",
           "path": "3300-minimum-element-after-replacement-with-digit-sum/3300-minimum-element-after-replacement-with-digit-sum.cpp",
           "sha": "9ba38c7d014b76238005be0c66832eed5141eef3",
-          "lastSyncedAt": "2026-12-19T06:33:51.974Z"
+          "lastSyncedAt": "2026-12-21T05:05:24.584Z"
         }
       ]
     },
