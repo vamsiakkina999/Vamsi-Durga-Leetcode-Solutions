@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:10:27.372Z",
+  "updatedAt": "2026-12-21T05:10:33.229Z",
   "problems": [
     {
       "frontendId": "1",
@@ -803,7 +803,7 @@
           "filename": "0867-transpose-matrix.cpp",
           "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "b412d6d312769ab653b2492a49a00ec4f555cd05",
-          "lastSyncedAt": "2026-12-19T06:39:11.085Z"
+          "lastSyncedAt": "2026-12-21T05:10:33.229Z"
         }
       ]
     },
