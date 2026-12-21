@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:22:53.715Z",
+  "updatedAt": "2026-12-21T05:23:05.024Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1083,7 +1083,7 @@
           "filename": "3280-convert-date-to-binary.cpp",
           "path": "3280-convert-date-to-binary/3280-convert-date-to-binary.cpp",
           "sha": "f5d9c320ee2ca3fb6eafdbb031de902b2296a08a",
-          "lastSyncedAt": "2026-12-19T06:56:12.923Z"
+          "lastSyncedAt": "2026-12-21T05:23:05.024Z"
         }
       ]
     },
