@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:19:32.137Z",
+  "updatedAt": "2026-12-21T05:19:37.065Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1583,7 +1583,7 @@
           "filename": "2937-make-three-strings-equal.cpp",
           "path": "2937-make-three-strings-equal/2937-make-three-strings-equal.cpp",
           "sha": "e5b73842c65e1e55c5b50ff77c3d32652416bc4c",
-          "lastSyncedAt": "2026-12-19T06:50:06.326Z"
+          "lastSyncedAt": "2026-12-21T05:19:37.065Z"
         }
       ]
     },
