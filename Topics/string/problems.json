@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:19:04.988Z",
+  "updatedAt": "2026-12-21T05:19:13.200Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1803,7 +1803,7 @@
           "filename": "3274-check-if-two-chessboard-squares-have-the-same-color.cpp",
           "path": "3274-check-if-two-chessboard-squares-have-the-same-color/3274-check-if-two-chessboard-squares-have-the-same-color.cpp",
           "sha": "50d11b0739ae35fe40f9e583d45f0c97f600c9bf",
-          "lastSyncedAt": "2026-12-19T06:49:16.672Z"
+          "lastSyncedAt": "2026-12-21T05:19:13.200Z"
         }
       ]
     },
