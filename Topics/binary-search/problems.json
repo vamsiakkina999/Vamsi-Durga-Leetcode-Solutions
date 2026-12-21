@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T05:29:32.156Z",
+  "updatedAt": "2026-12-21T05:31:04.650Z",
   "problems": [
     {
       "frontendId": "34",
@@ -224,6 +224,26 @@
           "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
           "sha": "29581c5d78b799c185fb43c5cfb857ab6a51a5f0",
           "lastSyncedAt": "2026-12-21T05:11:59.533Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2594",
+      "title": "Minimum Time to Repair Cars",
+      "slug": "minimum-time-to-repair-cars",
+      "problemName": "2594-minimum-time-to-repair-cars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-repair-cars/",
+      "folderPath": "2594-minimum-time-to-repair-cars/",
+      "readmePath": "2594-minimum-time-to-repair-cars/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2594-minimum-time-to-repair-cars.cpp",
+          "path": "2594-minimum-time-to-repair-cars/2594-minimum-time-to-repair-cars.cpp",
+          "sha": "ef2719b9c90b899b23b29c82f90eb3ef3eab17e7",
+          "lastSyncedAt": "2026-12-21T05:31:04.650Z"
         }
       ]
     },
