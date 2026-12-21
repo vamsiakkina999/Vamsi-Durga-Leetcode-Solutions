@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:54:59.624Z",
+  "updatedAt": "2026-12-21T05:55:07.236Z",
   "problems": [
     {
       "frontendId": "5",
@@ -923,7 +923,7 @@
           "filename": "1678-goal-parser-interpretation.cpp",
           "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.cpp",
           "sha": "5b8d35de7536552425e91aff95ea8e8b49edc5b5",
-          "lastSyncedAt": "2026-12-21T05:52:01.778Z"
+          "lastSyncedAt": "2026-12-21T05:55:07.236Z"
         }
       ]
     },
