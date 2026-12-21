@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:20:19.878Z",
+  "updatedAt": "2026-12-21T05:21:09.938Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2063,7 +2063,7 @@
           "filename": "3718-smallest-missing-multiple-of-k.cpp",
           "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.cpp",
           "sha": "9ccf5788d4ef64e38c03e7edb1866d6a5cc786dc",
-          "lastSyncedAt": "2026-12-19T06:52:10.842Z"
+          "lastSyncedAt": "2026-12-21T05:21:09.938Z"
         }
       ]
     },
