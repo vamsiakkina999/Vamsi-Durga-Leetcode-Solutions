@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-21T05:29:05.060Z",
+  "updatedAt": "2026-12-21T05:59:12.552Z",
   "problems": [
     {
       "frontendId": "28",
@@ -83,7 +83,7 @@
           "filename": "2185-counting-words-with-a-given-prefix.cpp",
           "path": "2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.cpp",
           "sha": "287b0bf76d142318ac86d8b4983d45dd0cc85573",
-          "lastSyncedAt": "2026-12-21T05:06:46.814Z"
+          "lastSyncedAt": "2026-12-21T05:59:12.552Z"
         }
       ]
     }
