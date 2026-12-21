@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:36:10.649Z",
+  "updatedAt": "2026-12-21T05:37:53.793Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1204,6 +1204,26 @@
           "path": "3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.cpp",
           "sha": "7b81d11a5784a0613773511be31db219fe512bea",
           "lastSyncedAt": "2026-12-21T05:27:03.712Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3723",
+      "title": "Maximize Sum of Squares of Digits",
+      "slug": "maximize-sum-of-squares-of-digits",
+      "problemName": "3723-maximize-sum-of-squares-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-squares-of-digits/",
+      "folderPath": "3723-maximize-sum-of-squares-of-digits/",
+      "readmePath": "3723-maximize-sum-of-squares-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3723-maximize-sum-of-squares-of-digits.c",
+          "path": "3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.c",
+          "sha": "b21818913ba701d2e4918aef85e9171ce2c5b98a",
+          "lastSyncedAt": "2026-12-21T05:37:53.793Z"
         }
       ]
     },
