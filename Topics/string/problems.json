@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:35:02.969Z",
+  "updatedAt": "2026-12-21T05:35:25.238Z",
   "problems": [
     {
       "frontendId": "5",
@@ -244,6 +244,26 @@
           "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.cpp",
           "sha": "fcda1b60a15b13c56c6984eeefbf45540a16d288",
           "lastSyncedAt": "2026-12-21T05:01:54.959Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "179",
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "problemName": "0179-largest-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number/",
+      "folderPath": "0179-largest-number/",
+      "readmePath": "0179-largest-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0179-largest-number.cpp",
+          "path": "0179-largest-number/0179-largest-number.cpp",
+          "sha": "49bd9652c5166037823284fa2976dd560c858047",
+          "lastSyncedAt": "2026-12-21T05:35:25.238Z"
         }
       ]
     },
