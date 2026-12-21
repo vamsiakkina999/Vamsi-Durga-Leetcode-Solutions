@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:26:34.376Z",
+  "updatedAt": "2026-12-21T05:26:43.061Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2123,7 +2123,7 @@
           "filename": "3838-weighted-word-mapping.cpp",
           "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.cpp",
           "sha": "c5c118a271c7a6f78aa1d99bc966c73464efd18c",
-          "lastSyncedAt": "2026-12-19T07:01:40.786Z"
+          "lastSyncedAt": "2026-12-21T05:26:43.061Z"
         }
       ]
     },
