@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:21:15.928Z",
+  "updatedAt": "2026-12-21T05:21:47.585Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1923,7 +1923,7 @@
           "filename": "3264-final-array-state-after-k-multiplication-operations-i.cpp",
           "path": "3264-final-array-state-after-k-multiplication-operations-i/3264-final-array-state-after-k-multiplication-operations-i.cpp",
           "sha": "d5fbe8951ca2bc17abd08d30b8937b5d9ccd39ec",
-          "lastSyncedAt": "2026-12-19T06:54:04.073Z"
+          "lastSyncedAt": "2026-12-21T05:21:47.585Z"
         }
       ]
     },
