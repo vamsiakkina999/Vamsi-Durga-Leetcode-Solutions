@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T05:36:34.933Z",
+  "updatedAt": "2026-12-21T05:37:26.370Z",
   "problems": [
     {
       "frontendId": "21",
@@ -204,6 +204,26 @@
           "path": "0328-odd-even-linked-list/0328-odd-even-linked-list.cpp",
           "sha": "ef1235e5d7ede6c3dc19a7927b4b3591715113ae",
           "lastSyncedAt": "2026-12-21T05:32:55.476Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0705-design-hashset.c",
+          "path": "0705-design-hashset/0705-design-hashset.c",
+          "sha": "bf6354b2a6888d7db76f7a9e965626490da82333",
+          "lastSyncedAt": "2026-12-21T05:37:26.370Z"
         }
       ]
     },
