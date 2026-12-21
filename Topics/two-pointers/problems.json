@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:30:49.582Z",
+  "updatedAt": "2026-12-21T05:33:03.145Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp",
           "sha": "d5acf49b9662059ff5f08389204289ae441d9c2b",
           "lastSyncedAt": "2026-12-21T05:30:33.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "0143-reorder-list/",
+      "readmePath": "0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0143-reorder-list.cpp",
+          "path": "0143-reorder-list/0143-reorder-list.cpp",
+          "sha": "f15d95e554d3f30f4f24d09c86eb4bf5c997d907",
+          "lastSyncedAt": "2026-12-21T05:33:03.145Z"
         }
       ]
     },
