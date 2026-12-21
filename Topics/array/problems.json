@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:11:36.425Z",
+  "updatedAt": "2026-12-21T05:11:43.840Z",
   "problems": [
     {
       "frontendId": "1",
@@ -123,7 +123,7 @@
           "filename": "0053-maximum-subarray.cpp",
           "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
           "sha": "913c1814862cd5cfa75d89a4daed5467584c9426",
-          "lastSyncedAt": "2026-12-19T06:40:45.919Z"
+          "lastSyncedAt": "2026-12-21T05:11:43.840Z"
         }
       ]
     },
