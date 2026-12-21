@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T05:10:57.463Z",
+  "updatedAt": "2026-12-21T05:11:08.169Z",
   "problems": [
     {
       "frontendId": "75",
@@ -223,7 +223,7 @@
           "filename": "0628-maximum-product-of-three-numbers.cpp",
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
           "sha": "eaed81538c3c36c5e6ade2ec1d0a8e386d3a6949",
-          "lastSyncedAt": "2026-12-19T06:39:52.659Z"
+          "lastSyncedAt": "2026-12-21T05:11:08.169Z"
         }
       ]
     },
