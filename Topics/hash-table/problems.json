@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:19:26.333Z",
+  "updatedAt": "2026-12-21T05:20:03.578Z",
   "problems": [
     {
       "frontendId": "1",
@@ -763,7 +763,7 @@
           "filename": "2351-first-letter-to-appear-twice.cpp",
           "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.cpp",
           "sha": "a45814f62130646e8f89107cfcaa80acf5e10faf",
-          "lastSyncedAt": "2026-12-19T06:50:29.157Z"
+          "lastSyncedAt": "2026-12-21T05:20:03.578Z"
         }
       ]
     },
