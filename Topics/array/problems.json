@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:23:24.581Z",
+  "updatedAt": "2026-12-21T05:23:38.297Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1343,7 +1343,7 @@
           "filename": "1816-truncate-sentence.cpp",
           "path": "1816-truncate-sentence/1816-truncate-sentence.cpp",
           "sha": "56ac8f78deb70bb9924be8aedd8ab425cd8be294",
-          "lastSyncedAt": "2026-12-19T06:57:11.536Z"
+          "lastSyncedAt": "2026-12-21T05:23:38.297Z"
         }
       ]
     },
