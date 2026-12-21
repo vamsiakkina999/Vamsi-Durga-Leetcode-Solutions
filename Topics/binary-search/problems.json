@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T05:35:48.167Z",
+  "updatedAt": "2026-12-21T05:38:04.046Z",
   "problems": [
     {
       "frontendId": "33",
@@ -344,6 +344,26 @@
           "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.cpp",
           "sha": "3c75c59245ae9bbdaac891a7241a313ccc4de928",
           "lastSyncedAt": "2026-12-21T05:22:14.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3722",
+      "title": "Lexicographically Smallest String After Reverse",
+      "slug": "lexicographically-smallest-string-after-reverse",
+      "problemName": "3722-lexicographically-smallest-string-after-reverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/",
+      "folderPath": "3722-lexicographically-smallest-string-after-reverse/",
+      "readmePath": "3722-lexicographically-smallest-string-after-reverse/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3722-lexicographically-smallest-string-after-reverse.c",
+          "path": "3722-lexicographically-smallest-string-after-reverse/3722-lexicographically-smallest-string-after-reverse.c",
+          "sha": "f2fa63b021559f41e1d80fefc90f77ffe630f978",
+          "lastSyncedAt": "2026-12-21T05:38:04.046Z"
         }
       ]
     }
