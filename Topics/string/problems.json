@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:23:38.297Z",
+  "updatedAt": "2026-12-21T05:23:44.950Z",
   "problems": [
     {
       "frontendId": "5",
@@ -663,7 +663,7 @@
           "filename": "1221-split-a-string-in-balanced-strings.cpp",
           "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.cpp",
           "sha": "5868387729c28a4fc0bb65225a96a381a64ebcfa",
-          "lastSyncedAt": "2026-12-19T06:57:24.520Z"
+          "lastSyncedAt": "2026-12-21T05:23:44.950Z"
         }
       ]
     },
