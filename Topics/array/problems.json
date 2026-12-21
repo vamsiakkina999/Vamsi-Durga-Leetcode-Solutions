@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:25:44.383Z",
+  "updatedAt": "2026-12-21T05:25:52.306Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1303,7 +1303,7 @@
           "filename": "1752-check-if-array-is-sorted-and-rotated.cpp",
           "path": "1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.cpp",
           "sha": "67191b162d22f96067dbf82dccf631a2921e4263",
-          "lastSyncedAt": "2026-12-19T07:00:20.337Z"
+          "lastSyncedAt": "2026-12-21T05:25:52.306Z"
         }
       ]
     },
