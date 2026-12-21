@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:29:57.810Z",
+  "updatedAt": "2026-12-21T05:31:04.650Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1724,6 +1724,26 @@
           "path": "2586-count-the-number-of-vowel-strings-in-range/2586-count-the-number-of-vowel-strings-in-range.cpp",
           "sha": "ddc0eca3b0fda48cde981698194046978c54d178",
           "lastSyncedAt": "2026-12-21T05:19:50.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2594",
+      "title": "Minimum Time to Repair Cars",
+      "slug": "minimum-time-to-repair-cars",
+      "problemName": "2594-minimum-time-to-repair-cars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-repair-cars/",
+      "folderPath": "2594-minimum-time-to-repair-cars/",
+      "readmePath": "2594-minimum-time-to-repair-cars/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2594-minimum-time-to-repair-cars.cpp",
+          "path": "2594-minimum-time-to-repair-cars/2594-minimum-time-to-repair-cars.cpp",
+          "sha": "ef2719b9c90b899b23b29c82f90eb3ef3eab17e7",
+          "lastSyncedAt": "2026-12-21T05:31:04.650Z"
         }
       ]
     },
