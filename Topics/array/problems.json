@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:26:51.252Z",
+  "updatedAt": "2026-12-21T05:26:57.395Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2023,7 +2023,7 @@
           "filename": "3668-restore-finishing-order.cpp",
           "path": "3668-restore-finishing-order/3668-restore-finishing-order.cpp",
           "sha": "5dd1eafe11491e662ea4bf57f4881b431e1e2c63",
-          "lastSyncedAt": "2026-12-19T07:01:59.780Z"
+          "lastSyncedAt": "2026-12-21T05:26:57.395Z"
         }
       ]
     },
