@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-21T05:32:18.728Z",
+  "updatedAt": "2026-12-21T05:32:30.596Z",
   "problems": [
     {
       "frontendId": "94",
@@ -44,6 +44,26 @@
           "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.cpp",
           "sha": "f85c3f4d08b1dadab63a814b8d6106d0a9be54e8",
           "lastSyncedAt": "2026-12-21T05:32:18.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "problemName": "0145-binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+      "folderPath": "0145-binary-tree-postorder-traversal/",
+      "readmePath": "0145-binary-tree-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0145-binary-tree-postorder-traversal.cpp",
+          "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.cpp",
+          "sha": "265b2282ce79f2ffd0944267793c1663c7ee98e3",
+          "lastSyncedAt": "2026-12-21T05:32:30.596Z"
         }
       ]
     },
