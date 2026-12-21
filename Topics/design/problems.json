@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-12-21T05:36:34.933Z",
+  "problems": [
+    {
+      "frontendId": "706",
+      "title": "Design HashMap",
+      "slug": "design-hashmap",
+      "problemName": "0706-design-hashmap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashmap/",
+      "folderPath": "0706-design-hashmap/",
+      "readmePath": "0706-design-hashmap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0706-design-hashmap.c",
+          "path": "0706-design-hashmap/0706-design-hashmap.c",
+          "sha": "dff7e88367a9cf7a274270052bdb80fc19693bec",
+          "lastSyncedAt": "2026-12-21T05:36:34.933Z"
+        }
+      ]
+    }
+  ]
+}
