@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:34:35.353Z",
+  "updatedAt": "2026-12-21T05:35:02.969Z",
   "problems": [
     {
       "frontendId": "5",
@@ -2024,6 +2024,26 @@
           "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.cpp",
           "sha": "6e3d7b774e90f8a30c328b5234f6fd46dd6bd7eb",
           "lastSyncedAt": "2026-12-21T05:24:19.460Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3794",
+      "title": "Reverse String Prefix",
+      "slug": "reverse-string-prefix",
+      "problemName": "3794-reverse-string-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-prefix/",
+      "folderPath": "3794-reverse-string-prefix/",
+      "readmePath": "3794-reverse-string-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3794-reverse-string-prefix.c",
+          "path": "3794-reverse-string-prefix/3794-reverse-string-prefix.c",
+          "sha": "3d6fa360b85cfdcc469db752c6243c81f1987073",
+          "lastSyncedAt": "2026-12-21T05:35:02.969Z"
         }
       ]
     },
