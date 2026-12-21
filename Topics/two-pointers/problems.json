@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:22:14.932Z",
+  "updatedAt": "2026-12-21T05:23:30.847Z",
   "problems": [
     {
       "frontendId": "5",
@@ -443,7 +443,7 @@
           "filename": "2000-reverse-prefix-of-word.cpp",
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.cpp",
           "sha": "c72f08ff82140553049e08b15ef22c3844f7d31d",
-          "lastSyncedAt": "2026-12-19T06:56:59.335Z"
+          "lastSyncedAt": "2026-12-21T05:23:30.847Z"
         }
       ]
     },
