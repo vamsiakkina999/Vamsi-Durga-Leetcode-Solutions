@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T05:33:43.288Z",
+  "updatedAt": "2026-12-21T05:36:34.933Z",
   "problems": [
     {
       "frontendId": "21",
@@ -204,6 +204,26 @@
           "path": "0328-odd-even-linked-list/0328-odd-even-linked-list.cpp",
           "sha": "ef1235e5d7ede6c3dc19a7927b4b3591715113ae",
           "lastSyncedAt": "2026-12-21T05:32:55.476Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "706",
+      "title": "Design HashMap",
+      "slug": "design-hashmap",
+      "problemName": "0706-design-hashmap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashmap/",
+      "folderPath": "0706-design-hashmap/",
+      "readmePath": "0706-design-hashmap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0706-design-hashmap.c",
+          "path": "0706-design-hashmap/0706-design-hashmap.c",
+          "sha": "dff7e88367a9cf7a274270052bdb80fc19693bec",
+          "lastSyncedAt": "2026-12-21T05:36:34.933Z"
         }
       ]
     },
