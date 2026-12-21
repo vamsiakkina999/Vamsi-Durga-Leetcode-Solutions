@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:13:25.579Z",
+  "updatedAt": "2026-12-21T05:13:30.415Z",
   "problems": [
     {
       "frontendId": "7",
@@ -503,7 +503,7 @@
           "filename": "0728-self-dividing-numbers.cpp",
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.cpp",
           "sha": "1476bf791a6319ac9b40251dd966f32802affee5",
-          "lastSyncedAt": "2026-12-19T06:42:33.869Z"
+          "lastSyncedAt": "2026-12-21T05:13:30.415Z"
         }
       ]
     },
