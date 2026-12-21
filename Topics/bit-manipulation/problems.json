@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T05:13:51.865Z",
+  "updatedAt": "2026-12-21T05:14:15.613Z",
   "problems": [
     {
       "frontendId": "231",
@@ -203,7 +203,7 @@
           "filename": "1486-xor-operation-in-an-array.cpp",
           "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.cpp",
           "sha": "1f5396dfb116185f74639ffd039be04f0d11b6cb",
-          "lastSyncedAt": "2026-12-19T06:43:24.304Z"
+          "lastSyncedAt": "2026-12-21T05:14:15.613Z"
         }
       ]
     },
