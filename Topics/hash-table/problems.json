@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:31:34.167Z",
+  "updatedAt": "2026-12-21T05:34:02.976Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
           "sha": "49bc4b09b205826972c7cd3c46023f953aabc6ce",
           "lastSyncedAt": "2026-12-21T05:24:50.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3810",
+      "title": "Minimum Operations to Reach Target Array",
+      "slug": "minimum-operations-to-reach-target-array",
+      "problemName": "3810-minimum-operations-to-reach-target-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-reach-target-array/",
+      "folderPath": "3810-minimum-operations-to-reach-target-array/",
+      "readmePath": "3810-minimum-operations-to-reach-target-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3810-minimum-operations-to-reach-target-array.c",
+          "path": "3810-minimum-operations-to-reach-target-array/3810-minimum-operations-to-reach-target-array.c",
+          "sha": "2f38c52c334f1bd16b26a3943a684a302a8d55ca",
+          "lastSyncedAt": "2026-12-21T05:34:02.976Z"
         }
       ]
     },
