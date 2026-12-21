@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:35:59.409Z",
+  "updatedAt": "2026-12-21T05:36:10.649Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1244,6 +1244,26 @@
           "path": "3783-mirror-distance-of-an-integer/3783-mirror-distance-of-an-integer.cpp",
           "sha": "c772c48c786b941755205a0b4597b40aaddbef2d",
           "lastSyncedAt": "2026-12-21T05:22:46.705Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3789",
+      "title": "Minimum Cost to Acquire Required Items",
+      "slug": "minimum-cost-to-acquire-required-items",
+      "problemName": "3789-minimum-cost-to-acquire-required-items",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-acquire-required-items/",
+      "folderPath": "3789-minimum-cost-to-acquire-required-items/",
+      "readmePath": "3789-minimum-cost-to-acquire-required-items/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3789-minimum-cost-to-acquire-required-items.c",
+          "path": "3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.c",
+          "sha": "a7f33b54fa0f868a07252601ffbb1227ea0d29b5",
+          "lastSyncedAt": "2026-12-21T05:36:10.649Z"
         }
       ]
     },
