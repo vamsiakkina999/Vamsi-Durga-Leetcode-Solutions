@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T05:29:44.379Z",
+  "updatedAt": "2026-12-21T05:32:02.109Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp",
           "sha": "70fbf44080334b40132c428589c227377e79ebac",
           "lastSyncedAt": "2026-12-21T05:21:28.664Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "404",
+      "title": "Sum of Left Leaves",
+      "slug": "sum-of-left-leaves",
+      "problemName": "0404-sum-of-left-leaves",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-left-leaves/",
+      "folderPath": "0404-sum-of-left-leaves/",
+      "readmePath": "0404-sum-of-left-leaves/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0404-sum-of-left-leaves.cpp",
+          "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.cpp",
+          "sha": "f794753b3b5106b8eb018749b1da73870ee6a0cc",
+          "lastSyncedAt": "2026-12-21T05:32:02.109Z"
         }
       ]
     },
