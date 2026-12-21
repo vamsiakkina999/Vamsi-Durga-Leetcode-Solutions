@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-19T06:33:31.311Z",
+  "updatedAt": "2026-12-21T05:05:06.152Z",
   "problems": [
     {
       "frontendId": "2913",
@@ -23,7 +23,7 @@
           "filename": "2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "85e8b403fef11964b99b18408eb64316ea17150d",
-          "lastSyncedAt": "2026-12-19T06:33:31.311Z"
+          "lastSyncedAt": "2026-12-21T05:05:06.152Z"
         }
       ]
     }
