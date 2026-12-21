@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:19:50.678Z",
+  "updatedAt": "2026-12-21T05:20:03.578Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1363,7 +1363,7 @@
           "filename": "2351-first-letter-to-appear-twice.cpp",
           "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.cpp",
           "sha": "a45814f62130646e8f89107cfcaa80acf5e10faf",
-          "lastSyncedAt": "2026-12-19T06:50:29.157Z"
+          "lastSyncedAt": "2026-12-21T05:20:03.578Z"
         }
       ]
     },
