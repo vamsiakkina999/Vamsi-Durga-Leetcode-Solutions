@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:34:02.976Z",
+  "updatedAt": "2026-12-21T05:34:50.593Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.cpp",
           "sha": "49bc4b09b205826972c7cd3c46023f953aabc6ce",
           "lastSyncedAt": "2026-12-21T05:24:50.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3795",
+      "title": "Minimum Subarray Length With Distinct Sum At Least K",
+      "slug": "minimum-subarray-length-with-distinct-sum-at-least-k",
+      "problemName": "3795-minimum-subarray-length-with-distinct-sum-at-least-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-subarray-length-with-distinct-sum-at-least-k/",
+      "folderPath": "3795-minimum-subarray-length-with-distinct-sum-at-least-k/",
+      "readmePath": "3795-minimum-subarray-length-with-distinct-sum-at-least-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3795-minimum-subarray-length-with-distinct-sum-at-least-k.cpp",
+          "path": "3795-minimum-subarray-length-with-distinct-sum-at-least-k/3795-minimum-subarray-length-with-distinct-sum-at-least-k.cpp",
+          "sha": "74ab382befc85bd2ff09b1b624e0a5596c5d53e0",
+          "lastSyncedAt": "2026-12-21T05:34:50.593Z"
         }
       ]
     },
