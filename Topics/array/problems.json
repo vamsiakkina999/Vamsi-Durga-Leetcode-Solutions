@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:12:43.366Z",
+  "updatedAt": "2026-12-21T05:13:02.591Z",
   "problems": [
     {
       "frontendId": "1",
@@ -363,7 +363,7 @@
           "filename": "0219-contains-duplicate-ii.cpp",
           "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.cpp",
           "sha": "a3b77bdf0588ee8068a77f41c8d9f10fefe2fa72",
-          "lastSyncedAt": "2026-12-19T06:42:12.297Z"
+          "lastSyncedAt": "2026-12-21T05:13:02.591Z"
         }
       ]
     },
