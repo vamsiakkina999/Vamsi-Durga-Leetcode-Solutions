@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:06:33.144Z",
+  "updatedAt": "2026-12-21T05:06:38.911Z",
   "problems": [
     {
       "frontendId": "5",
@@ -983,7 +983,7 @@
           "filename": "1859-sorting-the-sentence.cpp",
           "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.cpp",
           "sha": "33733d4b2dbaac9b52eed86c4753a55e7b0cdbb5",
-          "lastSyncedAt": "2026-12-19T06:35:08.931Z"
+          "lastSyncedAt": "2026-12-21T05:06:38.911Z"
         }
       ]
     },
