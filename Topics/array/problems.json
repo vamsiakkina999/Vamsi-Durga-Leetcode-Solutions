@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:22:02.603Z",
+  "updatedAt": "2026-12-21T05:22:14.932Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1803,7 +1803,7 @@
           "filename": "2824-count-pairs-whose-sum-is-less-than-target.cpp",
           "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.cpp",
           "sha": "3c75c59245ae9bbdaac891a7241a313ccc4de928",
-          "lastSyncedAt": "2026-12-19T06:54:54.662Z"
+          "lastSyncedAt": "2026-12-21T05:22:14.932Z"
         }
       ]
     },
