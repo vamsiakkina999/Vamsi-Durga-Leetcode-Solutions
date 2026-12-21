@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-21T05:24:44.392Z",
+  "updatedAt": "2026-12-21T05:38:04.046Z",
   "problems": [
     {
       "frontendId": "1863",
@@ -104,6 +104,26 @@
           "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.cpp",
           "sha": "c9ba99cd3debd7e3a2f252e6556282a79c52f641",
           "lastSyncedAt": "2026-12-21T05:24:44.392Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3722",
+      "title": "Lexicographically Smallest String After Reverse",
+      "slug": "lexicographically-smallest-string-after-reverse",
+      "problemName": "3722-lexicographically-smallest-string-after-reverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/",
+      "folderPath": "3722-lexicographically-smallest-string-after-reverse/",
+      "readmePath": "3722-lexicographically-smallest-string-after-reverse/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3722-lexicographically-smallest-string-after-reverse.c",
+          "path": "3722-lexicographically-smallest-string-after-reverse/3722-lexicographically-smallest-string-after-reverse.c",
+          "sha": "f2fa63b021559f41e1d80fefc90f77ffe630f978",
+          "lastSyncedAt": "2026-12-21T05:38:04.046Z"
         }
       ]
     }
