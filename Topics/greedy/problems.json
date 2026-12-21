@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-21T05:35:25.238Z",
+  "updatedAt": "2026-12-21T05:36:10.649Z",
   "problems": [
     {
       "frontendId": "179",
@@ -184,6 +184,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "28610ea28880ea8b566d8c6a96b0fb1d398cc3e1",
           "lastSyncedAt": "2026-12-21T05:02:51.249Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3789",
+      "title": "Minimum Cost to Acquire Required Items",
+      "slug": "minimum-cost-to-acquire-required-items",
+      "problemName": "3789-minimum-cost-to-acquire-required-items",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-acquire-required-items/",
+      "folderPath": "3789-minimum-cost-to-acquire-required-items/",
+      "readmePath": "3789-minimum-cost-to-acquire-required-items/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3789-minimum-cost-to-acquire-required-items.c",
+          "path": "3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.c",
+          "sha": "a7f33b54fa0f868a07252601ffbb1227ea0d29b5",
+          "lastSyncedAt": "2026-12-21T05:36:10.649Z"
         }
       ]
     },
