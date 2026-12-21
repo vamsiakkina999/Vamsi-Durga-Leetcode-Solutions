@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-19T07:06:19.980Z",
+  "updatedAt": "2026-12-21T05:21:28.664Z",
   "problems": [
     {
       "frontendId": "94",
@@ -23,7 +23,7 @@
           "filename": "0094-binary-tree-inorder-traversal.cpp",
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp",
           "sha": "70fbf44080334b40132c428589c227377e79ebac",
-          "lastSyncedAt": "2026-12-19T06:52:47.618Z"
+          "lastSyncedAt": "2026-12-21T05:21:28.664Z"
         }
       ]
     },
