@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T05:22:53.715Z",
+  "updatedAt": "2026-12-21T05:24:12.740Z",
   "problems": [
     {
       "frontendId": "258",
@@ -303,7 +303,7 @@
           "filename": "3498-reverse-degree-of-a-string.cpp",
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "2f938720eb0561a785a058e7302f7907ec95ea1d",
-          "lastSyncedAt": "2026-12-19T06:57:53.286Z"
+          "lastSyncedAt": "2026-12-21T05:24:12.740Z"
         }
       ]
     },
