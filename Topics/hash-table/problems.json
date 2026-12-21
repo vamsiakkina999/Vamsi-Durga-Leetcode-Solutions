@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:22:08.667Z",
+  "updatedAt": "2026-12-21T05:23:11.312Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0041-first-missing-positive.cpp",
           "path": "0041-first-missing-positive/0041-first-missing-positive.cpp",
           "sha": "d82c7f2fcfda22965ffee5edad898716ff9da867",
-          "lastSyncedAt": "2026-12-19T06:56:28.799Z"
+          "lastSyncedAt": "2026-12-21T05:23:11.312Z"
         }
       ]
     },
