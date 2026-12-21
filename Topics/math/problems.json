@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:34:26.106Z",
+  "updatedAt": "2026-12-21T05:35:39.147Z",
   "problems": [
     {
       "frontendId": "7",
@@ -364,6 +364,26 @@
           "path": "0415-add-strings/0415-add-strings.cpp",
           "sha": "757a87f494cd59f9ebd7098e7e7a7368f481fd3d",
           "lastSyncedAt": "2026-12-21T05:25:26.140Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "0441-arranging-coins/",
+      "readmePath": "0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0441-arranging-coins.c",
+          "path": "0441-arranging-coins/0441-arranging-coins.c",
+          "sha": "fc5896c50f66f1edde5867e632a19d2075ad1a14",
+          "lastSyncedAt": "2026-12-21T05:35:39.147Z"
         }
       ]
     },
