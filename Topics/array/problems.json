@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:21:47.585Z",
+  "updatedAt": "2026-12-21T05:22:02.603Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1903,7 +1903,7 @@
           "filename": "3232-find-if-digit-game-can-be-won.cpp",
           "path": "3232-find-if-digit-game-can-be-won/3232-find-if-digit-game-can-be-won.cpp",
           "sha": "428399b6b6c2adb629c491b4ae96109458d7cc4d",
-          "lastSyncedAt": "2026-12-19T06:54:31.033Z"
+          "lastSyncedAt": "2026-12-21T05:22:02.603Z"
         }
       ]
     },
