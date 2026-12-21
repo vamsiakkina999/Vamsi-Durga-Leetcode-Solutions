@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:04:57.237Z",
+  "updatedAt": "2026-12-21T05:05:02.926Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1783,7 +1783,7 @@
           "filename": "2798-number-of-employees-who-met-the-target.cpp",
           "path": "2798-number-of-employees-who-met-the-target/2798-number-of-employees-who-met-the-target.cpp",
           "sha": "66ad567a73a7432667cb67b433f424e0885bfcac",
-          "lastSyncedAt": "2026-12-19T06:33:27.633Z"
+          "lastSyncedAt": "2026-12-21T05:05:02.926Z"
         }
       ]
     },
