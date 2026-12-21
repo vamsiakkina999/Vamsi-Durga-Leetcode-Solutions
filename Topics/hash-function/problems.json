@@ -5,8 +5,28 @@
     "name": "Hash Function",
     "tagId": "61065"
   },
-  "updatedAt": "2026-12-21T05:36:34.933Z",
+  "updatedAt": "2026-12-21T05:37:26.370Z",
   "problems": [
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0705-design-hashset.c",
+          "path": "0705-design-hashset/0705-design-hashset.c",
+          "sha": "bf6354b2a6888d7db76f7a9e965626490da82333",
+          "lastSyncedAt": "2026-12-21T05:37:26.370Z"
+        }
+      ]
+    },
     {
       "frontendId": "706",
       "title": "Design HashMap",
