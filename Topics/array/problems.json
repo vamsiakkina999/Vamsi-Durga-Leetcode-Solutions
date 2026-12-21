@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:35:48.167Z",
+  "updatedAt": "2026-12-21T05:36:21.952Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2244,6 +2244,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "sha": "fc0fdedfade0e88c7cd0ddd6f1c358ad8014daed",
           "lastSyncedAt": "2026-12-21T05:05:17.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3788",
+      "title": "Maximum Score of a Split",
+      "slug": "maximum-score-of-a-split",
+      "problemName": "3788-maximum-score-of-a-split",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-score-of-a-split/",
+      "folderPath": "3788-maximum-score-of-a-split/",
+      "readmePath": "3788-maximum-score-of-a-split/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3788-maximum-score-of-a-split.c",
+          "path": "3788-maximum-score-of-a-split/3788-maximum-score-of-a-split.c",
+          "sha": "c67ad450e17e452a60ea221bbf7c85b99cf0bb51",
+          "lastSyncedAt": "2026-12-21T05:36:21.952Z"
         }
       ]
     },
