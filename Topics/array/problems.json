@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:34:02.976Z",
+  "updatedAt": "2026-12-21T05:34:18.580Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2164,6 +2164,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "sha": "fc0fdedfade0e88c7cd0ddd6f1c358ad8014daed",
           "lastSyncedAt": "2026-12-21T05:05:17.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3809",
+      "title": "Best Reachable Tower",
+      "slug": "best-reachable-tower",
+      "problemName": "3809-best-reachable-tower",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/best-reachable-tower/",
+      "folderPath": "3809-best-reachable-tower/",
+      "readmePath": "3809-best-reachable-tower/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3809-best-reachable-tower.c",
+          "path": "3809-best-reachable-tower/3809-best-reachable-tower.c",
+          "sha": "7f783da80c349c8c65915eb41fa12a62cd7ef554",
+          "lastSyncedAt": "2026-12-21T05:34:18.580Z"
         }
       ]
     },
