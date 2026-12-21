@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:04:27.789Z",
+  "updatedAt": "2026-12-21T05:04:34.977Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "0747-largest-number-at-least-twice-of-others.cpp",
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "217ae4976195717d8bea5334fd4384abb76ad6a9",
-          "lastSyncedAt": "2026-12-19T06:32:56.920Z"
+          "lastSyncedAt": "2026-12-21T05:04:34.977Z"
         }
       ]
     },
